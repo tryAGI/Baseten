@@ -42316,7 +42316,6 @@
                     "SANDBOX",
                     "SECRET",
                     "SERVICE_ACCOUNT",
-                    "TRAINING_JOB",
                     "TRAINING_LOOP",
                     "TRAINING_PROJECT",
                     "VOLUME",
