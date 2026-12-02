@@ -51,11 +51,25 @@ namespace Baseten
         public required string SubjectId { get; set; }
 
         /// <summary>
+        /// Email of the user, or name of the service account or directory group, when the role was assigned.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("subject_name")]
+        public string? SubjectName { get; set; }
+
+        /// <summary>
         /// The team the role applies in. Null for organization roles.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("team_id")]
         public string? TeamId { get; set; }
+
+        /// <summary>
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("team_name")]
+        public string? TeamName { get; set; }
 
         /// <summary>
         /// When set, the role applies only to what any of these sets matches. A set matches what every resource in its `all_of` matches.
@@ -85,8 +99,16 @@ namespace Baseten
         /// <param name="resourceSets">
         /// When set, the role applies only to what any of these sets matches. A set matches what every resource in its `all_of` matches.
         /// </param>
+        /// <param name="subjectName">
+        /// Email of the user, or name of the service account or directory group, when the role was assigned.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="teamId">
         /// The team the role applies in. Null for organization roles.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="teamName">
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="eventType"></param>
@@ -100,7 +122,9 @@ namespace Baseten
             string subjectType,
             string subjectId,
             global::System.Collections.Generic.IList<global::Baseten.AuditLogEventRoleAssignmentResourceSetV1> resourceSets,
+            string? subjectName,
             string? teamId,
+            string? teamName,
             string eventType = "ROLE_ASSIGNMENT_CREATED")
         {
             this.EventType = eventType;
@@ -109,7 +133,9 @@ namespace Baseten
             this.RoleName = roleName ?? throw new global::System.ArgumentNullException(nameof(roleName));
             this.SubjectType = subjectType ?? throw new global::System.ArgumentNullException(nameof(subjectType));
             this.SubjectId = subjectId ?? throw new global::System.ArgumentNullException(nameof(subjectId));
+            this.SubjectName = subjectName;
             this.TeamId = teamId;
+            this.TeamName = teamName;
             this.ResourceSets = resourceSets ?? throw new global::System.ArgumentNullException(nameof(resourceSets));
         }
 

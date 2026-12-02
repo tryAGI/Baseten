@@ -22459,6 +22459,19 @@
                         "description": "The only team a team role can be assigned in. Null when any team can use it.",
                         "title": "Team Id"
                     },
+                    "team_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Name of the team in `team_id`. Null when `team_id` is null.",
+                        "title": "Team Name"
+                    },
                     "description": {
                         "anyOf": [
                             {
@@ -25105,6 +25118,19 @@
                         "title": "Subject Id",
                         "type": "string"
                     },
+                    "subject_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Email of the user, or name of the service account or directory group, when the role was assigned.",
+                        "title": "Subject Name"
+                    },
                     "team_id": {
                         "anyOf": [
                             {
@@ -25117,6 +25143,19 @@
                         "default": null,
                         "description": "The team the role applies in. Null for organization roles.",
                         "title": "Team Id"
+                    },
+                    "team_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Name of the team in `team_id`. Null when `team_id` is null.",
+                        "title": "Team Name"
                     },
                     "resource_sets": {
                         "description": "When set, the role applies only to what any of these sets matches. A set matches what every resource in its `all_of` matches.",
@@ -25155,6 +25194,18 @@
                         "title": "Role Id",
                         "type": "string"
                     },
+                    "role_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "title": "Role Name"
+                    },
                     "subject_type": {
                         "description": "Who held the role: `user` or `directory_group`.",
                         "title": "Subject Type",
@@ -25164,6 +25215,19 @@
                         "description": "ID of the user or directory group.",
                         "title": "Subject Id",
                         "type": "string"
+                    },
+                    "subject_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Email of the user, or name of the service account or directory group, when the role was removed.",
+                        "title": "Subject Name"
                     },
                     "team_id": {
                         "anyOf": [
@@ -25177,6 +25241,19 @@
                         "default": null,
                         "description": "The team the role applied in. Null for organization roles.",
                         "title": "Team Id"
+                    },
+                    "team_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Name of the team in `team_id`. Null when `team_id` is null.",
+                        "title": "Team Name"
                     }
                 },
                 "required": [
