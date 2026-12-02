@@ -30,6 +30,12 @@ namespace Baseten
         public required string RoleId { get; set; }
 
         /// <summary>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("role_name")]
+        public string? RoleName { get; set; }
+
+        /// <summary>
         /// Who held the role: `user` or `directory_group`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("subject_type")]
@@ -44,11 +50,25 @@ namespace Baseten
         public required string SubjectId { get; set; }
 
         /// <summary>
+        /// Email of the user, or name of the service account or directory group, when the role was removed.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("subject_name")]
+        public string? SubjectName { get; set; }
+
+        /// <summary>
         /// The team the role applied in. Null for organization roles.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("team_id")]
         public string? TeamId { get; set; }
+
+        /// <summary>
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("team_name")]
+        public string? TeamName { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -67,8 +87,19 @@ namespace Baseten
         /// <param name="subjectId">
         /// ID of the user or directory group.
         /// </param>
+        /// <param name="roleName">
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="subjectName">
+        /// Email of the user, or name of the service account or directory group, when the role was removed.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="teamId">
         /// The team the role applied in. Null for organization roles.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="teamName">
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="eventType"></param>
@@ -80,15 +111,21 @@ namespace Baseten
             string roleId,
             string subjectType,
             string subjectId,
+            string? roleName,
+            string? subjectName,
             string? teamId,
+            string? teamName,
             string eventType = "ROLE_ASSIGNMENT_DELETED")
         {
             this.EventType = eventType;
             this.RoleAssignmentId = roleAssignmentId ?? throw new global::System.ArgumentNullException(nameof(roleAssignmentId));
             this.RoleId = roleId ?? throw new global::System.ArgumentNullException(nameof(roleId));
+            this.RoleName = roleName;
             this.SubjectType = subjectType ?? throw new global::System.ArgumentNullException(nameof(subjectType));
             this.SubjectId = subjectId ?? throw new global::System.ArgumentNullException(nameof(subjectId));
+            this.SubjectName = subjectName;
             this.TeamId = teamId;
+            this.TeamName = teamName;
         }
 
         /// <summary>

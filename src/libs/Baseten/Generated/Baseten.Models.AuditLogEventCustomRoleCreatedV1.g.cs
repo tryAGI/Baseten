@@ -44,6 +44,13 @@ namespace Baseten
         public string? TeamId { get; set; }
 
         /// <summary>
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("team_name")]
+        public string? TeamName { get; set; }
+
+        /// <summary>
         /// Null when the role was created without one.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -88,6 +95,10 @@ namespace Baseten
         /// The only team a team role can be assigned in. Null when any team can use it.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="teamName">
+        /// Name of the team in `team_id`. Null when `team_id` is null.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="description">
         /// Null when the role was created without one.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -103,6 +114,7 @@ namespace Baseten
             global::System.Collections.Generic.IList<string> permissions,
             global::System.Collections.Generic.IList<string> includes,
             string? teamId,
+            string? teamName,
             string? description,
             string eventType = "CUSTOM_ROLE_CREATED")
         {
@@ -111,6 +123,7 @@ namespace Baseten
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Kind = kind ?? throw new global::System.ArgumentNullException(nameof(kind));
             this.TeamId = teamId;
+            this.TeamName = teamName;
             this.Description = description;
             this.Permissions = permissions ?? throw new global::System.ArgumentNullException(nameof(permissions));
             this.Includes = includes ?? throw new global::System.ArgumentNullException(nameof(includes));
