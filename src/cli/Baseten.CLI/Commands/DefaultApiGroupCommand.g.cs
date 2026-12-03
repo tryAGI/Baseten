@@ -76,6 +76,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(CreatePrepareModelUploadCommandApiCommand.Create());
                          command.Subcommands.Add(CreateSecretsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateServiceAccountsCommandApiCommand.Create());
+                         command.Subcommands.Add(CreateTeamsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdApiKeysCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdLlmModelsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdLoopsRunsCommandApiCommand.Create());
@@ -85,6 +86,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(CreateTeamsByTeamIdModelsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdSecretsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdTrainingProjectsCommandApiCommand.Create());
+                         command.Subcommands.Add(CreateTeamsByTeamIdUsersCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTokenCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTrainingJobsSearchCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTrainingProjectsCommandApiCommand.Create());
@@ -120,7 +122,9 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(DeleteModelsByModelIdEnvironmentsByEnvNameReplicasByReplicaIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteSecretsBySecretNameCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteServiceAccountsByServiceAccountIdCommandApiCommand.Create());
+                         command.Subcommands.Add(DeleteTeamsByTeamIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteTeamsByTeamIdSecretsBySecretNameCommandApiCommand.Create());
+                         command.Subcommands.Add(DeleteTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteTrainingProjectsByTrainingProjectIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteVolumesByVolumeNamespaceByVolumeNameCommandApiCommand.Create());
@@ -151,7 +155,9 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(EditModelsByModelIdEnvironmentsByEnvNameCommandApiCommand.Create());
                          command.Subcommands.Add(EditOrganizationsMeCommandApiCommand.Create());
                          command.Subcommands.Add(EditServiceAccountsByServiceAccountIdCommandApiCommand.Create());
+                         command.Subcommands.Add(EditTeamsByTeamIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTeamsByTeamIdEnvironmentGroupsByEnvNameCommandApiCommand.Create());
+                         command.Subcommands.Add(EditTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingCapacityCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdInteractiveSessionsBySessionIdCommandApiCommand.Create());
@@ -268,6 +274,8 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(GetTeamsByTeamIdModelsCommandApiCommand.Create());
                          command.Subcommands.Add(GetTeamsByTeamIdRegionsCommandApiCommand.Create());
                          command.Subcommands.Add(GetTeamsByTeamIdSecretsCommandApiCommand.Create());
+                         command.Subcommands.Add(GetTeamsByTeamIdUsersCommandApiCommand.Create());
+                         command.Subcommands.Add(GetTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingCapacityCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingJobsByTrainingJobIdQueueContextCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingProjectsCommandApiCommand.Create());

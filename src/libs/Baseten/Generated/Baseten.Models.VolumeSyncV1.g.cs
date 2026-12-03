@@ -39,6 +39,14 @@ namespace Baseten
         public required global::Baseten.VolumeSyncDestinationV1 Destination { get; set; }
 
         /// <summary>
+        /// Where the destination volume is stored. The same destination ref under two hostings is two different volumes.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("hosting")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.VolumeHostingV1JsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Baseten.VolumeHostingV1 Hosting { get; set; }
+
+        /// <summary>
         /// Produced artifact identifier; null until the sync is ready.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -108,6 +116,9 @@ namespace Baseten
         /// <param name="destination">
         /// BDN volume being populated.
         /// </param>
+        /// <param name="hosting">
+        /// Where the destination volume is stored. The same destination ref under two hostings is two different volumes.
+        /// </param>
         /// <param name="createdAt">
         /// Time at which the sync was created.
         /// </param>
@@ -143,6 +154,7 @@ namespace Baseten
             global::Baseten.VolumeSyncStatusV1 status,
             global::Baseten.Source source,
             global::Baseten.VolumeSyncDestinationV1 destination,
+            global::Baseten.VolumeHostingV1 hosting,
             global::System.DateTime createdAt,
             string? volumeVersionId,
             string? versionRef,
@@ -155,6 +167,7 @@ namespace Baseten
             this.Status = status;
             this.Source = source;
             this.Destination = destination ?? throw new global::System.ArgumentNullException(nameof(destination));
+            this.Hosting = hosting;
             this.VolumeVersionId = volumeVersionId;
             this.VersionRef = versionRef;
             this.ContentDigest = contentDigest;

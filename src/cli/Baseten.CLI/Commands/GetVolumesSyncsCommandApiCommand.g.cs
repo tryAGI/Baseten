@@ -7,6 +7,12 @@ namespace Baseten.CLI.Commands;
 
 internal static partial class GetVolumesSyncsCommandApiCommand
 {
+    private static Option<global::Baseten.VolumeHostingV1?> Hosting { get; } = new(
+        name: @"--hosting")
+    {
+        Description = @"Hosting to match; every hosting you can reach when omitted.",
+    };
+
     private static Option<string?> Cursor { get; } = new(
         name: @"--cursor")
     {
@@ -50,7 +56,8 @@ internal static partial class GetVolumesSyncsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-volumes-syncs", @"Lists volume syncs
-Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref.");
+Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref and by hosting. Syncs into a single-tenant or self-hosted hosting are listed only for members of a team in that hosting and organization admins.");
+                        command.Options.Add(Hosting);
                         command.Options.Add(Cursor);
                         command.Options.Add(Limit);
                         command.Options.Add(Ref);
@@ -59,6 +66,7 @@ Lists volume syncs in the active workspace, newest first. Results may be narrowe
         command.SetAction(async (ParseResult parseResult, CancellationToken cancellationToken) =>
             await CliRuntime.RunAsync(async () =>
             {
+                        var hosting = parseResult.GetValue(Hosting);
                         var cursor = parseResult.GetValue(Cursor);
                         var limit = parseResult.GetValue(Limit);
                         var @ref = parseResult.GetValue(Ref);
@@ -66,6 +74,7 @@ Lists volume syncs in the active workspace, newest first. Results may be narrowe
 
 
                                 var response = await client.GetVolumesSyncsAsync(
+                                    hosting: hosting,
                                     cursor: cursor,
                                     limit: limit,
                                     @ref: @ref,

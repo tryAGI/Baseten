@@ -79,6 +79,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TeamManagement,
+        /// <summary>
+        ///
+        /// </summary>
         TelemetryExport,
         /// <summary>
         ///
@@ -123,6 +127,7 @@ namespace Baseten
                 AuditLogEventTypeGroupV1.RequestBackpressureSettings => "REQUEST_BACKPRESSURE_SETTINGS",
                 AuditLogEventTypeGroupV1.Secrets => "SECRETS",
                 AuditLogEventTypeGroupV1.Ssh => "SSH",
+                AuditLogEventTypeGroupV1.TeamManagement => "TEAM_MANAGEMENT",
                 AuditLogEventTypeGroupV1.TelemetryExport => "TELEMETRY_EXPORT",
                 AuditLogEventTypeGroupV1.UserManagement => "USER_MANAGEMENT",
                 AuditLogEventTypeGroupV1.WebhookSigningSecrets => "WEBHOOK_SIGNING_SECRETS",
@@ -154,6 +159,7 @@ namespace Baseten
                 "REQUEST_BACKPRESSURE_SETTINGS" => AuditLogEventTypeGroupV1.RequestBackpressureSettings,
                 "SECRETS" => AuditLogEventTypeGroupV1.Secrets,
                 "SSH" => AuditLogEventTypeGroupV1.Ssh,
+                "TEAM_MANAGEMENT" => AuditLogEventTypeGroupV1.TeamManagement,
                 "TELEMETRY_EXPORT" => AuditLogEventTypeGroupV1.TelemetryExport,
                 "USER_MANAGEMENT" => AuditLogEventTypeGroupV1.UserManagement,
                 "WEBHOOK_SIGNING_SECRETS" => AuditLogEventTypeGroupV1.WebhookSigningSecrets,

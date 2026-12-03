@@ -27,12 +27,14 @@ namespace Baseten
             };
         partial void PrepareGetVolumesSyncsArguments(
             global::System.Net.Http.HttpClient httpClient,
+            ref global::Baseten.VolumeHostingV1? hosting,
             ref string? cursor,
             ref int? limit,
             ref string? @ref);
         partial void PrepareGetVolumesSyncsRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
+            global::Baseten.VolumeHostingV1? hosting,
             string? cursor,
             int? limit,
             string? @ref);
@@ -47,8 +49,11 @@ namespace Baseten
 
         /// <summary>
         /// Lists volume syncs<br/>
-        /// Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref.
+        /// Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref and by hosting. Syncs into a single-tenant or self-hosted hosting are listed only for members of a team in that hosting and organization admins.
         /// </summary>
+        /// <param name="hosting">
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
@@ -67,6 +72,7 @@ namespace Baseten
         /// --header "Authorization: Bearer $BASETEN_API_KEY"
         /// </remarks>
         public async global::System.Threading.Tasks.Task<global::Baseten.VolumeSyncsV1> GetVolumesSyncsAsync(
+            global::Baseten.VolumeHostingV1? hosting = default,
             string? cursor = default,
             int? limit = default,
             string? @ref = default,
@@ -74,6 +80,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetVolumesSyncsAsResponseAsync(
+                hosting: hosting,
                 cursor: cursor,
                 limit: limit,
                 @ref: @ref,
@@ -85,8 +92,11 @@ namespace Baseten
         }
         /// <summary>
         /// Lists volume syncs<br/>
-        /// Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref.
+        /// Lists volume syncs in the active workspace, newest first. Results may be narrowed by an exact destination ref and by hosting. Syncs into a single-tenant or self-hosted hosting are listed only for members of a team in that hosting and organization admins.
         /// </summary>
+        /// <param name="hosting">
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
@@ -105,6 +115,7 @@ namespace Baseten
         /// --header "Authorization: Bearer $BASETEN_API_KEY"
         /// </remarks>
         public async global::System.Threading.Tasks.Task<global::Baseten.AutoSDKHttpResponse<global::Baseten.VolumeSyncsV1>> GetVolumesSyncsAsResponseAsync(
+            global::Baseten.VolumeHostingV1? hosting = default,
             string? cursor = default,
             int? limit = default,
             string? @ref = default,
@@ -115,6 +126,7 @@ namespace Baseten
                 client: HttpClient);
             PrepareGetVolumesSyncsArguments(
                 httpClient: HttpClient,
+                hosting: ref hosting,
                 cursor: ref cursor,
                 limit: ref limit,
                 @ref: ref @ref);
@@ -146,6 +158,7 @@ namespace Baseten
                                 path: "/v1/volumes/syncs",
                                 baseUri: HttpClient.BaseAddress);
                             __pathBuilder
+                                .AddOptionalParameter("hosting", hosting?.ToValueString())
                                 .AddOptionalParameter("cursor", cursor)
                                 .AddOptionalParameter("limit", limit?.ToString())
                                 .AddOptionalParameter("ref", @ref)
@@ -190,6 +203,7 @@ namespace Baseten
                 PrepareGetVolumesSyncsRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
+                    hosting: hosting,
                     cursor: cursor,
                     limit: limit,
                     @ref: @ref);

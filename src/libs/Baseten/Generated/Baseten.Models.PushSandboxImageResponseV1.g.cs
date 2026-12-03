@@ -37,7 +37,7 @@ namespace Baseten
         public string? UploadUrl { get; set; }
 
         /// <summary>
-        /// Headers the source archive upload must send, in addition to Content-Type, with exactly these names and values. Present only with upload_url, when memory or volume was set. upload_url is signed for these headers, so storage rejects an upload that omits or changes them. Treat names and values as opaque.
+        /// Headers the source archive upload must send, in addition to Content-Type, with exactly these names and values. Always present with upload_url. upload_url is signed for these headers, so storage rejects an upload that omits or changes them. Treat names and values as opaque.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("upload_headers")]
         public global::System.Collections.Generic.Dictionary<string, string>? UploadHeaders { get; set; }
@@ -72,7 +72,7 @@ namespace Baseten
         /// Example: https://uploads.b10.run/images/base-image/20260916212658/source.zip?expires=2026-09-16T22%3A26%3A58Z&amp;signature=demo-not-a-valid-upload-signature
         /// </param>
         /// <param name="uploadHeaders">
-        /// Headers the source archive upload must send, in addition to Content-Type, with exactly these names and values. Present only with upload_url, when memory or volume was set. upload_url is signed for these headers, so storage rejects an upload that omits or changes them. Treat names and values as opaque.
+        /// Headers the source archive upload must send, in addition to Content-Type, with exactly these names and values. Always present with upload_url. upload_url is signed for these headers, so storage rejects an upload that omits or changes them. Treat names and values as opaque.
         /// </param>
         /// <param name="image">
         /// Registered image reference including its tag, when available. Tags are assigned by the service; GET /sandboxes/images/{image_name}/tags returns the available tags once processing completes.<br/>

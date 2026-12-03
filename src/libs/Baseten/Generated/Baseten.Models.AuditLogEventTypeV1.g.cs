@@ -247,6 +247,18 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TeamCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         TelemetryExportCreated,
         /// <summary>
         ///
@@ -280,6 +292,10 @@ namespace Baseten
         ///
         /// </summary>
         UserRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        UserRemovedFromTeam,
         /// <summary>
         ///
         /// </summary>
@@ -397,6 +413,9 @@ namespace Baseten
                 AuditLogEventTypeV1.ServiceAccountDeleted => "SERVICE_ACCOUNT_DELETED",
                 AuditLogEventTypeV1.ServiceAccountUpdated => "SERVICE_ACCOUNT_UPDATED",
                 AuditLogEventTypeV1.SshCertificateSigned => "SSH_CERTIFICATE_SIGNED",
+                AuditLogEventTypeV1.TeamCreated => "TEAM_CREATED",
+                AuditLogEventTypeV1.TeamDeleted => "TEAM_DELETED",
+                AuditLogEventTypeV1.TeamUpdated => "TEAM_UPDATED",
                 AuditLogEventTypeV1.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEventTypeV1.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
                 AuditLogEventTypeV1.TelemetryExportUpdated => "TELEMETRY_EXPORT_UPDATED",
@@ -406,6 +425,7 @@ namespace Baseten
                 AuditLogEventTypeV1.UserInvited => "USER_INVITED",
                 AuditLogEventTypeV1.UserJoinedOrganization => "USER_JOINED_ORGANIZATION",
                 AuditLogEventTypeV1.UserRemoved => "USER_REMOVED",
+                AuditLogEventTypeV1.UserRemovedFromTeam => "USER_REMOVED_FROM_TEAM",
                 AuditLogEventTypeV1.UserRoleUpdated => "USER_ROLE_UPDATED",
                 AuditLogEventTypeV1.UserTeamRoleUpdated => "USER_TEAM_ROLE_UPDATED",
                 AuditLogEventTypeV1.VolumeDeleted => "VOLUME_DELETED",
@@ -486,6 +506,9 @@ namespace Baseten
                 "SERVICE_ACCOUNT_DELETED" => AuditLogEventTypeV1.ServiceAccountDeleted,
                 "SERVICE_ACCOUNT_UPDATED" => AuditLogEventTypeV1.ServiceAccountUpdated,
                 "SSH_CERTIFICATE_SIGNED" => AuditLogEventTypeV1.SshCertificateSigned,
+                "TEAM_CREATED" => AuditLogEventTypeV1.TeamCreated,
+                "TEAM_DELETED" => AuditLogEventTypeV1.TeamDeleted,
+                "TEAM_UPDATED" => AuditLogEventTypeV1.TeamUpdated,
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEventTypeV1.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEventTypeV1.TelemetryExportDeleted,
                 "TELEMETRY_EXPORT_UPDATED" => AuditLogEventTypeV1.TelemetryExportUpdated,
@@ -495,6 +518,7 @@ namespace Baseten
                 "USER_INVITED" => AuditLogEventTypeV1.UserInvited,
                 "USER_JOINED_ORGANIZATION" => AuditLogEventTypeV1.UserJoinedOrganization,
                 "USER_REMOVED" => AuditLogEventTypeV1.UserRemoved,
+                "USER_REMOVED_FROM_TEAM" => AuditLogEventTypeV1.UserRemovedFromTeam,
                 "USER_ROLE_UPDATED" => AuditLogEventTypeV1.UserRoleUpdated,
                 "USER_TEAM_ROLE_UPDATED" => AuditLogEventTypeV1.UserTeamRoleUpdated,
                 "VOLUME_DELETED" => AuditLogEventTypeV1.VolumeDeleted,

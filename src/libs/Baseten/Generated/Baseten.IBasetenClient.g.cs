@@ -48,6 +48,11 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        public DrivesClient Drives { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public ImagesClient Images { get; }
 
         /// <summary>

@@ -13,6 +13,7 @@ internal static partial class ApiCommand
         var command = new Command("api", "Generated endpoint commands.");
 
                          command.Subcommands.Add(DefaultApiGroupCommand.Create());
+                         command.Subcommands.Add(DrivesApiGroupCommand.Create());
                          command.Subcommands.Add(ImagesApiGroupCommand.Create());
                          command.Subcommands.Add(PreviewsApiGroupCommand.Create());
                          command.Subcommands.Add(SandboxesApiGroupCommand.Create());

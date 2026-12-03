@@ -20,6 +20,12 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("export_type")]
+        public global::Baseten.AuditLogEventTelemetryExportUpdatedV1ExportType? ExportType { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         /// <default>"TELEMETRY_EXPORT_UPDATED"</default>
         [global::System.Text.Json.Serialization.JsonPropertyName("event_type")]
         public string EventType { get; set; } = "TELEMETRY_EXPORT_UPDATED";
@@ -48,6 +54,7 @@ namespace Baseten
         /// </summary>
         /// <param name="telemetryExportConfigurationId"></param>
         /// <param name="credentialRotated"></param>
+        /// <param name="exportType"></param>
         /// <param name="enabled"></param>
         /// <param name="eventType"></param>
 #if NET7_0_OR_GREATER
@@ -56,10 +63,12 @@ namespace Baseten
         public AuditLogEventTelemetryExportUpdatedV1(
             string telemetryExportConfigurationId,
             bool credentialRotated,
+            global::Baseten.AuditLogEventTelemetryExportUpdatedV1ExportType? exportType,
             bool? enabled,
             string eventType = "TELEMETRY_EXPORT_UPDATED")
         {
             this.TelemetryExportConfigurationId = telemetryExportConfigurationId ?? throw new global::System.ArgumentNullException(nameof(telemetryExportConfigurationId));
+            this.ExportType = exportType;
             this.EventType = eventType;
             this.CredentialRotated = credentialRotated;
             this.Enabled = enabled;

@@ -11,6 +11,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        Drives,
+        /// <summary>
+        ///
+        /// </summary>
         Sandboxes,
     }
 
@@ -26,6 +30,7 @@ namespace Baseten
         {
             return value switch
             {
+                TokenScopeV1.Drives => "drives",
                 TokenScopeV1.Sandboxes => "sandboxes",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -37,6 +42,7 @@ namespace Baseten
         {
             return value switch
             {
+                "drives" => TokenScopeV1.Drives,
                 "sandboxes" => TokenScopeV1.Sandboxes,
                 _ => null,
             };
