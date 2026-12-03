@@ -9,7 +9,7 @@ namespace Baseten
     public sealed partial class SandboxFilesystemV1
     {
         /// <summary>
-        /// Maximum memory the filesystem can use, as a percentage of the sandbox memory (e.g. "80%"), a size (e.g. "2Gi") or a number of Mi (e.g. 2048). Defaults to 50%.<br/>
+        /// Maximum memory the filesystem can use, as a percentage of the sandbox memory (e.g. "80%"), a size (e.g. "2Gi") or a number of Mi (e.g. 2048). Defaults to 80%.<br/>
         /// Example: 80%
         /// </summary>
         /// <example>80%</example>
@@ -27,7 +27,7 @@ namespace Baseten
         /// Initializes a new instance of the <see cref="SandboxFilesystemV1" /> class.
         /// </summary>
         /// <param name="maxMemoryUsage">
-        /// Maximum memory the filesystem can use, as a percentage of the sandbox memory (e.g. "80%"), a size (e.g. "2Gi") or a number of Mi (e.g. 2048). Defaults to 50%.<br/>
+        /// Maximum memory the filesystem can use, as a percentage of the sandbox memory (e.g. "80%"), a size (e.g. "2Gi") or a number of Mi (e.g. 2048). Defaults to 80%.<br/>
         /// Example: 80%
         /// </param>
 #if NET7_0_OR_GREATER

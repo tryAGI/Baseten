@@ -44,12 +44,11 @@ namespace Baseten
         public string? OwnerTeamId { get; set; }
 
         /// <summary>
-        /// A service account's access, as recorded on a service account event. Not itself an event<br/>
-        /// payload.
+        /// Null when the account's access comes from its role assignments.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("preset_permissions")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Baseten.AuditLogEventServiceAccountPresetPermissionsV1 PresetPermissions { get; set; }
+        public global::Baseten.AuditLogEventServiceAccountPresetPermissionsV1? PresetPermissions { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -62,16 +61,16 @@ namespace Baseten
         /// </summary>
         /// <param name="serviceAccountId"></param>
         /// <param name="name"></param>
-        /// <param name="presetPermissions">
-        /// A service account's access, as recorded on a service account event. Not itself an event<br/>
-        /// payload.
-        /// </param>
         /// <param name="description">
         /// Null when the account was created without one.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="ownerTeamId">
         /// The team that owns the account. Null for an organization account.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="presetPermissions">
+        /// Null when the account's access comes from its role assignments.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="eventType"></param>
@@ -81,9 +80,9 @@ namespace Baseten
         public AuditLogEventServiceAccountCreatedV1(
             string serviceAccountId,
             string name,
-            global::Baseten.AuditLogEventServiceAccountPresetPermissionsV1 presetPermissions,
             string? description,
             string? ownerTeamId,
+            global::Baseten.AuditLogEventServiceAccountPresetPermissionsV1? presetPermissions,
             string eventType = "SERVICE_ACCOUNT_CREATED")
         {
             this.EventType = eventType;
@@ -91,7 +90,7 @@ namespace Baseten
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Description = description;
             this.OwnerTeamId = ownerTeamId;
-            this.PresetPermissions = presetPermissions ?? throw new global::System.ArgumentNullException(nameof(presetPermissions));
+            this.PresetPermissions = presetPermissions;
         }
 
         /// <summary>

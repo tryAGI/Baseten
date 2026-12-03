@@ -117,7 +117,7 @@ Creates a service account that workload identity federation tokens act as. It's 
                                     name: name,
                                     description: description,
                                     teamId: teamId,
-                                    presetPermissions: presetPermissions!,
+                                    presetPermissions: presetPermissions,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 

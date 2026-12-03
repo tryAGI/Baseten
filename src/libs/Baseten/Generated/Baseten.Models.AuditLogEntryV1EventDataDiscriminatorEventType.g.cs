@@ -247,6 +247,18 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TeamCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         TelemetryExportCreated,
         /// <summary>
         ///
@@ -280,6 +292,10 @@ namespace Baseten
         ///
         /// </summary>
         UserRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        UserRemovedFromTeam,
         /// <summary>
         ///
         /// </summary>
@@ -397,6 +413,9 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.ServiceAccountDeleted => "SERVICE_ACCOUNT_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ServiceAccountUpdated => "SERVICE_ACCOUNT_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.SshCertificateSigned => "SSH_CERTIFICATE_SIGNED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TeamCreated => "TEAM_CREATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TeamDeleted => "TEAM_DELETED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TeamUpdated => "TEAM_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportUpdated => "TELEMETRY_EXPORT_UPDATED",
@@ -406,6 +425,7 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserInvited => "USER_INVITED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserJoinedOrganization => "USER_JOINED_ORGANIZATION",
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserRemoved => "USER_REMOVED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.UserRemovedFromTeam => "USER_REMOVED_FROM_TEAM",
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserRoleUpdated => "USER_ROLE_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserTeamRoleUpdated => "USER_TEAM_ROLE_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.VolumeDeleted => "VOLUME_DELETED",
@@ -486,6 +506,9 @@ namespace Baseten
                 "SERVICE_ACCOUNT_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.ServiceAccountDeleted,
                 "SERVICE_ACCOUNT_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ServiceAccountUpdated,
                 "SSH_CERTIFICATE_SIGNED" => AuditLogEntryV1EventDataDiscriminatorEventType.SshCertificateSigned,
+                "TEAM_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamCreated,
+                "TEAM_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamDeleted,
+                "TEAM_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamUpdated,
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted,
                 "TELEMETRY_EXPORT_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportUpdated,
@@ -495,6 +518,7 @@ namespace Baseten
                 "USER_INVITED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserInvited,
                 "USER_JOINED_ORGANIZATION" => AuditLogEntryV1EventDataDiscriminatorEventType.UserJoinedOrganization,
                 "USER_REMOVED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserRemoved,
+                "USER_REMOVED_FROM_TEAM" => AuditLogEntryV1EventDataDiscriminatorEventType.UserRemovedFromTeam,
                 "USER_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserRoleUpdated,
                 "USER_TEAM_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserTeamRoleUpdated,
                 "VOLUME_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeDeleted,

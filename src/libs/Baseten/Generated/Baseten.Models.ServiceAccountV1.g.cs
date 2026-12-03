@@ -37,11 +37,11 @@ namespace Baseten
         public string? TeamId { get; set; }
 
         /// <summary>
-        /// What the service account may do. Temporary; may be removed once fine-grained access control is available.
+        /// What the service account may do. Null when its access comes from its role assignments instead. Temporary; may be removed once fine-grained access control is available.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("preset_permissions")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Baseten.ServiceAccountPresetPermissionsV1 PresetPermissions { get; set; }
+        public global::Baseten.ServiceAccountPresetPermissionsV1? PresetPermissions { get; set; }
 
         /// <summary>
         /// Whether the account is disabled. A disabled account can't be used.
@@ -86,9 +86,6 @@ namespace Baseten
         /// <param name="name">
         /// Name, unique in the organization
         /// </param>
-        /// <param name="presetPermissions">
-        /// What the service account may do. Temporary; may be removed once fine-grained access control is available.
-        /// </param>
         /// <param name="disabled">
         /// Whether the account is disabled. A disabled account can't be used.
         /// </param>
@@ -106,6 +103,10 @@ namespace Baseten
         /// The team that owns the account. Null for an organization account.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="presetPermissions">
+        /// What the service account may do. Null when its access comes from its role assignments instead. Temporary; may be removed once fine-grained access control is available.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="lastUsedAt">
         /// Last time a request authenticated as this account, to within an hour. Null until the first.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -116,19 +117,19 @@ namespace Baseten
         public ServiceAccountV1(
             string id,
             string name,
-            global::Baseten.ServiceAccountPresetPermissionsV1 presetPermissions,
             bool disabled,
             global::System.DateTime createdAt,
             global::System.DateTime updatedAt,
             string? description,
             string? teamId,
+            global::Baseten.ServiceAccountPresetPermissionsV1? presetPermissions,
             global::System.DateTime? lastUsedAt)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.Description = description;
             this.TeamId = teamId;
-            this.PresetPermissions = presetPermissions ?? throw new global::System.ArgumentNullException(nameof(presetPermissions));
+            this.PresetPermissions = presetPermissions;
             this.Disabled = disabled;
             this.LastUsedAt = lastUsedAt;
             this.CreatedAt = createdAt;

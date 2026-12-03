@@ -9,7 +9,7 @@ namespace Baseten
     public sealed partial class CreateTokenRequestV1
     {
         /// <summary>
-        /// What the token should grant access to. Only `sandboxes` is supported today; the token then authenticates against the sandbox API.
+        /// What the token should grant access to: `sandboxes`, `drives`, or both.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("scopes")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -25,7 +25,7 @@ namespace Baseten
         /// Initializes a new instance of the <see cref="CreateTokenRequestV1" /> class.
         /// </summary>
         /// <param name="scopes">
-        /// What the token should grant access to. Only `sandboxes` is supported today; the token then authenticates against the sandbox API.
+        /// What the token should grant access to: `sandboxes`, `drives`, or both.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

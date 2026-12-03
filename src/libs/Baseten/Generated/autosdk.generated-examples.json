@@ -2,17 +2,72 @@
   "Examples": [
     {
       "Order": 1,
+      "Title": "Create a drive",
+      "Slug": "createdrive",
+      "Description": "Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. Drives must be enabled for the team (403 otherwise).",
+      "Language": "csharp",
+      "Code": "using var client = new BasetenClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Baseten.CreateDriveRequestV1\u003E(\n    @\u0022{\n  \u0022\u0022name\u0022\u0022: \u0022\u0022shared-data\u0022\u0022,\n  \u0022\u0022region\u0022\u0022: \u0022\u0022us-pdx-1\u0022\u0022,\n  \u0022\u0022labels\u0022\u0022: {\n    \u0022\u0022project\u0022\u0022: \u0022\u0022api-review\u0022\u0022\n  }\n}\u0022)!;\n\nvar response = await client.Drives.CreateDriveAsync(\n    request: request\n);\n\n// Example response:\n// {\n//   \u0022name\u0022: \u0022shared-data\u0022,\n//   \u0022region\u0022: \u0022us-pdx-1\u0022,\n//   \u0022status\u0022: \u0022DEPLOYED\u0022,\n//   \u0022labels\u0022: {\n//     \u0022project\u0022: \u0022api-review\u0022\n//   },\n//   \u0022created_at\u0022: \u00222026-10-12T12:00:00Z\u0022,\n//   \u0022updated_at\u0022: \u00222026-10-12T12:00:00Z\u0022,\n//   \u0022created_by\u0022: \u0022sandbox-automation\u0022,\n//   \u0022updated_by\u0022: \u0022sandbox-automation\u0022\n// }",
+      "Format": "sdk",
+      "OperationId": "CreateDrive",
+      "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 2,
+      "Title": "Delete a drive",
+      "Slug": "deletedrive",
+      "Description": "Permanently delete the drive and its data asynchronously. The returned resource has status DELETING.",
+      "Language": "http",
+      "Code": "### Delete a drive\n# @name DeleteDrive\nDELETE {{host}}/v1/drives/instances/{{drive_name}}?team_id={{team_id}}\nAuthorization: Bearer {{token}}\nX-Team-Id: {{X-Team-Id}}\nAccept: application/json\n\n## Responses\n# 202\n# Description: Request accepted.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid authentication. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 403\n# Description: Insufficient permissions. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 404\n# Description: Resource not found. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 429\n# Description: Request limit exceeded. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 500\n# Description: Internal server error. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "DeleteDrive",
+      "Setup": null
+    },
+    {
+      "Order": 3,
+      "Title": "Get a drive",
+      "Slug": "getdrive",
+      "Description": "Return the drive and its status.",
+      "Language": "http",
+      "Code": "### Get a drive\n# @name GetDrive\nGET {{host}}/v1/drives/instances/{{drive_name}}?team_id={{team_id}}\nAuthorization: Bearer {{token}}\nX-Team-Id: {{X-Team-Id}}\nAccept: application/json\n\n## Responses\n# 200\n# Description: Successful operation.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid authentication. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 403\n# Description: Insufficient permissions. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 404\n# Description: Resource not found. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 429\n# Description: Request limit exceeded. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 500\n# Description: Internal server error. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "GetDrive",
+      "Setup": null
+    },
+    {
+      "Order": 4,
+      "Title": "List drives",
+      "Slug": "listdrives",
+      "Description": "Return a cursor-paginated page of drives, newest first. Keep q and status unchanged when following a cursor.",
+      "Language": "csharp",
+      "Code": "using var client = new BasetenClient(apiKey);\nvar response = await client.Drives.ListDrivesAsync();\n\n// Example response:\n// {\n//   \u0022items\u0022: [\n//     {\n//       \u0022name\u0022: \u0022shared-data\u0022,\n//       \u0022region\u0022: \u0022us-pdx-1\u0022,\n//       \u0022status\u0022: \u0022DEPLOYED\u0022,\n//       \u0022labels\u0022: {\n//         \u0022project\u0022: \u0022api-review\u0022\n//       },\n//       \u0022created_at\u0022: \u00222026-10-12T12:00:00Z\u0022,\n//       \u0022updated_at\u0022: \u00222026-10-12T12:00:00Z\u0022,\n//       \u0022created_by\u0022: \u0022sandbox-automation\u0022,\n//       \u0022updated_by\u0022: \u0022sandbox-automation\u0022\n//     }\n//   ],\n//   \u0022pagination\u0022: {\n//     \u0022has_more\u0022: false\n//   }\n// }",
+      "Format": "sdk",
+      "OperationId": "ListDrives",
+      "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 5,
+      "Title": "Update a drive",
+      "Slug": "updatedrive",
+      "Description": "Replace the labels of the drive. The name and region are immutable; supplying either returns 400.",
+      "Language": "http",
+      "Code": "### Update a drive\n# @name UpdateDrive\nPATCH {{host}}/v1/drives/instances/{{drive_name}}?team_id={{team_id}}\nAuthorization: Bearer {{token}}\nX-Team-Id: {{X-Team-Id}}\nContent-Type: application/json\nAccept: application/json\n\n{\n  \u0022labels\u0022: {\n    \u0022project\u0022: \u0022api-review\u0022,\n    \u0022owner\u0022: \u0022data\u0022\n  }\n}\n\n## Responses\n# 200\n# Description: Successful operation.\n# Content-Type: application/json\n# 400\n# Description: Invalid request. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid authentication. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 403\n# Description: Insufficient permissions. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 404\n# Description: Resource not found. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 429\n# Description: Request limit exceeded. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 500\n# Description: Internal server error. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "UpdateDrive",
+      "Setup": null
+    },
+    {
+      "Order": 6,
       "Title": "Clean up unused images",
       "Slug": "cleanupimages",
-      "Description": "Remove unused sandbox image versions. Versions referenced by active deployments are preserved. One call runs for a limited time; when has_more is true, only part of the unused versions were removed and the call should be repeated.",
+      "Description": "Remove unused sandbox image versions. Versions referenced by active deployments are preserved. One call runs for a limited time; when has_more is true, only part of the unused versions were removed and the call should be repeated. Images are never removed automatically, only by this call or an explicit delete, so an image does not need a running sandbox to be kept.",
       "Language": "csharp",
-      "Code": "using var client = new BasetenClient(apiKey);\nvar response = await client.Images.CleanupImagesAsync();\n\n// Example response:\n// {\n//   \u0022deleted\u0022: 3,\n//   \u0022message\u0022: \u0022Removed 3 unused image versions. Image versions used by active sandboxes were retained.\u0022\n// }",
+      "Code": "using var client = new BasetenClient(apiKey);\nvar response = await client.Images.CleanupImagesAsync();\n\n// Example response:\n// {\n//   \u0022deleted\u0022: 3,\n//   \u0022message\u0022: \u0022Successfully deleted 3 unused image(s)\u0022\n// }",
       "Format": "sdk",
       "OperationId": "CleanupImages",
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 2,
+      "Order": 7,
       "Title": "Delete a sandbox image",
       "Slug": "deleteimage",
       "Description": "Delete the image repository and all its tags. Reject deletion if any version is referenced by an active deployment. Return the deleted image.",
@@ -23,7 +78,7 @@
       "Setup": null
     },
     {
-      "Order": 3,
+      "Order": 8,
       "Title": "Delete an image tag",
       "Slug": "deleteimagetag",
       "Description": "Delete a specific image version. Reject deletion if the version is referenced by an active deployment. Return the updated repository summary. Use the tag listing endpoint for remaining image versions.",
@@ -34,7 +89,7 @@
       "Setup": null
     },
     {
-      "Order": 4,
+      "Order": 9,
       "Title": "Get a sandbox image",
       "Slug": "getimage",
       "Description": "Return the repository summary and processing status. Use the tag listing endpoint for image versions.",
@@ -45,7 +100,7 @@
       "Setup": null
     },
     {
-      "Order": 5,
+      "Order": 10,
       "Title": "Get image build logs",
       "Slug": "getimagebuildlogs",
       "Description": "Return one page of logs from the latest recorded build of this image, including failed builds, newest first. Logs may take a short time to appear. Defaults to the last 24 hours; the requested time range must not exceed 7 days. Keep start_time and end_time fixed when paging with offset. A new build changes the log source; this endpoint does not retrieve a historical build by ID. While a new upload is waiting to start, logs may still refer to the preceding build. Older builds without a recorded environment use image-level build logs within the requested time range.",
@@ -56,7 +111,7 @@
       "Setup": null
     },
     {
-      "Order": 6,
+      "Order": 11,
       "Title": "List image tags",
       "Slug": "listimagetags",
       "Description": "Return one cursor-paginated page of image versions.",
@@ -67,7 +122,7 @@
       "Setup": null
     },
     {
-      "Order": 7,
+      "Order": 12,
       "Title": "List sandbox images",
       "Slug": "listimages",
       "Description": "Return one cursor-paginated page of image repository summaries. Tags are listed separately. Pages can be empty when non-sandbox repositories are excluded; follow pagination.cursor while pagination.has_more is true. Prefix search forces ascending name order.",
@@ -78,7 +133,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 8,
+      "Order": 13,
       "Title": "List built-in sandbox images",
       "Slug": "listsandboxlibraryimages",
       "Description": "Return the built-in sandbox images, the same for every team, so no team is selected. Use the image field directly as the image of a sandbox, without building or pushing it. Hidden and upcoming images are excluded.",
@@ -89,7 +144,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 9,
+      "Order": 14,
       "Title": "Push a sandbox image",
       "Slug": "pushimage",
       "Description": "With image supplied, import the registry image asynchronously. Otherwise return an upload URL for a ZIP source archive containing its Dockerfile and build context. The uploaded ZIP archive must not exceed 5 GB. Processing starts after upload. No sandbox is created. Poll the image until BUILT or FAILED. Set memory and volume to size the temporary environment that builds or imports the image; for a source archive, upload with the returned upload_headers.",
@@ -100,7 +155,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 10,
+      "Order": 15,
       "Title": "Create a sandbox preview",
       "Slug": "createsandboxpreview",
       "Description": "Expose a port of the sandbox on an HTTPS URL. A public preview is reachable by anyone with the URL. A private preview requires a preview token, created with the tokens endpoint and sent as the preview_token query parameter; the first request sets a cookie so a browser can keep navigating without it. Port 80 and the sandbox\u0027s reserved system ports are rejected, and port 443 must stay private. Without a name, the name is generated from the sandbox name and port, or is public-\u003Cport\u003E or private-\u003Cport\u003E when create_if_not_exists is true.",
@@ -111,7 +166,7 @@
       "Setup": null
     },
     {
-      "Order": 11,
+      "Order": 16,
       "Title": "Create a preview token",
       "Slug": "createsandboxpreviewtoken",
       "Description": "Create a token granting access to a private preview until expires_at. Append it to the preview URL as ?preview_token=\u003Ctoken\u003E.",
@@ -122,7 +177,7 @@
       "Setup": null
     },
     {
-      "Order": 12,
+      "Order": 17,
       "Title": "Delete a sandbox preview",
       "Slug": "deletesandboxpreview",
       "Description": "Delete the preview and revoke its tokens. The URL stops serving immediately. Return the deleted preview, with status TERMINATED, or DELETING while a preview with many tokens finishes in the background.",
@@ -133,7 +188,7 @@
       "Setup": null
     },
     {
-      "Order": 13,
+      "Order": 18,
       "Title": "Delete a preview token",
       "Slug": "deletesandboxpreviewtoken",
       "Description": "Revoke the token. Requests using it are rejected immediately.",
@@ -144,7 +199,7 @@
       "Setup": null
     },
     {
-      "Order": 14,
+      "Order": 19,
       "Title": "Get a sandbox preview",
       "Slug": "getsandboxpreview",
       "Description": "Return the preview configuration, URL and status.",
@@ -155,7 +210,7 @@
       "Setup": null
     },
     {
-      "Order": 15,
+      "Order": 20,
       "Title": "List preview tokens",
       "Slug": "listsandboxpreviewtokens",
       "Description": "Return the tokens of a private preview in the paginated list format, including expired tokens until they are removed. cursor and limit are accepted but not applied yet; all tokens fit on one page, so has_more is false. Follow pagination.cursor while has_more is true to stay compatible when they are applied.",
@@ -166,7 +221,7 @@
       "Setup": null
     },
     {
-      "Order": 16,
+      "Order": 21,
       "Title": "List sandbox previews",
       "Slug": "listsandboxpreviews",
       "Description": "Return the previews of the sandbox in the paginated list format. cursor and limit are accepted but not applied yet; all previews fit on one page, so has_more is false. Follow pagination.cursor while has_more is true to stay compatible when they are applied.",
@@ -177,7 +232,7 @@
       "Setup": null
     },
     {
-      "Order": 17,
+      "Order": 22,
       "Title": "Update a sandbox preview",
       "Slug": "updatesandboxpreview",
       "Description": "Partially update the preview. Omitted fields remain unchanged; supplied header maps replace their previous values. The URL does not change. Setting ttl or expires_at replaces any previous expiration and restarts it from now. The name and port are immutable; supplying either returns 400.",
@@ -188,7 +243,7 @@
       "Setup": null
     },
     {
-      "Order": 18,
+      "Order": 23,
       "Title": "Create a sandbox",
       "Slug": "createsandbox",
       "Description": "Create a sandbox with an optional client-provided name, generated by the server when omitted. The request waits briefly for deployment, then returns the created resource. Deployment may continue after the response; inspect status to determine readiness. Names belonging to failed or terminated sandboxes can be reused; an active sandbox reserves its name. Every field is optional. The server applies image and memory defaults; SDKs should omit fields the caller did not set. A request with no body creates a sandbox from baseten/base-image:latest, the built-in image with the sandbox execution API ready to use, with 4096 MB of memory. It is available directly; no image build, push, or GET /v1/sandboxes/images is needed. Use the returned url to execute commands with your authentication token as a Bearer token, not your Baseten API key.",
@@ -199,7 +254,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 19,
+      "Order": 24,
       "Title": "Delete a sandbox",
       "Slug": "deletesandbox",
       "Description": "Permanently delete the sandbox and its local data asynchronously. The returned resource has status DELETING.",
@@ -210,18 +265,18 @@
       "Setup": null
     },
     {
-      "Order": 20,
+      "Order": 25,
       "Title": "Get a sandbox",
       "Slug": "getsandbox",
       "Description": "Return the sandbox configuration and status.",
       "Language": "http",
-      "Code": "### Get a sandbox\n# @name GetSandbox\nGET {{host}}/v1/sandboxes/instances/{{sandbox_name}}?team_id={{team_id}}\u0026show_secrets=false\nAuthorization: Bearer {{token}}\nX-Team-Id: {{X-Team-Id}}\nAccept: application/json\n\n## Responses\n# 200\n# Description: Successful operation.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid authentication. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 403\n# Description: Insufficient permissions. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 404\n# Description: Resource not found. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 429\n# Description: Request limit exceeded. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 500\n# Description: Internal server error. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json",
+      "Code": "### Get a sandbox\n# @name GetSandbox\nGET {{host}}/v1/sandboxes/instances/{{sandbox_name}}?team_id={{team_id}}\nAuthorization: Bearer {{token}}\nX-Team-Id: {{X-Team-Id}}\nAccept: application/json\n\n## Responses\n# 200\n# Description: Successful operation.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid authentication. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 403\n# Description: Insufficient permissions. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 404\n# Description: Resource not found. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 429\n# Description: Request limit exceeded. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json\n# 500\n# Description: Internal server error. Returns a JSON error with code, message, and optional details.\n# Content-Type: application/json",
       "Format": "http",
       "OperationId": "GetSandbox",
       "Setup": null
     },
     {
-      "Order": 21,
+      "Order": 26,
       "Title": "Get sandbox configuration",
       "Slug": "getsandboxconfiguration",
       "Description": "Return available Carbon-compatible sandbox regions. Configuration is the same for every team, so no team is selected. Only enabled regions supporting Carbon are returned. This describes regional capability, not the runtime selected for a particular team or sandbox. Region configuration is cached for up to 30 seconds.",
@@ -232,7 +287,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 22,
+      "Order": 27,
       "Title": "List sandboxes",
       "Slug": "listsandboxes",
       "Description": "Return a cursor-paginated page of sandboxes. Terminated sandboxes are hidden by default.",
@@ -243,7 +298,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 23,
+      "Order": 28,
       "Title": "Update a sandbox",
       "Slug": "updatesandbox",
       "Description": "Partially update configuration. Omitted fields remain unchanged; supplied arrays and maps replace their previous values. Structured objects update only supplied fields. The name, memory, region, image, ports, filesystem, and volumes are immutable after creation. Supplying any of these fields returns 400, including unchanged, empty, or null values.",
@@ -254,7 +309,7 @@
       "Setup": null
     },
     {
-      "Order": 24,
+      "Order": 29,
       "Title": "Create a volume",
       "Slug": "createsandboxvolume",
       "Description": "Create a persistent volume that outlives the sandboxes it is mounted in. Mount it at sandbox creation with the volumes field; a volume is mounted in at most one sandbox at a time and must be in the same region. The name is generated when omitted. Volume size and count are limited by the team\u0027s plan.",
@@ -265,7 +320,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 25,
+      "Order": 30,
       "Title": "Delete a volume",
       "Slug": "deletesandboxvolume",
       "Description": "Permanently delete the volume and its data asynchronously. The returned resource has status DELETING. A volume mounted in a sandbox cannot be deleted (409); delete the sandbox first. Repeating the call while it is deleting returns the same resource.",
@@ -276,7 +331,7 @@
       "Setup": null
     },
     {
-      "Order": 26,
+      "Order": 31,
       "Title": "Get a volume",
       "Slug": "getsandboxvolume",
       "Description": "Return the volume, its status and the sandbox it is mounted in, if any.",
@@ -287,7 +342,7 @@
       "Setup": null
     },
     {
-      "Order": 27,
+      "Order": 32,
       "Title": "List volumes",
       "Slug": "listsandboxvolumes",
       "Description": "Return a cursor-paginated page of persistent volumes, newest first. Keep q and status unchanged when following a cursor.",
@@ -298,7 +353,7 @@
       "Setup": "This example assumes \u0060using Baseten;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 28,
+      "Order": 33,
       "Title": "Update a volume",
       "Slug": "updatesandboxvolume",
       "Description": "Grow the volume or replace its labels. size can only increase. The name and region are immutable; supplying either returns 400.",

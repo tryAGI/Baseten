@@ -5,7 +5,7 @@ namespace Baseten
 {
     /// <summary>
     /// Result of cleaning up unused sandbox images.<br/>
-    /// Example: {"deleted":3,"message":"Removed 3 unused image versions. Image versions used by active sandboxes were retained."}
+    /// Example: {"deleted":3,"message":"Successfully deleted 3 unused image(s)"}
     /// </summary>
     public sealed partial class CleanupSandboxImagesResponseV1
     {
@@ -20,9 +20,9 @@ namespace Baseten
 
         /// <summary>
         /// Human-readable cleanup result.<br/>
-        /// Example: Removed 3 unused image versions. Image versions used by active sandboxes were retained.
+        /// Example: Successfully deleted 3 unused image(s)
         /// </summary>
-        /// <example>Removed 3 unused image versions. Image versions used by active sandboxes were retained.</example>
+        /// <example>Successfully deleted 3 unused image(s)</example>
         [global::System.Text.Json.Serialization.JsonPropertyName("message")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Message { get; set; }
@@ -58,7 +58,7 @@ namespace Baseten
         /// </param>
         /// <param name="message">
         /// Human-readable cleanup result.<br/>
-        /// Example: Removed 3 unused image versions. Image versions used by active sandboxes were retained.
+        /// Example: Successfully deleted 3 unused image(s)
         /// </param>
         /// <param name="remaining">
         /// Number of unused image versions left for a next call.<br/>

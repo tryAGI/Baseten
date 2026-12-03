@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// Deletes a secret by name<br/>
-        /// Deletes a secret by name in the specified team, or in the caller's organization default team when no team is specified.
+        /// Deletes a secret by name in the specified team. When no team is specified, credentials scoped to a team delete from that team and other callers from the organization's default team.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="secretName"></param>
@@ -25,7 +25,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Deletes a secret by name<br/>
-        /// Deletes a secret by name in the specified team, or in the caller's organization default team when no team is specified.
+        /// Deletes a secret by name in the specified team. When no team is specified, credentials scoped to a team delete from that team and other callers from the organization's default team.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="secretName"></param>

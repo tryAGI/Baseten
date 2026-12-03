@@ -44,7 +44,7 @@ internal static partial class DeleteTeamsByTeamIdSecretsBySecretNameCommandApiCo
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"delete-teams-by-team-id-secrets-by-secret-name", @"Deletes a secret by name
-Deletes a secret by name in the specified team, or in the caller's organization default team when no team is specified.");
+Deletes a secret by name in the specified team. When no team is specified, credentials scoped to a team delete from that team and other callers from the organization's default team.");
                         command.Arguments.Add(TeamId);
                         command.Arguments.Add(SecretName);
 
