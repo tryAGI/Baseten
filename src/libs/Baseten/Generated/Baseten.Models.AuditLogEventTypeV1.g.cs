@@ -311,6 +311,14 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        VolumeSyncCanceled,
+        /// <summary>
+        ///
+        /// </summary>
+        VolumeSyncCreated,
+        /// <summary>
+        ///
+        /// </summary>
         VolumeTagDeleted,
         /// <summary>
         ///
@@ -429,6 +437,8 @@ namespace Baseten
                 AuditLogEventTypeV1.UserRoleUpdated => "USER_ROLE_UPDATED",
                 AuditLogEventTypeV1.UserTeamRoleUpdated => "USER_TEAM_ROLE_UPDATED",
                 AuditLogEventTypeV1.VolumeDeleted => "VOLUME_DELETED",
+                AuditLogEventTypeV1.VolumeSyncCanceled => "VOLUME_SYNC_CANCELED",
+                AuditLogEventTypeV1.VolumeSyncCreated => "VOLUME_SYNC_CREATED",
                 AuditLogEventTypeV1.VolumeTagDeleted => "VOLUME_TAG_DELETED",
                 AuditLogEventTypeV1.VolumeTagSet => "VOLUME_TAG_SET",
                 AuditLogEventTypeV1.VolumeUpdated => "VOLUME_UPDATED",
@@ -522,6 +532,8 @@ namespace Baseten
                 "USER_ROLE_UPDATED" => AuditLogEventTypeV1.UserRoleUpdated,
                 "USER_TEAM_ROLE_UPDATED" => AuditLogEventTypeV1.UserTeamRoleUpdated,
                 "VOLUME_DELETED" => AuditLogEventTypeV1.VolumeDeleted,
+                "VOLUME_SYNC_CANCELED" => AuditLogEventTypeV1.VolumeSyncCanceled,
+                "VOLUME_SYNC_CREATED" => AuditLogEventTypeV1.VolumeSyncCreated,
                 "VOLUME_TAG_DELETED" => AuditLogEventTypeV1.VolumeTagDeleted,
                 "VOLUME_TAG_SET" => AuditLogEventTypeV1.VolumeTagSet,
                 "VOLUME_UPDATED" => AuditLogEventTypeV1.VolumeUpdated,

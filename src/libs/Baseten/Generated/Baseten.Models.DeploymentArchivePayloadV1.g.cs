@@ -89,6 +89,13 @@ namespace Baseten
         public bool? IsDevelopment { get; set; }
 
         /// <summary>
+        /// If true, create the deployment deactivated: its model and deployment IDs are returned, but nothing is built or started until it is activated with `POST /v1/models/{model_id}/deployments/{deployment_id}/activate`. Cannot be set with `is_development` or `environment_name`.<br/>
+        /// Default Value: false
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("deactivated")]
+        public bool? Deactivated { get; set; }
+
+        /// <summary>
         /// Autoscaling settings for the new deployment. The new deployment starts from the settings of the environment named by `environment_name` with these changes applied, and the environment keeps the result when the promotion completes. Requires `environment_name`.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -175,6 +182,10 @@ namespace Baseten
         /// If true, push as a development deployment: the model's single mutable dev slot, created if absent and overwritten in place otherwise. The following fields must be left at their defaults: `environment_name`, `preserve_env_instance_type`, `deployment_name`.<br/>
         /// Default Value: false
         /// </param>
+        /// <param name="deactivated">
+        /// If true, create the deployment deactivated: its model and deployment IDs are returned, but nothing is built or started until it is activated with `POST /v1/models/{model_id}/deployments/{deployment_id}/activate`. Cannot be set with `is_development` or `environment_name`.<br/>
+        /// Default Value: false
+        /// </param>
         /// <param name="autoscalingSettings">
         /// Autoscaling settings for the new deployment. The new deployment starts from the settings of the environment named by `environment_name` with these changes applied, and the environment keeps the result when the promotion completes. Requires `environment_name`.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -210,6 +221,7 @@ namespace Baseten
             string? deploymentName,
             object? labels,
             bool? isDevelopment,
+            bool? deactivated,
             global::Baseten.UpdateAutoscalingSettingsV1? autoscalingSettings,
             global::Baseten.UpdateRequestBackpressureSettingsV1? requestBackpressureSettings,
             global::Baseten.UpdateAutoscalingScheduleSettingsV1? autoscalingScheduleSettings,
@@ -227,6 +239,7 @@ namespace Baseten
             this.DeploymentName = deploymentName;
             this.Labels = labels;
             this.IsDevelopment = isDevelopment;
+            this.Deactivated = deactivated;
             this.AutoscalingSettings = autoscalingSettings;
             this.RequestBackpressureSettings = requestBackpressureSettings;
             this.AutoscalingScheduleSettings = autoscalingScheduleSettings;
