@@ -311,6 +311,14 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        VolumeSyncCanceled,
+        /// <summary>
+        ///
+        /// </summary>
+        VolumeSyncCreated,
+        /// <summary>
+        ///
+        /// </summary>
         VolumeTagDeleted,
         /// <summary>
         ///
@@ -429,6 +437,8 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserRoleUpdated => "USER_ROLE_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.UserTeamRoleUpdated => "USER_TEAM_ROLE_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.VolumeDeleted => "VOLUME_DELETED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.VolumeSyncCanceled => "VOLUME_SYNC_CANCELED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.VolumeSyncCreated => "VOLUME_SYNC_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.VolumeTagDeleted => "VOLUME_TAG_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.VolumeTagSet => "VOLUME_TAG_SET",
                 AuditLogEntryV1EventDataDiscriminatorEventType.VolumeUpdated => "VOLUME_UPDATED",
@@ -522,6 +532,8 @@ namespace Baseten
                 "USER_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserRoleUpdated,
                 "USER_TEAM_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.UserTeamRoleUpdated,
                 "VOLUME_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeDeleted,
+                "VOLUME_SYNC_CANCELED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeSyncCanceled,
+                "VOLUME_SYNC_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeSyncCreated,
                 "VOLUME_TAG_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeTagDeleted,
                 "VOLUME_TAG_SET" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeTagSet,
                 "VOLUME_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.VolumeUpdated,
