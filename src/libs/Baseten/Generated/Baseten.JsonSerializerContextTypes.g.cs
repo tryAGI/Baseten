@@ -2690,1707 +2690,1711 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LLMModelHandleV1? Type663 { get; set; }
+        public global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? Type663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateLLMModelVersionRequestV1? Type664 { get; set; }
+        public global::Baseten.LLMModelHandleV1? Type664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingMetadataV1? Type665 { get; set; }
+        public global::Baseten.CreateLLMModelVersionRequestV1? Type665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingModality>? Type666 { get; set; }
+        public global::Baseten.LibraryListingMetadataV1? Type666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingModality? Type667 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingModality>? Type667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingV1? Type668 { get; set; }
+        public global::Baseten.LibraryListingModality? Type668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingsV1? Type669 { get; set; }
+        public global::Baseten.LibraryListingV1? Type669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingV1>? Type670 { get; set; }
+        public global::Baseten.LibraryListingsV1? Type670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateLibraryListingRequestV1? Type671 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingV1>? Type671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingTombstoneV1? Type672 { get; set; }
+        public global::Baseten.CreateLibraryListingRequestV1? Type672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateLibraryListingRequestV1? Type673 { get; set; }
+        public global::Baseten.LibraryListingTombstoneV1? Type673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.BenchmarkSnapshotV1? Type674 { get; set; }
+        public global::Baseten.UpdateLibraryListingRequestV1? Type674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LLMBenchmarkMetricsV1? Type675 { get; set; }
+        public global::Baseten.BenchmarkSnapshotV1? Type675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.TTSBenchmarkMetricsV1? Type676 { get; set; }
+        public global::Baseten.LLMBenchmarkMetricsV1? Type676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EmbeddingBenchmarkMetricsV1? Type677 { get; set; }
+        public global::Baseten.TTSBenchmarkMetricsV1? Type677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingVersionV1? Type678 { get; set; }
+        public global::Baseten.EmbeddingBenchmarkMetricsV1? Type678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingVersionsV1? Type679 { get; set; }
+        public global::Baseten.LibraryListingVersionV1? Type679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingVersionV1>? Type680 { get; set; }
+        public global::Baseten.LibraryListingVersionsV1? Type680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateLibraryListingVersionRequestV1? Type681 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.LibraryListingVersionV1>? Type681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LibraryListingVersionTombstoneV1? Type682 { get; set; }
+        public global::Baseten.CreateLibraryListingVersionRequestV1? Type682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateLibraryListingVersionRequestV1? Type683 { get; set; }
+        public global::Baseten.LibraryListingVersionTombstoneV1? Type683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApisCostBucketV1? Type684 { get; set; }
+        public global::Baseten.UpdateLibraryListingVersionRequestV1? Type684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ModelApisCostResultV1>? Type685 { get; set; }
+        public global::Baseten.ModelApisCostBucketV1? Type685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApisCostResultV1? Type686 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ModelApisCostResultV1>? Type686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApisCostsResponseV1? Type687 { get; set; }
+        public global::Baseten.ModelApisCostResultV1? Type687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ModelApisCostBucketV1>? Type688 { get; set; }
+        public global::Baseten.ModelApisCostsResponseV1? Type688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApiCostDimensionV1? Type689 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ModelApisCostBucketV1>? Type689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApisCostsRequestV1? Type690 { get; set; }
+        public global::Baseten.ModelApiCostDimensionV1? Type690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ModelApiCostDimensionV1>? Type691 { get; set; }
+        public global::Baseten.ModelApisCostsRequestV1? Type691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.BillableResourceV1? Type692 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ModelApiCostDimensionV1>? Type692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ResourceKind? Type693 { get; set; }
+        public global::Baseten.BillableResourceV1? Type693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ChainMetadataV1? Type694 { get; set; }
+        public global::Baseten.ResourceKind? Type694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DailyDedicatedUsageV1? Type695 { get; set; }
+        public global::Baseten.ChainMetadataV1? Type695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DailyLoopsUsageV1? Type696 { get; set; }
+        public global::Baseten.DailyDedicatedUsageV1? Type696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LoopsMeterUsageV1? Type697 { get; set; }
+        public global::Baseten.DailyLoopsUsageV1? Type697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DailyModelApiUsageV1? Type698 { get; set; }
+        public global::Baseten.LoopsMeterUsageV1? Type698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DailyTrainingUsageV1? Type699 { get; set; }
+        public global::Baseten.DailyModelApiUsageV1? Type699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DedicatedItemV1? Type700 { get; set; }
+        public global::Baseten.DailyTrainingUsageV1? Type700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DailyDedicatedUsageV1>? Type701 { get; set; }
+        public global::Baseten.DedicatedItemV1? Type701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DedicatedUsageV1? Type702 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DailyDedicatedUsageV1>? Type702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DedicatedItemV1>? Type703 { get; set; }
+        public global::Baseten.DedicatedUsageV1? Type703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LoopsBaseModelItemV1? Type704 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DedicatedItemV1>? Type704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DailyLoopsUsageV1>? Type705 { get; set; }
+        public global::Baseten.LoopsBaseModelItemV1? Type705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.LoopsResourceItemV1>? Type706 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DailyLoopsUsageV1>? Type706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LoopsResourceItemV1? Type707 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.LoopsResourceItemV1>? Type707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LoopsUsageV1? Type708 { get; set; }
+        public global::Baseten.LoopsResourceItemV1? Type708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.LoopsBaseModelItemV1>? Type709 { get; set; }
+        public global::Baseten.LoopsUsageV1? Type709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApiItemV1? Type710 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.LoopsBaseModelItemV1>? Type710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DailyModelApiUsageV1>? Type711 { get; set; }
+        public global::Baseten.ModelApiItemV1? Type711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelApisUsageV1? Type712 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DailyModelApiUsageV1>? Type712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ModelApiItemV1>? Type713 { get; set; }
+        public global::Baseten.ModelApisUsageV1? Type713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.TrainingItemV1? Type714 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ModelApiItemV1>? Type714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DailyTrainingUsageV1>? Type715 { get; set; }
+        public global::Baseten.TrainingItemV1? Type715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.TrainingUsageV1? Type716 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DailyTrainingUsageV1>? Type716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.TrainingItemV1>? Type717 { get; set; }
+        public global::Baseten.TrainingUsageV1? Type717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsageSummaryV1? Type718 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.TrainingItemV1>? Type718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsageSummaryRequestV1? Type719 { get; set; }
+        public global::Baseten.UsageSummaryV1? Type719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ToolCallUsageBucketV1? Type720 { get; set; }
+        public global::Baseten.UsageSummaryRequestV1? Type720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ToolCallUsageResponseV1? Type721 { get; set; }
+        public global::Baseten.ToolCallUsageBucketV1? Type721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ToolCallUsageBucketV1>? Type722 { get; set; }
+        public global::Baseten.ToolCallUsageResponseV1? Type722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ToolCallUsageDimensionV1? Type723 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ToolCallUsageBucketV1>? Type723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ToolCallUsageRequestV1? Type724 { get; set; }
+        public global::Baseten.ToolCallUsageDimensionV1? Type724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ToolCallUsageDimensionV1>? Type725 { get; set; }
+        public global::Baseten.ToolCallUsageRequestV1? Type725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UserInfoV1? Type726 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ToolCallUsageDimensionV1>? Type726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsersResponseV1? Type727 { get; set; }
+        public global::Baseten.UserInfoV1? Type727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.UserInfoV1>? Type728 { get; set; }
+        public global::Baseten.UsersResponseV1? Type728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsersRequestV1? Type729 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.UserInfoV1>? Type729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessAssignmentV1? Type730 { get; set; }
+        public global::Baseten.UsersRequestV1? Type730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessGrantedViaV1? Type731 { get; set; }
+        public global::Baseten.AccessAssignmentV1? Type731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessSubjectTypeV1? Type732 { get; set; }
+        public global::Baseten.AccessGrantedViaV1? Type732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceSetV1>? Type733 { get; set; }
+        public global::Baseten.AccessSubjectTypeV1? Type733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessResourceSetV1? Type734 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceSetV1>? Type734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceV1>? Type735 { get; set; }
+        public global::Baseten.AccessResourceSetV1? Type735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessResourceV1? Type736 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceV1>? Type736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessResourceTypeV1? Type737 { get; set; }
+        public global::Baseten.AccessResourceV1? Type737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveAccessGrantV1? Type738 { get; set; }
+        public global::Baseten.AccessResourceTypeV1? Type738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveAccessPermissionV1? Type739 { get; set; }
+        public global::Baseten.EffectiveAccessGrantV1? Type739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EffectiveAccessGrantV1>? Type740 { get; set; }
+        public global::Baseten.EffectiveAccessPermissionV1? Type740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveAccessV1? Type741 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EffectiveAccessGrantV1>? Type741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessAssignmentV1>? Type742 { get; set; }
+        public global::Baseten.EffectiveAccessV1? Type742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EffectiveAccessPermissionV1>? Type743 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessAssignmentV1>? Type743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AwsAssumeRoleV1? Type744 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EffectiveAccessPermissionV1>? Type744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.OrganizationInfoV1? Type745 { get; set; }
+        public global::Baseten.AwsAssumeRoleV1? Type745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateOrganizationRequestV1? Type746 { get; set; }
+        public global::Baseten.OrganizationInfoV1? Type746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountPresetPermissionsV1? Type747 { get; set; }
+        public global::Baseten.UpdateOrganizationRequestV1? Type747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountPresetTypeV1? Type748 { get; set; }
+        public global::Baseten.ServiceAccountPresetPermissionsV1? Type748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountV1? Type749 { get; set; }
+        public global::Baseten.ServiceAccountPresetTypeV1? Type749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountsV1? Type750 { get; set; }
+        public global::Baseten.ServiceAccountV1? Type750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ServiceAccountV1>? Type751 { get; set; }
+        public global::Baseten.ServiceAccountsV1? Type751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountsRequestV1? Type752 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ServiceAccountV1>? Type752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ServiceAccountPresetPermissionsRequestV1? Type753 { get; set; }
+        public global::Baseten.ServiceAccountsRequestV1? Type753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateServiceAccountRequestV1? Type754 { get; set; }
+        public global::Baseten.ServiceAccountPresetPermissionsRequestV1? Type754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DeletedServiceAccountV1? Type755 { get; set; }
+        public global::Baseten.CreateServiceAccountRequestV1? Type755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateServiceAccountRequestV1? Type756 { get; set; }
+        public global::Baseten.DeletedServiceAccountV1? Type756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PredefinedIdentityProviderKindV1? Type757 { get; set; }
+        public global::Baseten.UpdateServiceAccountRequestV1? Type757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PredefinedIdentityProviderV1? Type758 { get; set; }
+        public global::Baseten.PredefinedIdentityProviderKindV1? Type758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PredefinedIdentityProvidersV1? Type759 { get; set; }
+        public global::Baseten.PredefinedIdentityProviderV1? Type759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.PredefinedIdentityProviderV1>? Type760 { get; set; }
+        public global::Baseten.PredefinedIdentityProvidersV1? Type760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CustomIdentityProviderConfigV1? Type761 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.PredefinedIdentityProviderV1>? Type761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProviderJwksV1? Type762 { get; set; }
+        public global::Baseten.CustomIdentityProviderConfigV1? Type762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProviderJwksTypeV1? Type763 { get; set; }
+        public global::Baseten.IdentityProviderJwksV1? Type763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProviderV1? Type764 { get; set; }
+        public global::Baseten.IdentityProviderJwksTypeV1? Type764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PredefinedIdentityProviderConfigV1? Type765 { get; set; }
+        public global::Baseten.IdentityProviderV1? Type765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProvidersV1? Type766 { get; set; }
+        public global::Baseten.PredefinedIdentityProviderConfigV1? Type766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.IdentityProviderV1>? Type767 { get; set; }
+        public global::Baseten.IdentityProvidersV1? Type767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProviderTypeV1? Type768 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.IdentityProviderV1>? Type768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.IdentityProvidersRequestV1? Type769 { get; set; }
+        public global::Baseten.IdentityProviderTypeV1? Type769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateCustomIdentityProviderConfigV1? Type770 { get; set; }
+        public global::Baseten.IdentityProvidersRequestV1? Type770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.RequestIdentityProviderJwksV1? Type771 { get; set; }
+        public global::Baseten.CreateCustomIdentityProviderConfigV1? Type771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreatePredefinedIdentityProviderConfigV1? Type772 { get; set; }
+        public global::Baseten.RequestIdentityProviderJwksV1? Type772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateIdentityProviderRequestV1? Type773 { get; set; }
+        public global::Baseten.CreatePredefinedIdentityProviderConfigV1? Type773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VerifyCustomIdentityProviderConfigV1? Type774 { get; set; }
+        public global::Baseten.CreateIdentityProviderRequestV1? Type774 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VerifyPredefinedIdentityProviderConfigV1? Type775 { get; set; }
+        public global::Baseten.VerifyCustomIdentityProviderConfigV1? Type775 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VerifyIdentityProviderRequestV1? Type776 { get; set; }
+        public global::Baseten.VerifyPredefinedIdentityProviderConfigV1? Type776 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VerificationV1? Type777 { get; set; }
+        public global::Baseten.VerifyIdentityProviderRequestV1? Type777 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DeletedIdentityProviderV1? Type778 { get; set; }
+        public global::Baseten.VerificationV1? Type778 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateCustomIdentityProviderConfigV1? Type779 { get; set; }
+        public global::Baseten.DeletedIdentityProviderV1? Type779 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateIdentityProviderRequestV1? Type780 { get; set; }
+        public global::Baseten.UpdateCustomIdentityProviderConfigV1? Type780 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessTrustRuleV1? Type781 { get; set; }
+        public global::Baseten.UpdateIdentityProviderRequestV1? Type781 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessTrustRulesV1? Type782 { get; set; }
+        public global::Baseten.AccessTrustRuleV1? Type782 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessTrustRuleV1>? Type783 { get; set; }
+        public global::Baseten.AccessTrustRulesV1? Type783 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessTrustRulesRequestV1? Type784 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessTrustRuleV1>? Type784 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateAccessTrustRuleRequestV1? Type785 { get; set; }
+        public global::Baseten.AccessTrustRulesRequestV1? Type785 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VerifyAccessTrustRuleRequestV1? Type786 { get; set; }
+        public global::Baseten.CreateAccessTrustRuleRequestV1? Type786 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DeletedAccessTrustRuleV1? Type787 { get; set; }
+        public global::Baseten.VerifyAccessTrustRuleRequestV1? Type787 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateAccessTrustRuleRequestV1? Type788 { get; set; }
+        public global::Baseten.DeletedAccessTrustRuleV1? Type788 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessPermissionCategoryV1? Type789 { get; set; }
+        public global::Baseten.UpdateAccessTrustRuleRequestV1? Type789 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceTypeV1>? Type790 { get; set; }
+        public global::Baseten.AccessPermissionCategoryV1? Type790 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessPermissionV1? Type791 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceTypeV1>? Type791 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleKindV1>? Type792 { get; set; }
+        public global::Baseten.AccessPermissionV1? Type792 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRoleKindV1? Type793 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleKindV1>? Type793 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessPermissionsV1? Type794 { get; set; }
+        public global::Baseten.AccessRoleKindV1? Type794 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessPermissionCategoryV1>? Type795 { get; set; }
+        public global::Baseten.AccessPermissionsV1? Type795 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessPermissionV1>? Type796 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessPermissionCategoryV1>? Type796 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRoleV1? Type797 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessPermissionV1>? Type797 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRolesV1? Type798 { get; set; }
+        public global::Baseten.AccessRoleV1? Type798 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleV1>? Type799 { get; set; }
+        public global::Baseten.AccessRolesV1? Type799 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRolesRequestV1? Type800 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleV1>? Type800 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateAccessRoleRequestV1? Type801 { get; set; }
+        public global::Baseten.AccessRolesRequestV1? Type801 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRoleDetailV1? Type802 { get; set; }
+        public global::Baseten.CreateAccessRoleRequestV1? Type802 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleDetailV1>? Type803 { get; set; }
+        public global::Baseten.AccessRoleDetailV1? Type803 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRoleTombstoneV1? Type804 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessRoleDetailV1>? Type804 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessRoleRequestV1? Type805 { get; set; }
+        public global::Baseten.AccessRoleTombstoneV1? Type805 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateAccessRoleRequestV1? Type806 { get; set; }
+        public global::Baseten.AccessRoleRequestV1? Type806 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessAssignmentsV1? Type807 { get; set; }
+        public global::Baseten.UpdateAccessRoleRequestV1? Type807 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessAssignmentsRequestV1? Type808 { get; set; }
+        public global::Baseten.AccessAssignmentsV1? Type808 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessResourceRequestV1? Type809 { get; set; }
+        public global::Baseten.AccessAssignmentsRequestV1? Type809 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessResourceSetRequestV1? Type810 { get; set; }
+        public global::Baseten.AccessResourceRequestV1? Type810 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceRequestV1>? Type811 { get; set; }
+        public global::Baseten.AccessResourceSetRequestV1? Type811 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateAccessAssignmentRequestV1? Type812 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceRequestV1>? Type812 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceSetRequestV1>? Type813 { get; set; }
+        public global::Baseten.CreateAccessAssignmentRequestV1? Type813 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessAssignmentTombstoneV1? Type814 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessResourceSetRequestV1>? Type814 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessCheckV1? Type815 { get; set; }
+        public global::Baseten.AccessAssignmentTombstoneV1? Type815 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CheckAccessRequestV1? Type816 { get; set; }
+        public global::Baseten.AccessCheckV1? Type816 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessCheckV1>? Type817 { get; set; }
+        public global::Baseten.CheckAccessRequestV1? Type817 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.AccessCheckResultV1? Type818 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessCheckV1>? Type818 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CheckAccessResponseV1? Type819 { get; set; }
+        public global::Baseten.AccessCheckResultV1? Type819 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.AccessCheckResultV1>? Type820 { get; set; }
+        public global::Baseten.CheckAccessResponseV1? Type820 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.TokenExchangeRequestV1? Type821 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.AccessCheckResultV1>? Type821 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.TokenExchangeResponseV1? Type822 { get; set; }
+        public global::Baseten.TokenExchangeRequestV1? Type822 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayEventTokensV1? Type823 { get; set; }
+        public global::Baseten.TokenExchangeResponseV1? Type823 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayEventV1? Type824 { get; set; }
+        public global::Baseten.GatewayEventTokensV1? Type824 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayEventsResponseV1? Type825 { get; set; }
+        public global::Baseten.GatewayEventV1? Type825 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GatewayEventV1>? Type826 { get; set; }
+        public global::Baseten.GatewayEventsResponseV1? Type826 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayEventsRequestV1? Type827 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GatewayEventV1>? Type827 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreCostV1? Type828 { get; set; }
+        public global::Baseten.GatewayEventsRequestV1? Type828 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreCostValuesV1? Type829 { get; set; }
+        public global::Baseten.ExploreCostV1? Type829 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreMetadataAPIFormatsV1? Type830 { get; set; }
+        public global::Baseten.ExploreCostValuesV1? Type830 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreMetadataV1? Type831 { get; set; }
+        public global::Baseten.ExploreMetadataAPIFormatsV1? Type831 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreMetadataResponseV1? Type832 { get; set; }
+        public global::Baseten.ExploreMetadataV1? Type832 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ExploreMetadataV1>? Type833 { get; set; }
+        public global::Baseten.ExploreMetadataResponseV1? Type833 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ExploreMetadataRequestV1? Type834 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ExploreMetadataV1>? Type834 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridTokenRequestV1? Type835 { get; set; }
+        public global::Baseten.ExploreMetadataRequestV1? Type835 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTokenV1? Type836 { get; set; }
+        public global::Baseten.CreateGridTokenRequestV1? Type836 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteAliasKindV1? Type837 { get; set; }
+        public global::Baseten.GridTokenV1? Type837 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteAliasV1? Type838 { get; set; }
+        public global::Baseten.GridRouteAliasKindV1? Type838 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteClassifierV1? Type839 { get; set; }
+        public global::Baseten.GridRouteAliasV1? Type839 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteClassifierV1SupportedTradeoff>? Type840 { get; set; }
+        public global::Baseten.GridRouteClassifierV1? Type840 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteClassifierV1SupportedTradeoff? Type841 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteClassifierV1SupportedTradeoff>? Type841 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteMetadataV1? Type842 { get; set; }
+        public global::Baseten.GridRouteClassifierV1SupportedTradeoff? Type842 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteMetadataV1ApiFormat>? Type843 { get; set; }
+        public global::Baseten.GridRouteMetadataV1? Type843 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteMetadataV1ApiFormat? Type844 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteMetadataV1ApiFormat>? Type844 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteTargetBasetenModelAPIV1? Type845 { get; set; }
+        public global::Baseten.GridRouteMetadataV1ApiFormat? Type845 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteTargetConnectionV1? Type846 { get; set; }
+        public global::Baseten.GridRouteTargetBasetenModelAPIV1? Type846 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteTargetIntelligentV1? Type847 { get; set; }
+        public global::Baseten.GridRouteTargetConnectionV1? Type847 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteTargetIntelligentV1Tradeoff? Type848 { get; set; }
+        public global::Baseten.GridRouteTargetIntelligentV1? Type848 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteV1? Type849 { get; set; }
+        public global::Baseten.GridRouteTargetIntelligentV1Tradeoff? Type849 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteAliasV1>? Type850 { get; set; }
+        public global::Baseten.GridRouteV1? Type850 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Target? Type851 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteAliasV1>? Type851 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteV1TargetDiscriminator? Type852 { get; set; }
+        public global::Baseten.Target? Type852 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteV1TargetDiscriminatorType? Type853 { get; set; }
+        public global::Baseten.GridRouteV1TargetDiscriminator? Type853 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRoutesResponseV1? Type854 { get; set; }
+        public global::Baseten.GridRouteV1TargetDiscriminatorType? Type854 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteV1>? Type855 { get; set; }
+        public global::Baseten.GridRoutesResponseV1? Type855 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRoutesRequestV1? Type856 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteV1>? Type856 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridRouteTargetBasetenModelAPIV1? Type857 { get; set; }
+        public global::Baseten.GridRoutesRequestV1? Type857 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridRouteTargetConnectionV1? Type858 { get; set; }
+        public global::Baseten.UpsertGridRouteTargetBasetenModelAPIV1? Type858 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridRouteTargetIntelligentV1? Type859 { get; set; }
+        public global::Baseten.UpsertGridRouteTargetConnectionV1? Type859 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridRouteTargetIntelligentV1Tradeoff? Type860 { get; set; }
+        public global::Baseten.UpsertGridRouteTargetIntelligentV1? Type860 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridRouteRequestV1? Type861 { get; set; }
+        public global::Baseten.UpsertGridRouteTargetIntelligentV1Tradeoff? Type861 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Target2? Type862 { get; set; }
+        public global::Baseten.CreateGridRouteRequestV1? Type862 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridRouteRequestV1TargetDiscriminator? Type863 { get; set; }
+        public global::Baseten.Target2? Type863 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridRouteRequestV1TargetDiscriminatorType? Type864 { get; set; }
+        public global::Baseten.CreateGridRouteRequestV1TargetDiscriminator? Type864 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridProviderV1? Type865 { get; set; }
+        public global::Baseten.CreateGridRouteRequestV1TargetDiscriminatorType? Type865 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageBucketV1? Type866 { get; set; }
+        public global::Baseten.GridProviderV1? Type866 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageResultV1>? Type867 { get; set; }
+        public global::Baseten.GridRouteUsageBucketV1? Type867 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageResultV1? Type868 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageResultV1>? Type868 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageHarnessV1? Type869 { get; set; }
+        public global::Baseten.GridRouteUsageResultV1? Type869 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageResponseV1? Type870 { get; set; }
+        public global::Baseten.GridRouteUsageHarnessV1? Type870 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageBucketV1>? Type871 { get; set; }
+        public global::Baseten.GridRouteUsageResponseV1? Type871 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageDimensionV1? Type872 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageBucketV1>? Type872 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteUsageRequestV1? Type873 { get; set; }
+        public global::Baseten.GridRouteUsageDimensionV1? Type873 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageDimensionV1>? Type874 { get; set; }
+        public global::Baseten.GridRouteUsageRequestV1? Type874 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridProviderV1>? Type875 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageDimensionV1>? Type875 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageHarnessV1>? Type876 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridProviderV1>? Type876 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteTombstoneV1? Type877 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteUsageHarnessV1>? Type877 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridRouteRequestV1? Type878 { get; set; }
+        public global::Baseten.GridRouteTombstoneV1? Type878 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridHarnessDefaultsV1? Type879 { get; set; }
+        public global::Baseten.UpdateGridRouteRequestV1? Type879 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridHarnessModelsV1? Type880 { get; set; }
+        public global::Baseten.GridHarnessDefaultsV1? Type880 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridHarnessModelV1? Type881 { get; set; }
+        public global::Baseten.GridHarnessModelsV1? Type881 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridSettingSourceV1? Type882 { get; set; }
+        public global::Baseten.GridHarnessModelV1? Type882 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamSpendLimitSettingV1? Type883 { get; set; }
+        public global::Baseten.GridSettingSourceV1? Type883 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamSettingsV1? Type884 { get; set; }
+        public global::Baseten.GridTeamSpendLimitSettingV1? Type884 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamSettingsRequestV1? Type885 { get; set; }
+        public global::Baseten.GridTeamSettingsV1? Type885 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridHarnessDefaultsV1? Type886 { get; set; }
+        public global::Baseten.GridTeamSettingsRequestV1? Type886 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridHarnessModelsV1? Type887 { get; set; }
+        public global::Baseten.UpdateGridHarnessDefaultsV1? Type887 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridTeamSpendLimitSettingV1? Type888 { get; set; }
+        public global::Baseten.UpdateGridHarnessModelsV1? Type888 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridTeamSettingsRequestV1? Type889 { get; set; }
+        public global::Baseten.UpdateGridTeamSpendLimitSettingV1? Type889 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridEffectiveSpendLimitV1? Type890 { get; set; }
+        public global::Baseten.UpdateGridTeamSettingsRequestV1? Type890 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridSpendBlockedByV1? Type891 { get; set; }
+        public global::Baseten.GridEffectiveSpendLimitV1? Type891 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridSpendLimitSettingV1? Type892 { get; set; }
+        public global::Baseten.GridSpendBlockedByV1? Type892 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridSpendLimitTeamDefaultV1? Type893 { get; set; }
+        public global::Baseten.GridSpendLimitSettingV1? Type893 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamUserSettingsV1? Type894 { get; set; }
+        public global::Baseten.GridSpendLimitTeamDefaultV1? Type894 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamUserSettingsListV1? Type895 { get; set; }
+        public global::Baseten.GridTeamUserSettingsV1? Type895 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridTeamUserSettingsV1>? Type896 { get; set; }
+        public global::Baseten.GridTeamUserSettingsListV1? Type896 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridTeamUserSettingsListRequestV1? Type897 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridTeamUserSettingsV1>? Type897 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridSpendLimitSettingV1? Type898 { get; set; }
+        public global::Baseten.GridTeamUserSettingsListRequestV1? Type898 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridUserSettingsRequestV1? Type899 { get; set; }
+        public global::Baseten.UpdateGridSpendLimitSettingV1? Type899 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionBedrockAccessKeysAuthV1? Type900 { get; set; }
+        public global::Baseten.UpdateGridUserSettingsRequestV1? Type900 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionBedrockApiKeyAuthV1? Type901 { get; set; }
+        public global::Baseten.GridConnectionBedrockAccessKeysAuthV1? Type901 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigAnthropicV1? Type902 { get; set; }
+        public global::Baseten.GridConnectionBedrockApiKeyAuthV1? Type902 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigAzureV1? Type903 { get; set; }
+        public global::Baseten.GridConnectionConfigAnthropicV1? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigBedrockV1? Type904 { get; set; }
+        public global::Baseten.GridConnectionConfigAzureV1? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Auth? Type905 { get; set; }
+        public global::Baseten.GridConnectionConfigBedrockV1? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator? Type906 { get; set; }
+        public global::Baseten.Auth? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod? Type907 { get; set; }
+        public global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigOpenAIV1? Type908 { get; set; }
+        public global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigVertexV1? Type909 { get; set; }
+        public global::Baseten.GridConnectionConfigOpenAIV1? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionConfigXAIV1? Type910 { get; set; }
+        public global::Baseten.GridConnectionConfigVertexV1? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionV1? Type911 { get; set; }
+        public global::Baseten.GridConnectionConfigXAIV1? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Config? Type912 { get; set; }
+        public global::Baseten.GridConnectionV1? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionV1ConfigDiscriminator? Type913 { get; set; }
+        public global::Baseten.Config? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionV1ConfigDiscriminatorProvider? Type914 { get; set; }
+        public global::Baseten.GridConnectionV1ConfigDiscriminator? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionsResponseV1? Type915 { get; set; }
+        public global::Baseten.GridConnectionV1ConfigDiscriminatorProvider? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridConnectionV1>? Type916 { get; set; }
+        public global::Baseten.GridConnectionsResponseV1? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionsRequestV1? Type917 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridConnectionV1>? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? Type918 { get; set; }
+        public global::Baseten.GridConnectionsRequestV1? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? Type919 { get; set; }
+        public global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigAnthropicV1? Type920 { get; set; }
+        public global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigAzureV1? Type921 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigAnthropicV1? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigBedrockV1? Type922 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigAzureV1? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Auth2? Type923 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigBedrockV1? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator? Type924 { get; set; }
+        public global::Baseten.Auth2? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod? Type925 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigOpenAIV1? Type926 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigVertexV1? Type927 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigOpenAIV1? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigXAIV1? Type928 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigVertexV1? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridConnectionRequestV1? Type929 { get; set; }
+        public global::Baseten.UpsertGridConnectionConfigXAIV1? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Config2? Type930 { get; set; }
+        public global::Baseten.CreateGridConnectionRequestV1? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminator? Type931 { get; set; }
+        public global::Baseten.Config2? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider? Type932 { get; set; }
+        public global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminator? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridConnectionTombstoneV1? Type933 { get; set; }
+        public global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridConnectionRequestV1? Type934 { get; set; }
+        public global::Baseten.GridConnectionTombstoneV1? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.Config3? Type935 { get; set; }
+        public global::Baseten.UpdateGridConnectionRequestV1? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridConnectionRequestV1ConfigDiscriminator? Type936 { get; set; }
+        public global::Baseten.Config3? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridConnectionRequestV1ConfigDiscriminatorProvider? Type937 { get; set; }
+        public global::Baseten.UpdateGridConnectionRequestV1ConfigDiscriminator? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteClassifiersResponseV1? Type938 { get; set; }
+        public global::Baseten.UpdateGridConnectionRequestV1ConfigDiscriminatorProvider? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridRouteClassifierV1>? Type939 { get; set; }
+        public global::Baseten.GridRouteClassifiersResponseV1? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridRouteClassifiersRequestV1? Type940 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridRouteClassifierV1>? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridMachineUserV1? Type941 { get; set; }
+        public global::Baseten.GridRouteClassifiersRequestV1? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridMachineUsersResponseV1? Type942 { get; set; }
+        public global::Baseten.GridMachineUserV1? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GridMachineUserV1>? Type943 { get; set; }
+        public global::Baseten.GridMachineUsersResponseV1? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridMachineUsersRequestV1? Type944 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GridMachineUserV1>? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridMachineUserAPIKeyRequestV1? Type945 { get; set; }
+        public global::Baseten.GridMachineUsersRequestV1? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGridMachineUserRequestV1? Type946 { get; set; }
+        public global::Baseten.CreateGridMachineUserAPIKeyRequestV1? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreatedGridMachineUserV1? Type947 { get; set; }
+        public global::Baseten.CreateGridMachineUserRequestV1? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GridMachineUserTombstoneV1? Type948 { get; set; }
+        public global::Baseten.CreatedGridMachineUserV1? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGridMachineUserRequestV1? Type949 { get; set; }
+        public global::Baseten.GridMachineUserTombstoneV1? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EndpointTargetV1? Type950 { get; set; }
+        public global::Baseten.UpdateGridMachineUserRequestV1? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayEndpointProviderV1? Type951 { get; set; }
+        public global::Baseten.EndpointTargetV1? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.VertexTargetConfigV1? Type952 { get; set; }
+        public global::Baseten.GatewayEndpointProviderV1? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EndpointV1? Type953 { get; set; }
+        public global::Baseten.VertexTargetConfigV1? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SharedEndpointRegionV1? Type954 { get; set; }
+        public global::Baseten.EndpointV1? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EndpointTargetV1>? Type955 { get; set; }
+        public global::Baseten.SharedEndpointRegionV1? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EndpointsResponseV1? Type956 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EndpointTargetV1>? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EndpointV1>? Type957 { get; set; }
+        public global::Baseten.EndpointsResponseV1? Type957 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EndpointTargetRequestV1? Type958 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EndpointV1>? Type958 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateEndpointRequestV1? Type959 { get; set; }
+        public global::Baseten.EndpointTargetRequestV1? Type959 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EndpointTargetRequestV1>? Type960 { get; set; }
+        public global::Baseten.CreateEndpointRequestV1? Type960 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EndpointTombstoneV1? Type961 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EndpointTargetRequestV1>? Type961 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateEndpointRequestV1? Type962 { get; set; }
+        public global::Baseten.EndpointTombstoneV1? Type962 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveModelConfigV1? Type963 { get; set; }
+        public global::Baseten.UpdateEndpointRequestV1? Type963 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EffectiveRateLimitV1>? Type964 { get; set; }
+        public global::Baseten.EffectiveModelConfigV1? Type964 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveRateLimitV1? Type965 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EffectiveRateLimitV1>? Type965 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EffectiveUsageLimitV1>? Type966 { get; set; }
+        public global::Baseten.EffectiveRateLimitV1? Type966 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.EffectiveUsageLimitV1? Type967 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EffectiveUsageLimitV1>? Type967 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsageLimitUnitV1? Type968 { get; set; }
+        public global::Baseten.EffectiveUsageLimitV1? Type968 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GroupHierarchyV1? Type969 { get; set; }
+        public global::Baseten.UsageLimitUnitV1? Type969 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.LimitEnforcementV1? Type970 { get; set; }
+        public global::Baseten.GroupHierarchyV1? Type970 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GroupMetadataV1? Type971 { get; set; }
+        public global::Baseten.LimitEnforcementV1? Type971 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GroupV1? Type972 { get; set; }
+        public global::Baseten.GroupMetadataV1? Type972 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.ModelConfigV1>? Type973 { get; set; }
+        public global::Baseten.GroupV1? Type973 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ModelConfigV1? Type974 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.ModelConfigV1>? Type974 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.EffectiveModelConfigV1>? Type975 { get; set; }
+        public global::Baseten.ModelConfigV1? Type975 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.RateLimitV1>? Type976 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.EffectiveModelConfigV1>? Type976 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.RateLimitV1? Type977 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.RateLimitV1>? Type977 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.UsageLimitV1>? Type978 { get; set; }
+        public global::Baseten.RateLimitV1? Type978 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UsageLimitV1? Type979 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.UsageLimitV1>? Type979 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GroupsResponseV1? Type980 { get; set; }
+        public global::Baseten.UsageLimitV1? Type980 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GroupV1>? Type981 { get; set; }
+        public global::Baseten.GroupsResponseV1? Type981 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGroupHierarchyV1? Type982 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GroupV1>? Type982 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateGroupRequestV1? Type983 { get; set; }
+        public global::Baseten.CreateGroupHierarchyV1? Type983 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGroupMetadataV1? Type984 { get; set; }
+        public global::Baseten.CreateGroupRequestV1? Type984 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateGroupRequestV1? Type985 { get; set; }
+        public global::Baseten.UpdateGroupMetadataV1? Type985 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GatewayKeyInfoV1? Type986 { get; set; }
+        public global::Baseten.UpdateGroupRequestV1? Type986 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.KeysForGroupResponseV1? Type987 { get; set; }
+        public global::Baseten.GatewayKeyInfoV1? Type987 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.GatewayKeyInfoV1>? Type988 { get; set; }
+        public global::Baseten.KeysForGroupResponseV1? Type988 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateApiKeyForGroupRequestV1? Type989 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.GatewayKeyInfoV1>? Type989 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateApiKeyForGroupResponseV1? Type990 { get; set; }
+        public global::Baseten.CreateApiKeyForGroupRequestV1? Type990 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.RegisterAPIKeyRequestV1? Type991 { get; set; }
+        public global::Baseten.CreateApiKeyForGroupResponseV1? Type991 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.RegisterAPIKeyResponseV1? Type992 { get; set; }
+        public global::Baseten.RegisterAPIKeyRequestV1? Type992 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLogsV1? Type993 { get; set; }
+        public global::Baseten.RegisterAPIKeyResponseV1? Type993 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxLogEntryV1>? Type994 { get; set; }
+        public global::Baseten.SandboxLogsV1? Type994 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLogEntryV1? Type995 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxLogEntryV1>? Type995 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricModeV1? Type996 { get; set; }
+        public global::Baseten.SandboxLogEntryV1? Type996 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricNameV1? Type997 { get; set; }
+        public global::Baseten.SandboxMetricModeV1? Type997 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricsV1? Type998 { get; set; }
+        public global::Baseten.SandboxMetricNameV1? Type998 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricDescriptorV1>? Type999 { get; set; }
+        public global::Baseten.SandboxMetricsV1? Type999 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricDescriptorV1? Type1000 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricDescriptorV1>? Type1000 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricValueSetV1>? Type1001 { get; set; }
+        public global::Baseten.SandboxMetricDescriptorV1? Type1001 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricValueSetV1? Type1002 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricValueSetV1>? Type1002 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricDescriptorV1UnitHint? Type1003 { get; set; }
+        public global::Baseten.SandboxMetricValueSetV1? Type1003 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxMetricDescriptorV1Kind? Type1004 { get; set; }
+        public global::Baseten.SandboxMetricDescriptorV1UnitHint? Type1004 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.GetSandboxConfigurationResponseV1? Type1005 { get; set; }
+        public global::Baseten.SandboxMetricDescriptorV1Kind? Type1005 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxRegionV1>? Type1006 { get; set; }
+        public global::Baseten.GetSandboxConfigurationResponseV1? Type1006 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxRegionV1? Type1007 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxRegionV1>? Type1007 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxRegionV1InfoGeneration? Type1008 { get; set; }
+        public global::Baseten.SandboxRegionV1? Type1008 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageBuildLogV1? Type1009 { get; set; }
+        public global::Baseten.SandboxRegionV1InfoGeneration? Type1009 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageBuildLogsResponseV1? Type1010 { get; set; }
+        public global::Baseten.SandboxImageBuildLogV1? Type1010 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageBuildLogV1>? Type1011 { get; set; }
+        public global::Baseten.SandboxImageBuildLogsResponseV1? Type1011 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLifecycleV1? Type1012 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageBuildLogV1>? Type1012 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxExpirationPolicyV1>? Type1013 { get; set; }
+        public global::Baseten.SandboxLifecycleV1? Type1013 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxExpirationPolicyV1? Type1014 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxExpirationPolicyV1>? Type1014 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLIdleExpirationPolicyV1? Type1015 { get; set; }
+        public global::Baseten.SandboxExpirationPolicyV1? Type1015 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1? Type1016 { get; set; }
+        public global::Baseten.SandboxTTLIdleExpirationPolicyV1? Type1016 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxDateExpirationPolicyV1? Type1017 { get; set; }
+        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1? Type1017 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxExpirationPolicyV1Discriminator? Type1018 { get; set; }
+        public global::Baseten.SandboxDateExpirationPolicyV1? Type1018 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxExpirationPolicyV1DiscriminatorType? Type1019 { get; set; }
+        public global::Baseten.SandboxExpirationPolicyV1Discriminator? Type1019 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLIdleExpirationPolicyV1Action? Type1020 { get; set; }
+        public global::Baseten.SandboxExpirationPolicyV1DiscriminatorType? Type1020 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLIdleExpirationPolicyV1Type? Type1021 { get; set; }
+        public global::Baseten.SandboxTTLIdleExpirationPolicyV1Action? Type1021 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1Action? Type1022 { get; set; }
+        public global::Baseten.SandboxTTLIdleExpirationPolicyV1Type? Type1022 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1Type? Type1023 { get; set; }
+        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1Action? Type1023 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxDateExpirationPolicyV1Action? Type1024 { get; set; }
+        public global::Baseten.SandboxTTLMaxAgeExpirationPolicyV1Type? Type1024 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxDateExpirationPolicyV1Type? Type1025 { get; set; }
+        public global::Baseten.SandboxDateExpirationPolicyV1Action? Type1025 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxEnvV1? Type1026 { get; set; }
+        public global::Baseten.SandboxDateExpirationPolicyV1Type? Type1026 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxPortV1>? Type1027 { get; set; }
+        public global::Baseten.SandboxEnvV1? Type1027 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPortV1? Type1028 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxPortV1>? Type1028 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPortV1Protocol? Type1029 { get; set; }
+        public global::Baseten.SandboxPortV1? Type1029 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxFilesystemV1? Type1030 { get; set; }
+        public global::Baseten.SandboxPortV1Protocol? Type1030 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.OneOf<string, int?>? Type1031 { get; set; }
+        public global::Baseten.SandboxFilesystemV1? Type1031 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxConfigurationV1? Type1032 { get; set; }
+        public global::Baseten.OneOf<string, int?>? Type1032 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxEnvV1>? Type1033 { get; set; }
+        public global::Baseten.SandboxConfigurationV1? Type1033 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? Type1034 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxEnvV1>? Type1034 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeAttachmentV1? Type1035 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? Type1035 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxRequestV1? Type1036 { get; set; }
+        public global::Baseten.SandboxVolumeAttachmentV1? Type1036 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxRequestV1? Type1037 { get; set; }
+        public global::Baseten.CreateSandboxRequestV1? Type1037 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxV1? Type1038 { get; set; }
+        public global::Baseten.UpdateSandboxRequestV1? Type1038 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxV1Variant2? Type1039 { get; set; }
+        public global::Baseten.SandboxV1? Type1039 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxStatusV1? Type1040 { get; set; }
+        public global::Baseten.SandboxV1Variant2? Type1040 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxApiPaginationV1? Type1041 { get; set; }
+        public global::Baseten.SandboxStatusV1? Type1041 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxesResponseV1? Type1042 { get; set; }
+        public global::Baseten.SandboxApiPaginationV1? Type1042 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxV1>? Type1043 { get; set; }
+        public global::Baseten.ListSandboxesResponseV1? Type1043 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxImagesResponseV1? Type1044 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxV1>? Type1044 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageV1>? Type1045 { get; set; }
+        public global::Baseten.ListSandboxImagesResponseV1? Type1045 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageV1? Type1046 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageV1>? Type1046 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxImageTagsResponseV1? Type1047 { get; set; }
+        public global::Baseten.SandboxImageV1? Type1047 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageTagV1>? Type1048 { get; set; }
+        public global::Baseten.ListSandboxImageTagsResponseV1? Type1048 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageTagV1? Type1049 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageTagV1>? Type1049 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageStatusV1? Type1050 { get; set; }
+        public global::Baseten.SandboxImageTagV1? Type1050 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PushSandboxImageRequestV1? Type1051 { get; set; }
+        public global::Baseten.SandboxImageStatusV1? Type1051 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PushSandboxImageResponseV1? Type1052 { get; set; }
+        public global::Baseten.PushSandboxImageRequestV1? Type1052 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageVolumeV1? Type1053 { get; set; }
+        public global::Baseten.PushSandboxImageResponseV1? Type1053 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageCreationOptionsV1? Type1054 { get; set; }
+        public global::Baseten.SandboxLibraryImageVolumeV1? Type1054 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageVolumeV1>? Type1055 { get; set; }
+        public global::Baseten.SandboxLibraryImageCreationOptionsV1? Type1055 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageV1? Type1056 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageVolumeV1>? Type1056 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxLibraryImagesResponseV1? Type1057 { get; set; }
+        public global::Baseten.SandboxLibraryImageV1? Type1057 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageV1>? Type1058 { get; set; }
+        public global::Baseten.ListSandboxLibraryImagesResponseV1? Type1058 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CleanupSandboxImagesResponseV1? Type1059 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageV1>? Type1059 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewStatusV1? Type1060 { get; set; }
+        public global::Baseten.CleanupSandboxImagesResponseV1? Type1060 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewConfigurationV1? Type1061 { get; set; }
+        public global::Baseten.SandboxPreviewStatusV1? Type1061 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewRequestV1? Type1062 { get; set; }
+        public global::Baseten.SandboxPreviewConfigurationV1? Type1062 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewRequestV1Variant2? Type1063 { get; set; }
+        public global::Baseten.CreateSandboxPreviewRequestV1? Type1063 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxPreviewRequestV1? Type1064 { get; set; }
+        public global::Baseten.CreateSandboxPreviewRequestV1Variant2? Type1064 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxPreviewRequestV1Variant2? Type1065 { get; set; }
+        public global::Baseten.UpdateSandboxPreviewRequestV1? Type1065 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewV1? Type1066 { get; set; }
+        public global::Baseten.UpdateSandboxPreviewRequestV1Variant2? Type1066 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewV1Variant2? Type1067 { get; set; }
+        public global::Baseten.SandboxPreviewV1? Type1067 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxPreviewsResponseV1? Type1068 { get; set; }
+        public global::Baseten.SandboxPreviewV1Variant2? Type1068 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewV1>? Type1069 { get; set; }
+        public global::Baseten.ListSandboxPreviewsResponseV1? Type1069 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewTokenRequestV1? Type1070 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewV1>? Type1070 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewTokenV1? Type1071 { get; set; }
+        public global::Baseten.CreateSandboxPreviewTokenRequestV1? Type1071 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxPreviewTokensResponseV1? Type1072 { get; set; }
+        public global::Baseten.SandboxPreviewTokenV1? Type1072 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewTokenV1>? Type1073 { get; set; }
+        public global::Baseten.ListSandboxPreviewTokensResponseV1? Type1073 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeStatusV1? Type1074 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewTokenV1>? Type1074 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxVolumeRequestV1? Type1075 { get; set; }
+        public global::Baseten.SandboxVolumeStatusV1? Type1075 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxVolumeRequestV1? Type1076 { get; set; }
+        public global::Baseten.CreateSandboxVolumeRequestV1? Type1076 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeV1? Type1077 { get; set; }
+        public global::Baseten.UpdateSandboxVolumeRequestV1? Type1077 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxVolumesResponseV1? Type1078 { get; set; }
+        public global::Baseten.SandboxVolumeV1? Type1078 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeV1>? Type1079 { get; set; }
+        public global::Baseten.ListSandboxVolumesResponseV1? Type1079 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DriveStatusV1? Type1080 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeV1>? Type1080 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateDriveRequestV1? Type1081 { get; set; }
+        public global::Baseten.DriveStatusV1? Type1081 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateDriveRequestV1? Type1082 { get; set; }
+        public global::Baseten.CreateDriveRequestV1? Type1082 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DriveV1? Type1083 { get; set; }
+        public global::Baseten.UpdateDriveRequestV1? Type1083 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListDrivesResponseV1? Type1084 { get; set; }
+        public global::Baseten.DriveV1? Type1084 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DriveV1>? Type1085 { get; set; }
+        public global::Baseten.ListDrivesResponseV1? Type1085 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricNameV1>? Type1086 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.DriveV1>? Type1086 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeStatusV1>? Type1087 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricNameV1>? Type1087 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DriveStatusV1>? Type1088 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeStatusV1>? Type1088 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Baseten.DriveStatusV1>? Type1089 { get; set; }
 
         /// <summary>
         ///
@@ -4751,338 +4755,342 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.LibraryListingModality>? ListType89 { get; set; }
+        public global::Baseten.AnyOf<object, global::System.Collections.Generic.List<string>>? ListType89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.LibraryListingV1>? ListType90 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.LibraryListingModality>? ListType90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.LibraryListingVersionV1>? ListType91 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.LibraryListingV1>? ListType91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ModelApisCostResultV1>? ListType92 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.LibraryListingVersionV1>? ListType92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ModelApisCostBucketV1>? ListType93 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ModelApisCostResultV1>? ListType93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ModelApiCostDimensionV1>? ListType94 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ModelApisCostBucketV1>? ListType94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DailyDedicatedUsageV1>? ListType95 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ModelApiCostDimensionV1>? ListType95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DedicatedItemV1>? ListType96 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DailyDedicatedUsageV1>? ListType96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DailyLoopsUsageV1>? ListType97 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DedicatedItemV1>? ListType97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.LoopsResourceItemV1>? ListType98 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DailyLoopsUsageV1>? ListType98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.LoopsBaseModelItemV1>? ListType99 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.LoopsResourceItemV1>? ListType99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DailyModelApiUsageV1>? ListType100 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.LoopsBaseModelItemV1>? ListType100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ModelApiItemV1>? ListType101 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DailyModelApiUsageV1>? ListType101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DailyTrainingUsageV1>? ListType102 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ModelApiItemV1>? ListType102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.TrainingItemV1>? ListType103 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DailyTrainingUsageV1>? ListType103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ToolCallUsageBucketV1>? ListType104 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.TrainingItemV1>? ListType104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ToolCallUsageDimensionV1>? ListType105 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ToolCallUsageBucketV1>? ListType105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.UserInfoV1>? ListType106 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ToolCallUsageDimensionV1>? ListType106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessResourceSetV1>? ListType107 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.UserInfoV1>? ListType107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessResourceV1>? ListType108 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessResourceSetV1>? ListType108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EffectiveAccessGrantV1>? ListType109 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessResourceV1>? ListType109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessAssignmentV1>? ListType110 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EffectiveAccessGrantV1>? ListType110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EffectiveAccessPermissionV1>? ListType111 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessAssignmentV1>? ListType111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ServiceAccountV1>? ListType112 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EffectiveAccessPermissionV1>? ListType112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.PredefinedIdentityProviderV1>? ListType113 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ServiceAccountV1>? ListType113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.IdentityProviderV1>? ListType114 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.PredefinedIdentityProviderV1>? ListType114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessTrustRuleV1>? ListType115 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.IdentityProviderV1>? ListType115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessResourceTypeV1>? ListType116 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessTrustRuleV1>? ListType116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessRoleKindV1>? ListType117 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessResourceTypeV1>? ListType117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessPermissionCategoryV1>? ListType118 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessRoleKindV1>? ListType118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessPermissionV1>? ListType119 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessPermissionCategoryV1>? ListType119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessRoleV1>? ListType120 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessPermissionV1>? ListType120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessRoleDetailV1>? ListType121 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessRoleV1>? ListType121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessResourceRequestV1>? ListType122 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessRoleDetailV1>? ListType122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessResourceSetRequestV1>? ListType123 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessResourceRequestV1>? ListType123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessCheckV1>? ListType124 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessResourceSetRequestV1>? ListType124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.AccessCheckResultV1>? ListType125 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessCheckV1>? ListType125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GatewayEventV1>? ListType126 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.AccessCheckResultV1>? ListType126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ExploreMetadataV1>? ListType127 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GatewayEventV1>? ListType127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteClassifierV1SupportedTradeoff>? ListType128 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ExploreMetadataV1>? ListType128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteMetadataV1ApiFormat>? ListType129 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteClassifierV1SupportedTradeoff>? ListType129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteAliasV1>? ListType130 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteMetadataV1ApiFormat>? ListType130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteV1>? ListType131 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteAliasV1>? ListType131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageResultV1>? ListType132 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteV1>? ListType132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageBucketV1>? ListType133 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageResultV1>? ListType133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageDimensionV1>? ListType134 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageBucketV1>? ListType134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridProviderV1>? ListType135 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageDimensionV1>? ListType135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageHarnessV1>? ListType136 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridProviderV1>? ListType136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridTeamUserSettingsV1>? ListType137 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteUsageHarnessV1>? ListType137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridConnectionV1>? ListType138 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridTeamUserSettingsV1>? ListType138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridRouteClassifierV1>? ListType139 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridConnectionV1>? ListType139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GridMachineUserV1>? ListType140 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridRouteClassifierV1>? ListType140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EndpointTargetV1>? ListType141 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GridMachineUserV1>? ListType141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EndpointV1>? ListType142 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EndpointTargetV1>? ListType142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EndpointTargetRequestV1>? ListType143 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EndpointV1>? ListType143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EffectiveRateLimitV1>? ListType144 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EndpointTargetRequestV1>? ListType144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EffectiveUsageLimitV1>? ListType145 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EffectiveRateLimitV1>? ListType145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.ModelConfigV1>? ListType146 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EffectiveUsageLimitV1>? ListType146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.EffectiveModelConfigV1>? ListType147 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.ModelConfigV1>? ListType147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.RateLimitV1>? ListType148 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.EffectiveModelConfigV1>? ListType148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.UsageLimitV1>? ListType149 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.RateLimitV1>? ListType149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GroupV1>? ListType150 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.UsageLimitV1>? ListType150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.GatewayKeyInfoV1>? ListType151 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GroupV1>? ListType151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxLogEntryV1>? ListType152 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.GatewayKeyInfoV1>? ListType152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricDescriptorV1>? ListType153 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxLogEntryV1>? ListType153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricValueSetV1>? ListType154 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricDescriptorV1>? ListType154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxRegionV1>? ListType155 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricValueSetV1>? ListType155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxImageBuildLogV1>? ListType156 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxRegionV1>? ListType156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxExpirationPolicyV1>? ListType157 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxImageBuildLogV1>? ListType157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxPortV1>? ListType158 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxExpirationPolicyV1>? ListType158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxEnvV1>? ListType159 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxPortV1>? ListType159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeAttachmentV1>? ListType160 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxEnvV1>? ListType160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxV1>? ListType161 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeAttachmentV1>? ListType161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxImageV1>? ListType162 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxV1>? ListType162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxImageTagV1>? ListType163 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxImageV1>? ListType163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageVolumeV1>? ListType164 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxImageTagV1>? ListType164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageV1>? ListType165 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageVolumeV1>? ListType165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewV1>? ListType166 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageV1>? ListType166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewTokenV1>? ListType167 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewV1>? ListType167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeV1>? ListType168 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewTokenV1>? ListType168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DriveV1>? ListType169 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeV1>? ListType169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricNameV1>? ListType170 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DriveV1>? ListType170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeStatusV1>? ListType171 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricNameV1>? ListType171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DriveStatusV1>? ListType172 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeStatusV1>? ListType172 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Baseten.DriveStatusV1>? ListType173 { get; set; }
     }
 }

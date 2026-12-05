@@ -55,6 +55,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        NamedServiceAccount,
+        /// <summary>
+        ///
+        /// </summary>
         Personal,
     }
 
@@ -81,6 +85,7 @@ namespace Baseten
                 AuditLogApiKeyTypeV1.InvokeAllSharedEndpointsServiceAccount => "INVOKE_ALL_SHARED_ENDPOINTS_SERVICE_ACCOUNT",
                 AuditLogApiKeyTypeV1.InvokeScopedEnvsAndModelsServiceAccount => "INVOKE_SCOPED_ENVS_AND_MODELS_SERVICE_ACCOUNT",
                 AuditLogApiKeyTypeV1.ManageApiKeysServiceAccount => "MANAGE_API_KEYS_SERVICE_ACCOUNT",
+                AuditLogApiKeyTypeV1.NamedServiceAccount => "NAMED_SERVICE_ACCOUNT",
                 AuditLogApiKeyTypeV1.Personal => "PERSONAL",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -103,6 +108,7 @@ namespace Baseten
                 "INVOKE_ALL_SHARED_ENDPOINTS_SERVICE_ACCOUNT" => AuditLogApiKeyTypeV1.InvokeAllSharedEndpointsServiceAccount,
                 "INVOKE_SCOPED_ENVS_AND_MODELS_SERVICE_ACCOUNT" => AuditLogApiKeyTypeV1.InvokeScopedEnvsAndModelsServiceAccount,
                 "MANAGE_API_KEYS_SERVICE_ACCOUNT" => AuditLogApiKeyTypeV1.ManageApiKeysServiceAccount,
+                "NAMED_SERVICE_ACCOUNT" => AuditLogApiKeyTypeV1.NamedServiceAccount,
                 "PERSONAL" => AuditLogApiKeyTypeV1.Personal,
                 _ => null,
             };

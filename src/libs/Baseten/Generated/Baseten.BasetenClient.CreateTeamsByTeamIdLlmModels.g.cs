@@ -92,6 +92,9 @@ namespace Baseten
         ///   "bdn": null,<br/>
         ///   "egress_restrictions": null,<br/>
         ///   "runtime": null,<br/>
+        ///   "secrets": {<br/>
+        ///     "DOCKER_REGISTRY_https://index.docker.io/v1/": null<br/>
+        ///   },<br/>
         ///   "name": null<br/>
         /// }'
         /// </remarks>
@@ -161,6 +164,9 @@ namespace Baseten
         ///   "bdn": null,<br/>
         ///   "egress_restrictions": null,<br/>
         ///   "runtime": null,<br/>
+        ///   "secrets": {<br/>
+        ///     "DOCKER_REGISTRY_https://index.docker.io/v1/": null<br/>
+        ///   },<br/>
         ///   "name": null<br/>
         /// }'
         /// </remarks>
@@ -585,6 +591,10 @@ namespace Baseten
         /// Runtime configuration for the deployment<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="secrets">
+        /// Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="name">
         /// Name of the model
         /// </param>
@@ -608,6 +618,7 @@ namespace Baseten
             object? bdn = default,
             global::Baseten.EgressRestrictionsV1? egressRestrictions = default,
             global::Baseten.LLMRuntimeV1? runtime = default,
+            global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? secrets = default,
             global::Baseten.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -627,6 +638,7 @@ namespace Baseten
                 Bdn = bdn,
                 EgressRestrictions = egressRestrictions,
                 Runtime = runtime,
+                Secrets = secrets,
                 Name = name,
             };
 

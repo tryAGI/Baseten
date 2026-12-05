@@ -17,6 +17,12 @@ internal static partial class GetKeysCommandApiCommand
         name: @"--created-by-me",
         description: @"Return only keys created by the authenticated user");
 
+    private static Option<string?> ServiceAccountId { get; } = new(
+        name: @"--service-account-id")
+    {
+        Description = @"Return only this service account's keys, which are SERVICE_ACCOUNT keys.",
+    };
+
                     private static string FormatResponse(ParseResult parseResult, global::Baseten.APIKeysV1 value, global::System.Text.Json.Serialization.JsonSerializerContext context, bool truncateLongStrings)
                     {
                         string? text = null;
@@ -42,9 +48,10 @@ internal static partial class GetKeysCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-keys", @"Lists API keys (metadata only, no plain text keys)
-Returns metadata for your personal API keys and the workspace and team API keys you can manage. Organization admins also receive every member's personal API keys, each with an owner identifying the member it belongs to.");
+Returns metadata for your personal API keys and the workspace, team, and service account API keys you can manage. Organization admins also receive every member's personal API keys, each with an owner identifying the member it belongs to.");
                         command.Options.Add(Type);
                         command.Options.Add(CreatedByMe);
+                        command.Options.Add(ServiceAccountId);
 
 
         command.SetAction(async (ParseResult parseResult, CancellationToken cancellationToken) =>
@@ -52,12 +59,14 @@ Returns metadata for your personal API keys and the workspace and team API keys 
             {
                         var type = parseResult.GetValue(Type);
                         var createdByMe = parseResult.GetValue(CreatedByMe);
+                        var serviceAccountId = parseResult.GetValue(ServiceAccountId);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
                                 var response = await client.GetKeysAsync(
                                     type: type,
                                     createdByMe: createdByMe,
+                                    serviceAccountId: serviceAccountId,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 

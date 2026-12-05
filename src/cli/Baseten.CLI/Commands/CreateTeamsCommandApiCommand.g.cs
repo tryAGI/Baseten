@@ -60,7 +60,7 @@ internal static partial class CreateTeamsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-teams", @"Creates a team
-Creates a team. Requires an organization admin, who has access to the new team without being added to it. By default, an organization can have up to 25 teams; contact support to raise the limit. Creating a team past the limit returns 403. Creating a team isn't idempotent: if a request times out, look the team up by name before retrying.");
+Creates a team. Requires an organization admin, who has access to the new team without being added to it. Returns 409 when the organization doesn't have teams enabled; contact support to enable them. By default, an organization can have up to 25 teams; contact support to raise the limit. Creating a team past the limit returns 403. Creating a team isn't idempotent: if a request times out, look the team up by name before retrying.");
                         command.Arguments.Add(NameOption);
                         command.Options.Add(Icon);
           command.Options.Add(Input);

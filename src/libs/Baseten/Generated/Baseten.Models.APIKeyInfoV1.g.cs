@@ -73,6 +73,34 @@ namespace Baseten
         public global::Baseten.APIKeyOwnerV1? Owner { get; set; }
 
         /// <summary>
+        /// ID of the service account the key acts as. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("service_account_id")]
+        public string? ServiceAccountId { get; set; }
+
+        /// <summary>
+        /// Name of the service account the key acts as. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("service_account_name")]
+        public string? ServiceAccountName { get; set; }
+
+        /// <summary>
+        /// ID of the user who created the key. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("created_by")]
+        public string? CreatedBy { get; set; }
+
+        /// <summary>
+        /// Name of the user who created the key. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("created_by_name")]
+        public string? CreatedByName { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -114,6 +142,22 @@ namespace Baseten
         /// The user who owns the API key. Only present for personal API keys.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="serviceAccountId">
+        /// ID of the service account the key acts as. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="serviceAccountName">
+        /// Name of the service account the key acts as. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="createdBy">
+        /// ID of the user who created the key. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="createdByName">
+        /// Name of the user who created the key. Only present for SERVICE_ACCOUNT keys.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -126,7 +170,11 @@ namespace Baseten
             string? teamName,
             global::System.DateTime? expiresAt,
             global::System.DateTime? lastUsedAt,
-            global::Baseten.APIKeyOwnerV1? owner)
+            global::Baseten.APIKeyOwnerV1? owner,
+            string? serviceAccountId,
+            string? serviceAccountName,
+            string? createdBy,
+            string? createdByName)
         {
             this.Prefix = prefix ?? throw new global::System.ArgumentNullException(nameof(prefix));
             this.Name = name;
@@ -137,6 +185,10 @@ namespace Baseten
             this.ExpiresAt = expiresAt;
             this.LastUsedAt = lastUsedAt;
             this.Owner = owner;
+            this.ServiceAccountId = serviceAccountId;
+            this.ServiceAccountName = serviceAccountName;
+            this.CreatedBy = createdBy;
+            this.CreatedByName = createdByName;
         }
 
         /// <summary>
