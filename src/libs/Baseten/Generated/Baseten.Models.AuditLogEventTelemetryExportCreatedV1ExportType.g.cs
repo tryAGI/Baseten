@@ -11,6 +11,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        GenaiTraces,
+        /// <summary>
+        ///
+        /// </summary>
         Logs,
         /// <summary>
         ///
@@ -30,6 +34,7 @@ namespace Baseten
         {
             return value switch
             {
+                AuditLogEventTelemetryExportCreatedV1ExportType.GenaiTraces => "genai_traces",
                 AuditLogEventTelemetryExportCreatedV1ExportType.Logs => "logs",
                 AuditLogEventTelemetryExportCreatedV1ExportType.Metrics => "metrics",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -42,6 +47,7 @@ namespace Baseten
         {
             return value switch
             {
+                "genai_traces" => AuditLogEventTelemetryExportCreatedV1ExportType.GenaiTraces,
                 "logs" => AuditLogEventTelemetryExportCreatedV1ExportType.Logs,
                 "metrics" => AuditLogEventTelemetryExportCreatedV1ExportType.Metrics,
                 _ => null,

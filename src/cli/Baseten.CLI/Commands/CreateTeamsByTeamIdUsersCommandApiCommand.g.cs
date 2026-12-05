@@ -52,7 +52,7 @@ internal static partial class CreateTeamsByTeamIdUsersCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-teams-by-team-id-users", @"Adds a user to a team
-Gives the user a team role. Returns 409 when the user already has a team role on the team; to change it, update their team role instead. Organization admins have access to every team and can't be given a team role. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.");
+Gives the user a team role. Returns 409 when the user already has a team role on the team; to change it, update their team role instead. Organization admins have access to every team and can't be given a team role. In an organization without teams enabled, giving a user `TEAM_ADMIN` on the default team returns 409. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.");
                         command.Arguments.Add(TeamId);
                         command.Options.Add(UserId);
                         command.Options.Add(TeamRole);

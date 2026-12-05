@@ -19,6 +19,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        ServiceAccount,
+        /// <summary>
+        ///
+        /// </summary>
         WorkspaceExportMetrics,
         /// <summary>
         ///
@@ -48,6 +52,7 @@ namespace Baseten
             {
                 APIKeyCategory.Grid => "GRID",
                 APIKeyCategory.Personal => "PERSONAL",
+                APIKeyCategory.ServiceAccount => "SERVICE_ACCOUNT",
                 APIKeyCategory.WorkspaceExportMetrics => "WORKSPACE_EXPORT_METRICS",
                 APIKeyCategory.WorkspaceInvoke => "WORKSPACE_INVOKE",
                 APIKeyCategory.WorkspaceManageAll => "WORKSPACE_MANAGE_ALL",
@@ -64,6 +69,7 @@ namespace Baseten
             {
                 "GRID" => APIKeyCategory.Grid,
                 "PERSONAL" => APIKeyCategory.Personal,
+                "SERVICE_ACCOUNT" => APIKeyCategory.ServiceAccount,
                 "WORKSPACE_EXPORT_METRICS" => APIKeyCategory.WorkspaceExportMetrics,
                 "WORKSPACE_INVOKE" => APIKeyCategory.WorkspaceInvoke,
                 "WORKSPACE_MANAGE_ALL" => APIKeyCategory.WorkspaceManageAll,

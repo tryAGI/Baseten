@@ -51,10 +51,6 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        Sandbox,
-        /// <summary>
-        ///
-        /// </summary>
         Secret,
         /// <summary>
         ///
@@ -100,7 +96,6 @@ namespace Baseten
                 AccessResourceTypeV1.LibraryListing => "LIBRARY_LISTING",
                 AccessResourceTypeV1.Model => "MODEL",
                 AccessResourceTypeV1.ModelApi => "MODEL_API",
-                AccessResourceTypeV1.Sandbox => "SANDBOX",
                 AccessResourceTypeV1.Secret => "SECRET",
                 AccessResourceTypeV1.ServiceAccount => "SERVICE_ACCOUNT",
                 AccessResourceTypeV1.TrainingLoop => "TRAINING_LOOP",
@@ -127,7 +122,6 @@ namespace Baseten
                 "LIBRARY_LISTING" => AccessResourceTypeV1.LibraryListing,
                 "MODEL" => AccessResourceTypeV1.Model,
                 "MODEL_API" => AccessResourceTypeV1.ModelApi,
-                "SANDBOX" => AccessResourceTypeV1.Sandbox,
                 "SECRET" => AccessResourceTypeV1.Secret,
                 "SERVICE_ACCOUNT" => AccessResourceTypeV1.ServiceAccount,
                 "TRAINING_LOOP" => AccessResourceTypeV1.TrainingLoop,

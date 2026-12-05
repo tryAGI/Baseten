@@ -61,11 +61,12 @@ internal static partial class CreateKeysCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-keys", @"Creates an API key
-Creates an API key with the provided name and type. The API key is returned in the response.");
+Creates an API key with the provided name and type. The API key is returned in the response. A SERVICE_ACCOUNT key acts as the enabled service account named by `service_account_id`, with the account's access and none of its own.");
                         command.Options.Add(ModelIds);
                         command.Options.Add(ExpiresAt);                        command.Options.Add(CreateAPIKeyRequestV1OptionSetOptions.NameOption);
                         command.Options.Add(CreateAPIKeyRequestV1OptionSetOptions.Type);
                         command.Options.Add(CreateAPIKeyRequestV1OptionSetOptions.TeamId);
+                        command.Options.Add(CreateAPIKeyRequestV1OptionSetOptions.ServiceAccountId);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -95,6 +96,7 @@ Creates an API key with the provided name and type. The API key is returned in t
                         var expiresAt = CliRuntime.WasSpecified(parseResult, ExpiresAt) ? parseResult.GetValue(ExpiresAt) : (__requestBase is { } __ExpiresAtBaseValue ? __ExpiresAtBaseValue.ExpiresAt : default);                        var name = CliRuntime.WasSpecified(parseResult, CreateAPIKeyRequestV1OptionSetOptions.NameOption) ? parseResult.GetValue(CreateAPIKeyRequestV1OptionSetOptions.NameOption) : (__requestBase is { } __NameBaseValue ? __NameBaseValue.Name : default);
                         var type = parseResult.GetRequiredValue(CreateAPIKeyRequestV1OptionSetOptions.Type);
                         var teamId = CliRuntime.WasSpecified(parseResult, CreateAPIKeyRequestV1OptionSetOptions.TeamId) ? parseResult.GetValue(CreateAPIKeyRequestV1OptionSetOptions.TeamId) : (__requestBase is { } __TeamIdBaseValue ? __TeamIdBaseValue.TeamId : default);
+                        var serviceAccountId = CliRuntime.WasSpecified(parseResult, CreateAPIKeyRequestV1OptionSetOptions.ServiceAccountId) ? parseResult.GetValue(CreateAPIKeyRequestV1OptionSetOptions.ServiceAccountId) : (__requestBase is { } __ServiceAccountIdBaseValue ? __ServiceAccountIdBaseValue.ServiceAccountId : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -104,6 +106,7 @@ Creates an API key with the provided name and type. The API key is returned in t
                                     name: name,
                                     type: type,
                                     teamId: teamId,
+                                    serviceAccountId: serviceAccountId,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 
