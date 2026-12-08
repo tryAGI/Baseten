@@ -54,6 +54,12 @@ namespace Baseten
         public global::Baseten.LoadCheckpointConfig? LoadCheckpointConfig { get; set; }
 
         /// <summary>
+        /// Runtime OIDC token configuration.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("oidc")]
+        public global::Baseten.CreateTrainingJobOIDCConfigV1? Oidc { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -86,6 +92,9 @@ namespace Baseten
         /// Configuration for loading checkpoints<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="oidc">
+        /// Runtime OIDC token configuration.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -96,7 +105,8 @@ namespace Baseten
             bool? enableCache,
             global::Baseten.CreateTrainingJobCacheConfig? cacheConfig,
             global::Baseten.CreateTrainingJobCheckpointingConfig? checkpointingConfig,
-            global::Baseten.LoadCheckpointConfig? loadCheckpointConfig)
+            global::Baseten.LoadCheckpointConfig? loadCheckpointConfig,
+            global::Baseten.CreateTrainingJobOIDCConfigV1? oidc)
         {
             this.StartCommands = startCommands;
             this.EnvironmentVariables = environmentVariables;
@@ -105,6 +115,7 @@ namespace Baseten
             this.CacheConfig = cacheConfig;
             this.CheckpointingConfig = checkpointingConfig;
             this.LoadCheckpointConfig = loadCheckpointConfig;
+            this.Oidc = oidc;
         }
 
         /// <summary>
