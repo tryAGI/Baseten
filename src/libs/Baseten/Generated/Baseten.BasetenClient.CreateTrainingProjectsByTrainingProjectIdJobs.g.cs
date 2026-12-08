@@ -94,7 +94,8 @@ namespace Baseten
         ///         "checkpoint_path": "/mnt/ckpts",<br/>
         ///         "volume_size_gib": 10<br/>
         ///       },<br/>
-        ///       "load_checkpoint_config": null<br/>
+        ///       "load_checkpoint_config": null,<br/>
+        ///       "oidc": {}<br/>
         ///     },<br/>
         ///     "name": "gpt-oss-job",<br/>
         ///     "truss_user_env": null,<br/>
@@ -182,7 +183,8 @@ namespace Baseten
         ///         "checkpoint_path": "/mnt/ckpts",<br/>
         ///         "volume_size_gib": 10<br/>
         ///       },<br/>
-        ///       "load_checkpoint_config": null<br/>
+        ///       "load_checkpoint_config": null,<br/>
+        ///       "oidc": {}<br/>
         ///     },<br/>
         ///     "name": "gpt-oss-job",<br/>
         ///     "truss_user_env": null,<br/>
