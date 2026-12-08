@@ -1369,8 +1369,7 @@
                             }
                         }
                     }
-                },
-                "x-stability": "unstable"
+                }
             }
         },
         "/v1/teams/{team_id}": {
@@ -1398,8 +1397,7 @@
                             }
                         }
                     }
-                },
-                "x-stability": "unstable"
+                }
             },
             "parameters": [
                 {
@@ -1466,8 +1464,7 @@
                             }
                         }
                     }
-                },
-                "x-stability": "unstable"
+                }
             }
         },
         "/v1/teams/{team_id}/users": {
@@ -1917,7 +1914,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/audit_logs\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"GET\",\n    url,\n    headers=headers,\n    params={'cursor': None, 'direction': 'DESC', 'search': None, 'start_epoch_millis': None, 'end_epoch_millis': None}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Returns audit-log entries across the workspace, newest first, covering models, chains, and workspace-level actions. Use the filters to narrow by event type, actor, resource, environment, source, or time window, and the cursor to page. Requires a personal API key; team API keys can't read the workspace audit log. In workspaces with multiple teams, only organization admins can read the workspace audit log.",
+                "description": "Returns audit-log entries across the workspace, newest first, covering models, chains, and workspace-level actions. Use the filters to narrow by event type, actor, resource, environment, source, or time window, and the cursor to page. Requires a personal API key belonging to an organization admin or to a user whose role grants access to the audit log. Team API keys can't read the workspace audit log.",
                 "parameters": [
                     {
                         "name": "cursor",
