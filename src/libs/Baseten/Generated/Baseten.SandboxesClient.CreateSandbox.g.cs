@@ -670,7 +670,7 @@ namespace Baseten
         /// Example: {"expiration_policies":[{"action":"DELETE","type":"TTL_IDLE","value":"24h"},{"action":"DELETE","type":"TTL_MAX_AGE","value":"7d"},{"action":"DELETE","type":"DATE","value":"2026-09-23T21:26:58Z"}],"terminated_retention":"24h"}
         /// </param>
         /// <param name="region">
-        /// Region where the sandbox runs (for example us-pdx-1 or eu-lon-1). When omitted at creation, the default sandbox region is used.<br/>
+        /// Region where the sandbox runs (for example us-pdx-1 or eu-lon-1), or auto. When omitted or auto at creation, the closest available region is used (us-was-1 when the caller's location is unknown); a sandbox mounting a volume goes to the volume's region.<br/>
         /// Example: us-pdx-1
         /// </param>
         /// <param name="envs">

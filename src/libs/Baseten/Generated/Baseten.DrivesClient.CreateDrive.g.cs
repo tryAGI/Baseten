@@ -47,7 +47,7 @@ namespace Baseten
 
         /// <summary>
         /// Create a drive<br/>
-        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. Drives must be enabled for the team (403 otherwise).
+        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. The access token must be issued with the drives scope (403 otherwise).
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -76,7 +76,7 @@ namespace Baseten
         }
         /// <summary>
         /// Create a drive<br/>
-        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. Drives must be enabled for the team (403 otherwise).
+        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. The access token must be issued with the drives scope (403 otherwise).
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -654,7 +654,7 @@ namespace Baseten
         }
         /// <summary>
         /// Create a drive<br/>
-        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. Drives must be enabled for the team (403 otherwise).
+        /// Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. The access token must be issued with the drives scope (403 otherwise).
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -663,7 +663,7 @@ namespace Baseten
         /// Example: shared-data
         /// </param>
         /// <param name="region">
-        /// Region of the drive. Defaults to the default sandbox region.<br/>
+        /// Region of the drive, or auto. Defaults to auto, the closest region where drives are available (us-was-1 when the caller's location is unknown).<br/>
         /// Example: us-pdx-1
         /// </param>
         /// <param name="labels">

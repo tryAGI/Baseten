@@ -28,7 +28,7 @@ internal static partial class DrivesCreateDriveCommandApiCommand
     private static Option<string?> Region { get; } = new(
         name: @"--region")
     {
-        Description = @"Region of the drive. Defaults to the default sandbox region.",
+        Description = @"Region of the drive, or auto. Defaults to auto, the closest region where drives are available (us-was-1 when the caller's location is unknown).",
     };
 
     private static Option<global::System.Collections.Generic.Dictionary<string, string>?> Labels { get; } = new(
@@ -78,7 +78,7 @@ internal static partial class DrivesCreateDriveCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-drive", @"Create a drive
-Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. Drives must be enabled for the team (403 otherwise).");
+Create a drive, shared storage that outlives sandboxes and can be used by several of them at once. The name is generated when omitted. The access token must be issued with the drives scope (403 otherwise).");
                         command.Options.Add(TeamId);
                         command.Options.Add(XTeamId);
                         command.Options.Add(NameOption);
