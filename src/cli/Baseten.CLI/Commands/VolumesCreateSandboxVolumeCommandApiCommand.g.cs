@@ -35,7 +35,7 @@ internal static partial class VolumesCreateSandboxVolumeCommandApiCommand
     private static Option<string?> Region { get; } = new(
         name: @"--region")
     {
-        Description = @"Region of the volume. Defaults to the default sandbox region. Sandboxes mounting it must be in the same region.",
+        Description = @"Region of the volume, or auto. Defaults to auto, the closest available region (us-was-1 when the caller's location is unknown). Sandboxes mounting it must be in the same region.",
     };
 
     private static Option<global::System.Collections.Generic.Dictionary<string, string>?> Labels { get; } = new(

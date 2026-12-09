@@ -27,7 +27,7 @@ namespace Baseten
         public required global::Baseten.OneOf<string, int?> Size { get; set; }
 
         /// <summary>
-        /// Region of the volume. Defaults to the default sandbox region. Sandboxes mounting it must be in the same region.<br/>
+        /// Region of the volume, or auto. Defaults to auto, the closest available region (us-was-1 when the caller's location is unknown). Sandboxes mounting it must be in the same region.<br/>
         /// Example: us-pdx-1
         /// </summary>
         /// <example>us-pdx-1</example>
@@ -60,7 +60,7 @@ namespace Baseten
         /// Example: datasets
         /// </param>
         /// <param name="region">
-        /// Region of the volume. Defaults to the default sandbox region. Sandboxes mounting it must be in the same region.<br/>
+        /// Region of the volume, or auto. Defaults to auto, the closest available region (us-was-1 when the caller's location is unknown). Sandboxes mounting it must be in the same region.<br/>
         /// Example: us-pdx-1
         /// </param>
         /// <param name="labels">

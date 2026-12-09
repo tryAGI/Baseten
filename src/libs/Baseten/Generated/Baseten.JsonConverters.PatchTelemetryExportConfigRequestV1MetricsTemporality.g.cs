@@ -1,0 +1,53 @@
+#nullable enable
+
+namespace Baseten.JsonConverters
+{
+    /// <inheritdoc />
+    public sealed class PatchTelemetryExportConfigRequestV1MetricsTemporalityJsonConverter : global::System.Text.Json.Serialization.JsonConverter<global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality>
+    {
+        /// <inheritdoc />
+        public override global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality Read(
+            ref global::System.Text.Json.Utf8JsonReader reader,
+            global::System.Type typeToConvert,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            switch (reader.TokenType)
+            {
+                case global::System.Text.Json.JsonTokenType.String:
+                {
+                    var stringValue = reader.GetString();
+                    if (stringValue != null)
+                    {
+                        return global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporalityExtensions.ToEnum(stringValue) ?? throw new global::System.Text.Json.JsonException($"Unknown value '{stringValue}' for global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality.");
+                    }
+
+                    break;
+                }
+                case global::System.Text.Json.JsonTokenType.Number:
+                {
+                    var numValue = reader.GetInt32();
+                    return (global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality)numValue;
+                }
+                case global::System.Text.Json.JsonTokenType.Null:
+                {
+                    return default(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality);
+                }
+                default:
+                    throw new global::System.ArgumentOutOfRangeException(nameof(reader));
+            }
+
+            return default;
+        }
+
+        /// <inheritdoc />
+        public override void Write(
+            global::System.Text.Json.Utf8JsonWriter writer,
+            global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality value,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            writer = writer ?? throw new global::System.ArgumentNullException(nameof(writer));
+
+            writer.WriteStringValue(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporalityExtensions.ToValueString(value));
+        }
+    }
+}

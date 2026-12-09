@@ -32,7 +32,7 @@ internal static partial class SandboxesCreateSandboxCommandApiCommand
     private static Option<string?> Region { get; } = new(
         name: @"--region")
     {
-        Description = @"Region where the sandbox runs (for example us-pdx-1 or eu-lon-1). When omitted at creation, the default sandbox region is used.",
+        Description = @"Region where the sandbox runs (for example us-pdx-1 or eu-lon-1), or auto. When omitted or auto at creation, the closest available region is used (us-was-1 when the caller's location is unknown); a sandbox mounting a volume goes to the volume's region.",
     };
 
     private static Option<global::System.Collections.Generic.IList<global::Baseten.SandboxEnvV1>?> Envs { get; } = new(

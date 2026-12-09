@@ -87,6 +87,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(CreateTeamsByTeamIdSecretsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdTrainingProjectsCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTeamsByTeamIdUsersCommandApiCommand.Create());
+                         command.Subcommands.Add(CreateTelemetryExportConfigCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTokenCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTrainingJobsSearchCommandApiCommand.Create());
                          command.Subcommands.Add(CreateTrainingProjectsCommandApiCommand.Create());
@@ -158,6 +159,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(EditTeamsByTeamIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTeamsByTeamIdEnvironmentGroupsByEnvNameCommandApiCommand.Create());
                          command.Subcommands.Add(EditTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
+                         command.Subcommands.Add(EditTelemetryExportConfigByIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingCapacityCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCommandApiCommand.Create());
                          command.Subcommands.Add(EditTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdInteractiveSessionsBySessionIdCommandApiCommand.Create());
@@ -276,6 +278,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(GetTeamsByTeamIdSecretsCommandApiCommand.Create());
                          command.Subcommands.Add(GetTeamsByTeamIdUsersCommandApiCommand.Create());
                          command.Subcommands.Add(GetTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
+                         command.Subcommands.Add(GetTelemetryExportConfigCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingCapacityCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingJobsByTrainingJobIdQueueContextCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingProjectsCommandApiCommand.Create());

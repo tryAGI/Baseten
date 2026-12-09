@@ -53,7 +53,7 @@ namespace Baseten
         /// Example: 10Gi
         /// </param>
         /// <param name="region">
-        /// Region of the volume. Defaults to the default sandbox region. Sandboxes mounting it must be in the same region.<br/>
+        /// Region of the volume, or auto. Defaults to auto, the closest available region (us-was-1 when the caller's location is unknown). Sandboxes mounting it must be in the same region.<br/>
         /// Example: us-pdx-1
         /// </param>
         /// <param name="labels">
