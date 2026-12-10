@@ -23,6 +23,13 @@ namespace Baseten
         public string? ModelFamily { get; set; }
 
         /// <summary>
+        /// Whether this usage was billed through an OpenAI Marketplace offer, at Marketplace prices. A model used both ways has a separate item for each.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("is_openai_marketplace")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required bool IsOpenaiMarketplace { get; set; }
+
+        /// <summary>
         /// Subtotal cost in dollars for this model
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("subtotal")]
@@ -83,6 +90,9 @@ namespace Baseten
         /// <param name="modelName">
         /// Model name
         /// </param>
+        /// <param name="isOpenaiMarketplace">
+        /// Whether this usage was billed through an OpenAI Marketplace offer, at Marketplace prices. A model used both ways has a separate item for each.
+        /// </param>
         /// <param name="subtotal">
         /// Subtotal cost in dollars for this model
         /// </param>
@@ -115,6 +125,7 @@ namespace Baseten
 #endif
         public ModelApiItemV1(
             string modelName,
+            bool isOpenaiMarketplace,
             global::Baseten.AnyOf<double?, string> subtotal,
             int inputTokens,
             int outputTokens,
@@ -126,6 +137,7 @@ namespace Baseten
         {
             this.ModelName = modelName ?? throw new global::System.ArgumentNullException(nameof(modelName));
             this.ModelFamily = modelFamily;
+            this.IsOpenaiMarketplace = isOpenaiMarketplace;
             this.Subtotal = subtotal;
             this.TeamId = teamId;
             this.TeamName = teamName;
