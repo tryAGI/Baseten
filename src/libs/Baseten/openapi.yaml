@@ -33624,6 +33624,15 @@
                         "title": "Path",
                         "type": "string"
                     },
+                    "update_policy": {
+                        "default": "pinned",
+                        "enum": [
+                            "pinned",
+                            "watch"
+                        ],
+                        "title": "Update Policy",
+                        "type": "string"
+                    },
                     "include": {
                         "description": "Relative glob patterns selecting files to mount; empty includes all files.",
                         "items": {
@@ -35195,6 +35204,15 @@
                     },
                     "path": {
                         "title": "Path",
+                        "type": "string"
+                    },
+                    "update_policy": {
+                        "default": "pinned",
+                        "enum": [
+                            "pinned",
+                            "watch"
+                        ],
+                        "title": "Update Policy",
                         "type": "string"
                     },
                     "include": {
@@ -43586,6 +43604,11 @@
                         "description": "Model family (e.g., Meta, DeepSeek)",
                         "title": "Model Family"
                     },
+                    "is_openai_marketplace": {
+                        "description": "Whether this usage was billed through an OpenAI Marketplace offer, at Marketplace prices. A model used both ways has a separate item for each.",
+                        "title": "Is Openai Marketplace",
+                        "type": "boolean"
+                    },
                     "subtotal": {
                         "anyOf": [
                             {
@@ -43651,6 +43674,7 @@
                 },
                 "required": [
                     "model_name",
+                    "is_openai_marketplace",
                     "subtotal",
                     "input_tokens",
                     "output_tokens",

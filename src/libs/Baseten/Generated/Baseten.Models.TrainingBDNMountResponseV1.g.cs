@@ -23,6 +23,13 @@ namespace Baseten
         public required string Path { get; set; }
 
         /// <summary>
+        /// Default Value: pinned
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("update_policy")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.TrainingBDNMountResponseV1UpdatePolicyJsonConverter))]
+        public global::Baseten.TrainingBDNMountResponseV1UpdatePolicy? UpdatePolicy { get; set; }
+
+        /// <summary>
         /// Relative glob patterns selecting files to mount; empty includes all files.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("include")]
@@ -45,6 +52,9 @@ namespace Baseten
         /// </summary>
         /// <param name="source"></param>
         /// <param name="path"></param>
+        /// <param name="updatePolicy">
+        /// Default Value: pinned
+        /// </param>
         /// <param name="include">
         /// Relative glob patterns selecting files to mount; empty includes all files.
         /// </param>
@@ -57,11 +67,13 @@ namespace Baseten
         public TrainingBDNMountResponseV1(
             string source,
             string path,
+            global::Baseten.TrainingBDNMountResponseV1UpdatePolicy? updatePolicy,
             global::System.Collections.Generic.IList<string>? include,
             global::System.Collections.Generic.IList<string>? exclude)
         {
             this.Source = source ?? throw new global::System.ArgumentNullException(nameof(source));
             this.Path = path ?? throw new global::System.ArgumentNullException(nameof(path));
+            this.UpdatePolicy = updatePolicy;
             this.Include = include;
             this.Exclude = exclude;
         }
