@@ -4,7 +4,7 @@
 namespace Baseten
 {
     /// <summary>
-    /// Where a checkpoint's files are fetched from, and how.
+    /// Where a checkpoint's files are fetched from.
     /// </summary>
     public sealed partial class LoopsCheckpointSourceResponseV1
     {
