@@ -23,7 +23,7 @@ namespace Baseten
         public required int EndEpochMillis { get; set; }
 
         /// <summary>
-        /// Durations of whole startups, sampled from the 1,000 most recent in the window.
+        /// Durations of whole startups, sampled from the 5,000 most recent in the window.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("total_duration_ms")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -52,7 +52,7 @@ namespace Baseten
         /// End of the returned window.
         /// </param>
         /// <param name="totalDurationMs">
-        /// Durations of whole startups, sampled from the 1,000 most recent in the window.
+        /// Durations of whole startups, sampled from the 5,000 most recent in the window.
         /// </param>
         /// <param name="phaseDurationMs">
         /// Durations of each phase that was recorded in the window.

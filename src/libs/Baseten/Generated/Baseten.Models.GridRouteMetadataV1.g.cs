@@ -82,6 +82,13 @@ namespace Baseten
         public global::Baseten.ExploreCostV1? Cost { get; set; }
 
         /// <summary>
+        /// Recommended token count for client-side conversation compaction, not model capacity or a server-enforced limit. Intelligent routes use the lowest configured recommendation among their servable models. Null when unset or at or above a known positive context window.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("auto_compact_token_limit")]
+        public int? AutoCompactTokenLimit { get; set; }
+
+        /// <summary>
         /// API formats the route supports, most preferred first: `messages`, `responses`, `chat_completions`, `gemini`, keeping only the formats the route supports. Never empty.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("api_formats")]
@@ -136,6 +143,10 @@ namespace Baseten
         /// <param name="cost">
         /// Provider list prices in USD per 1M tokens, when available.
         /// </param>
+        /// <param name="autoCompactTokenLimit">
+        /// Recommended token count for client-side conversation compaction, not model capacity or a server-enforced limit. Intelligent routes use the lowest configured recommendation among their servable models. Null when unset or at or above a known positive context window.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -152,7 +163,8 @@ namespace Baseten
             global::System.Collections.Generic.IList<string>? reasoningEffortLevels,
             bool? parallelToolCalls,
             global::Baseten.ExploreMetadataAPIFormatsV1? supportedApiFormats,
-            global::Baseten.ExploreCostV1? cost)
+            global::Baseten.ExploreCostV1? cost,
+            int? autoCompactTokenLimit)
         {
             this.Slug = slug;
             this.DisplayName = displayName;
@@ -166,6 +178,7 @@ namespace Baseten
             this.ParallelToolCalls = parallelToolCalls;
             this.SupportedApiFormats = supportedApiFormats;
             this.Cost = cost;
+            this.AutoCompactTokenLimit = autoCompactTokenLimit;
             this.ApiFormats = apiFormats ?? throw new global::System.ArgumentNullException(nameof(apiFormats));
         }
 

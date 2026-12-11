@@ -23,7 +23,7 @@ namespace Baseten
         public required global::Baseten.PaginationResponseV1 Pagination { get; set; }
 
         /// <summary>
-        /// Number of attempts matching the filters, counted within the 1,000 most recent startups in the window.
+        /// Number of attempts matching the filters, counted within the 5,000 most recent startups in the window.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("total_count")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -45,7 +45,7 @@ namespace Baseten
         /// Pagination metadata for the page.
         /// </param>
         /// <param name="totalCount">
-        /// Number of attempts matching the filters, counted within the 1,000 most recent startups in the window.
+        /// Number of attempts matching the filters, counted within the 5,000 most recent startups in the window.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

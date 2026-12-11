@@ -59,7 +59,7 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        TrainingLoop,
+        TrainingLoops,
         /// <summary>
         ///
         /// </summary>
@@ -98,7 +98,7 @@ namespace Baseten
                 AccessResourceTypeV1.ModelApi => "MODEL_API",
                 AccessResourceTypeV1.Secret => "SECRET",
                 AccessResourceTypeV1.ServiceAccount => "SERVICE_ACCOUNT",
-                AccessResourceTypeV1.TrainingLoop => "TRAINING_LOOP",
+                AccessResourceTypeV1.TrainingLoops => "TRAINING_LOOPS",
                 AccessResourceTypeV1.TrainingProject => "TRAINING_PROJECT",
                 AccessResourceTypeV1.Volume => "VOLUME",
                 AccessResourceTypeV1.WebhookSecret => "WEBHOOK_SECRET",
@@ -124,7 +124,7 @@ namespace Baseten
                 "MODEL_API" => AccessResourceTypeV1.ModelApi,
                 "SECRET" => AccessResourceTypeV1.Secret,
                 "SERVICE_ACCOUNT" => AccessResourceTypeV1.ServiceAccount,
-                "TRAINING_LOOP" => AccessResourceTypeV1.TrainingLoop,
+                "TRAINING_LOOPS" => AccessResourceTypeV1.TrainingLoops,
                 "TRAINING_PROJECT" => AccessResourceTypeV1.TrainingProject,
                 "VOLUME" => AccessResourceTypeV1.Volume,
                 "WEBHOOK_SECRET" => AccessResourceTypeV1.WebhookSecret,
