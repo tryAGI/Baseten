@@ -139,6 +139,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        LoopsCheckpointTtlUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ModelDeleted,
         /// <summary>
         ///
@@ -192,6 +196,10 @@ namespace Baseten
         ///
         /// </summary>
         OrganizationApiKeySettingsUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationCheckpointTtlPolicyUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -268,6 +276,30 @@ namespace Baseten
         ///
         /// </summary>
         TelemetryExportUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCheckpointTtlUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobStopped,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingProjectCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingProjectDeleted,
         /// <summary>
         ///
         /// </summary>
@@ -394,6 +426,7 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderCreated => "IDENTITY_PROVIDER_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderDeleted => "IDENTITY_PROVIDER_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderUpdated => "IDENTITY_PROVIDER_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointTtlUpdated => "LOOPS_CHECKPOINT_TTL_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeleted => "MODEL_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeployed => "MODEL_DEPLOYED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeploymentActivated => "MODEL_DEPLOYMENT_ACTIVATED",
@@ -408,6 +441,7 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelRenamed => "MODEL_RENAMED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationAccessSettingsUpdated => "ORGANIZATION_ACCESS_SETTINGS_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationApiKeySettingsUpdated => "ORGANIZATION_API_KEY_SETTINGS_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationCheckpointTtlPolicyUpdated => "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionCreated => "PROVIDER_CONNECTION_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionDeleted => "PROVIDER_CONNECTION_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionUpdated => "PROVIDER_CONNECTION_UPDATED",
@@ -427,6 +461,12 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportUpdated => "TELEMETRY_EXPORT_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCheckpointTtlUpdated => "TRAINING_JOB_CHECKPOINT_TTL_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCreated => "TRAINING_JOB_CREATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobDeleted => "TRAINING_JOB_DELETED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobStopped => "TRAINING_JOB_STOPPED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingProjectCreated => "TRAINING_PROJECT_CREATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TrainingProjectDeleted => "TRAINING_PROJECT_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleCreated => "TRUST_RULE_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleDeleted => "TRUST_RULE_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleUpdated => "TRUST_RULE_UPDATED",
@@ -489,6 +529,7 @@ namespace Baseten
                 "IDENTITY_PROVIDER_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderCreated,
                 "IDENTITY_PROVIDER_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderDeleted,
                 "IDENTITY_PROVIDER_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderUpdated,
+                "LOOPS_CHECKPOINT_TTL_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointTtlUpdated,
                 "MODEL_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeleted,
                 "MODEL_DEPLOYED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeployed,
                 "MODEL_DEPLOYMENT_ACTIVATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeploymentActivated,
@@ -503,6 +544,7 @@ namespace Baseten
                 "MODEL_RENAMED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelRenamed,
                 "ORGANIZATION_ACCESS_SETTINGS_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationAccessSettingsUpdated,
                 "ORGANIZATION_API_KEY_SETTINGS_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationApiKeySettingsUpdated,
+                "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationCheckpointTtlPolicyUpdated,
                 "PROVIDER_CONNECTION_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionCreated,
                 "PROVIDER_CONNECTION_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionDeleted,
                 "PROVIDER_CONNECTION_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionUpdated,
@@ -522,6 +564,12 @@ namespace Baseten
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted,
                 "TELEMETRY_EXPORT_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportUpdated,
+                "TRAINING_JOB_CHECKPOINT_TTL_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCheckpointTtlUpdated,
+                "TRAINING_JOB_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCreated,
+                "TRAINING_JOB_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobDeleted,
+                "TRAINING_JOB_STOPPED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobStopped,
+                "TRAINING_PROJECT_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingProjectCreated,
+                "TRAINING_PROJECT_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrainingProjectDeleted,
                 "TRUST_RULE_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleCreated,
                 "TRUST_RULE_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleDeleted,
                 "TRUST_RULE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TrustRuleUpdated,

@@ -71,6 +71,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        WebhookConfig,
+        /// <summary>
+        ///
+        /// </summary>
         WebhookSecret,
     }
 
@@ -101,6 +105,7 @@ namespace Baseten
                 AccessResourceTypeV1.TrainingLoops => "TRAINING_LOOPS",
                 AccessResourceTypeV1.TrainingProject => "TRAINING_PROJECT",
                 AccessResourceTypeV1.Volume => "VOLUME",
+                AccessResourceTypeV1.WebhookConfig => "WEBHOOK_CONFIG",
                 AccessResourceTypeV1.WebhookSecret => "WEBHOOK_SECRET",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -127,6 +132,7 @@ namespace Baseten
                 "TRAINING_LOOPS" => AccessResourceTypeV1.TrainingLoops,
                 "TRAINING_PROJECT" => AccessResourceTypeV1.TrainingProject,
                 "VOLUME" => AccessResourceTypeV1.Volume,
+                "WEBHOOK_CONFIG" => AccessResourceTypeV1.WebhookConfig,
                 "WEBHOOK_SECRET" => AccessResourceTypeV1.WebhookSecret,
                 _ => null,
             };

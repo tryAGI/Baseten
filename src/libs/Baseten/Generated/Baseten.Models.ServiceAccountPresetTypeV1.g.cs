@@ -4,11 +4,15 @@
 namespace Baseten
 {
     /// <summary>
-    /// What a service account may do: the workspace API key categories, plus Model APIs.<br/>
+    /// What a service account may do: the team and organization API key permissions.<br/>
     /// Temporary: mirrors API key access until fine-grained access control is available, and may be removed.
     /// </summary>
     public enum ServiceAccountPresetTypeV1
     {
+        /// <summary>
+        ///
+        /// </summary>
+        Grid,
         /// <summary>
         ///
         /// </summary>
@@ -43,6 +47,7 @@ namespace Baseten
         {
             return value switch
             {
+                ServiceAccountPresetTypeV1.Grid => "GRID",
                 ServiceAccountPresetTypeV1.WorkspaceExportMetrics => "WORKSPACE_EXPORT_METRICS",
                 ServiceAccountPresetTypeV1.WorkspaceInvoke => "WORKSPACE_INVOKE",
                 ServiceAccountPresetTypeV1.WorkspaceInvokeModelApis => "WORKSPACE_INVOKE_MODEL_APIS",
@@ -58,6 +63,7 @@ namespace Baseten
         {
             return value switch
             {
+                "GRID" => ServiceAccountPresetTypeV1.Grid,
                 "WORKSPACE_EXPORT_METRICS" => ServiceAccountPresetTypeV1.WorkspaceExportMetrics,
                 "WORKSPACE_INVOKE" => ServiceAccountPresetTypeV1.WorkspaceInvoke,
                 "WORKSPACE_INVOKE_MODEL_APIS" => ServiceAccountPresetTypeV1.WorkspaceInvokeModelApis,

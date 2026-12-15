@@ -98,6 +98,8 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
         Description = @"Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_<host> secrets named here.",
     };
     private static readonly UpdateAutoscalingSettingsV1OptionSet AutoscalingSettingsOptions = UpdateAutoscalingSettingsV1OptionSet.Create(@"autoscaling-settings");
+
+    private static readonly LLMMetricsEndpointRequestV1OptionSet MetricsEndpointOptions = LLMMetricsEndpointRequestV1OptionSet.Create(@"metrics-endpoint");
       private static Option<string?> Input { get; } = new(@"--input")
       {
           Description = "Load request JSON from a file path, '-' for stdin, or an inline JSON object/array string.",
@@ -161,7 +163,7 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
                         command.Options.Add(AutoscalingSettingsOptions.ConcurrencyTarget);
                         command.Options.Add(AutoscalingSettingsOptions.TargetUtilizationPercentage);
                         command.Options.Add(AutoscalingSettingsOptions.TargetInFlightTokens);
-                        command.Options.Add(AutoscalingSettingsOptions.MaxScaleDownRate);
+                        command.Options.Add(AutoscalingSettingsOptions.MaxScaleDownRate);                        command.Options.Add(MetricsEndpointOptions.DisableScraping);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -227,6 +229,17 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
 
                                 }
                                 : __AutoscalingSettingsBase;
+
+                        var __MetricsEndpointBase = __requestBase is { } __MetricsEndpointBaseValue ? __MetricsEndpointBaseValue.MetricsEndpoint : default;                        var metricsEndpointDisableScraping = CliRuntime.WasSpecified(parseResult, MetricsEndpointOptions.DisableScraping) ? parseResult.GetValue(MetricsEndpointOptions.DisableScraping) : (__MetricsEndpointBase is { } __MetricsEndpointdisableScrapingBaseValue ? __MetricsEndpointdisableScrapingBaseValue.DisableScraping : default);
+                        var __MetricsEndpointSpecified = CliRuntime.WasSpecified(parseResult, MetricsEndpointOptions.DisableScraping);
+                        var metricsEndpoint =
+                            __MetricsEndpointSpecified || __MetricsEndpointBase is not null
+                                ? new global::Baseten.LLMMetricsEndpointRequestV1
+                                {
+	                                DisableScraping = metricsEndpointDisableScraping,
+
+                                }
+                                : __MetricsEndpointBase;
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -247,6 +260,7 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
                                     runtime: runtime,
                                     secrets: secrets,
                                     autoscalingSettings: autoscalingSettings,
+                                    metricsEndpoint: metricsEndpoint,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 

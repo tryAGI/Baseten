@@ -139,6 +139,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        LoopsCheckpointTtlUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ModelDeleted,
         /// <summary>
         ///
@@ -192,6 +196,10 @@ namespace Baseten
         ///
         /// </summary>
         OrganizationApiKeySettingsUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        OrganizationCheckpointTtlPolicyUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -268,6 +276,30 @@ namespace Baseten
         ///
         /// </summary>
         TelemetryExportUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCheckpointTtlUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobStopped,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingProjectCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingProjectDeleted,
         /// <summary>
         ///
         /// </summary>
@@ -394,6 +426,7 @@ namespace Baseten
                 AuditLogEventTypeV1.IdentityProviderCreated => "IDENTITY_PROVIDER_CREATED",
                 AuditLogEventTypeV1.IdentityProviderDeleted => "IDENTITY_PROVIDER_DELETED",
                 AuditLogEventTypeV1.IdentityProviderUpdated => "IDENTITY_PROVIDER_UPDATED",
+                AuditLogEventTypeV1.LoopsCheckpointTtlUpdated => "LOOPS_CHECKPOINT_TTL_UPDATED",
                 AuditLogEventTypeV1.ModelDeleted => "MODEL_DELETED",
                 AuditLogEventTypeV1.ModelDeployed => "MODEL_DEPLOYED",
                 AuditLogEventTypeV1.ModelDeploymentActivated => "MODEL_DEPLOYMENT_ACTIVATED",
@@ -408,6 +441,7 @@ namespace Baseten
                 AuditLogEventTypeV1.ModelRenamed => "MODEL_RENAMED",
                 AuditLogEventTypeV1.OrganizationAccessSettingsUpdated => "ORGANIZATION_ACCESS_SETTINGS_UPDATED",
                 AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated => "ORGANIZATION_API_KEY_SETTINGS_UPDATED",
+                AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated => "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED",
                 AuditLogEventTypeV1.ProviderConnectionCreated => "PROVIDER_CONNECTION_CREATED",
                 AuditLogEventTypeV1.ProviderConnectionDeleted => "PROVIDER_CONNECTION_DELETED",
                 AuditLogEventTypeV1.ProviderConnectionUpdated => "PROVIDER_CONNECTION_UPDATED",
@@ -427,6 +461,12 @@ namespace Baseten
                 AuditLogEventTypeV1.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEventTypeV1.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
                 AuditLogEventTypeV1.TelemetryExportUpdated => "TELEMETRY_EXPORT_UPDATED",
+                AuditLogEventTypeV1.TrainingJobCheckpointTtlUpdated => "TRAINING_JOB_CHECKPOINT_TTL_UPDATED",
+                AuditLogEventTypeV1.TrainingJobCreated => "TRAINING_JOB_CREATED",
+                AuditLogEventTypeV1.TrainingJobDeleted => "TRAINING_JOB_DELETED",
+                AuditLogEventTypeV1.TrainingJobStopped => "TRAINING_JOB_STOPPED",
+                AuditLogEventTypeV1.TrainingProjectCreated => "TRAINING_PROJECT_CREATED",
+                AuditLogEventTypeV1.TrainingProjectDeleted => "TRAINING_PROJECT_DELETED",
                 AuditLogEventTypeV1.TrustRuleCreated => "TRUST_RULE_CREATED",
                 AuditLogEventTypeV1.TrustRuleDeleted => "TRUST_RULE_DELETED",
                 AuditLogEventTypeV1.TrustRuleUpdated => "TRUST_RULE_UPDATED",
@@ -489,6 +529,7 @@ namespace Baseten
                 "IDENTITY_PROVIDER_CREATED" => AuditLogEventTypeV1.IdentityProviderCreated,
                 "IDENTITY_PROVIDER_DELETED" => AuditLogEventTypeV1.IdentityProviderDeleted,
                 "IDENTITY_PROVIDER_UPDATED" => AuditLogEventTypeV1.IdentityProviderUpdated,
+                "LOOPS_CHECKPOINT_TTL_UPDATED" => AuditLogEventTypeV1.LoopsCheckpointTtlUpdated,
                 "MODEL_DELETED" => AuditLogEventTypeV1.ModelDeleted,
                 "MODEL_DEPLOYED" => AuditLogEventTypeV1.ModelDeployed,
                 "MODEL_DEPLOYMENT_ACTIVATED" => AuditLogEventTypeV1.ModelDeploymentActivated,
@@ -503,6 +544,7 @@ namespace Baseten
                 "MODEL_RENAMED" => AuditLogEventTypeV1.ModelRenamed,
                 "ORGANIZATION_ACCESS_SETTINGS_UPDATED" => AuditLogEventTypeV1.OrganizationAccessSettingsUpdated,
                 "ORGANIZATION_API_KEY_SETTINGS_UPDATED" => AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated,
+                "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED" => AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated,
                 "PROVIDER_CONNECTION_CREATED" => AuditLogEventTypeV1.ProviderConnectionCreated,
                 "PROVIDER_CONNECTION_DELETED" => AuditLogEventTypeV1.ProviderConnectionDeleted,
                 "PROVIDER_CONNECTION_UPDATED" => AuditLogEventTypeV1.ProviderConnectionUpdated,
@@ -522,6 +564,12 @@ namespace Baseten
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEventTypeV1.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEventTypeV1.TelemetryExportDeleted,
                 "TELEMETRY_EXPORT_UPDATED" => AuditLogEventTypeV1.TelemetryExportUpdated,
+                "TRAINING_JOB_CHECKPOINT_TTL_UPDATED" => AuditLogEventTypeV1.TrainingJobCheckpointTtlUpdated,
+                "TRAINING_JOB_CREATED" => AuditLogEventTypeV1.TrainingJobCreated,
+                "TRAINING_JOB_DELETED" => AuditLogEventTypeV1.TrainingJobDeleted,
+                "TRAINING_JOB_STOPPED" => AuditLogEventTypeV1.TrainingJobStopped,
+                "TRAINING_PROJECT_CREATED" => AuditLogEventTypeV1.TrainingProjectCreated,
+                "TRAINING_PROJECT_DELETED" => AuditLogEventTypeV1.TrainingProjectDeleted,
                 "TRUST_RULE_CREATED" => AuditLogEventTypeV1.TrustRuleCreated,
                 "TRUST_RULE_DELETED" => AuditLogEventTypeV1.TrustRuleDeleted,
                 "TRUST_RULE_UPDATED" => AuditLogEventTypeV1.TrustRuleUpdated,
