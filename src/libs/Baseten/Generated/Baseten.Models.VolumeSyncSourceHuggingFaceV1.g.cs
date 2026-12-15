@@ -4,7 +4,7 @@
 namespace Baseten
 {
     /// <summary>
-    /// Hugging Face source.
+    /// Hugging Face repository source. Use `hf://&lt;namespace&gt;/&lt;model&gt;@&lt;revision&gt;` for a model and `hf://datasets/&lt;namespace&gt;/&lt;dataset&gt;@&lt;revision&gt;` for a dataset (`@&lt;revision&gt;` is optional).
     /// </summary>
     public sealed partial class VolumeSyncSourceHuggingFaceV1
     {

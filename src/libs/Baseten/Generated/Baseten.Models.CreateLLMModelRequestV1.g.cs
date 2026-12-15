@@ -105,6 +105,13 @@ namespace Baseten
         public global::Baseten.LLMRuntimeV1? Runtime { get; set; }
 
         /// <summary>
+        /// Metrics scraping settings for the deployment<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("metrics_endpoint")]
+        public global::Baseten.LLMMetricsEndpointRequestV1? MetricsEndpoint { get; set; }
+
+        /// <summary>
         /// Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -184,6 +191,10 @@ namespace Baseten
         /// Runtime configuration for the deployment<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="metricsEndpoint">
+        /// Metrics scraping settings for the deployment<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="secrets">
         /// Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -207,6 +218,7 @@ namespace Baseten
             object? bdn,
             global::Baseten.EgressRestrictionsV1? egressRestrictions,
             global::Baseten.LLMRuntimeV1? runtime,
+            global::Baseten.LLMMetricsEndpointRequestV1? metricsEndpoint,
             global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? secrets)
         {
             this.Resources = resources ?? throw new global::System.ArgumentNullException(nameof(resources));
@@ -223,6 +235,7 @@ namespace Baseten
             this.Bdn = bdn;
             this.EgressRestrictions = egressRestrictions;
             this.Runtime = runtime;
+            this.MetricsEndpoint = metricsEndpoint;
             this.Secrets = secrets;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
         }

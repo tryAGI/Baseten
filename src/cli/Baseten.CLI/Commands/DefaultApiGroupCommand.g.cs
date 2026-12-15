@@ -128,6 +128,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(DeleteTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteTrainingProjectsByTrainingProjectIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCommandApiCommand.Create());
+                         command.Subcommands.Add(DeleteTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCheckpointsByCheckpointIdCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteVolumesByVolumeNamespaceByVolumeNameCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteVolumesByVolumeNamespaceByVolumeNameTagsByVolumeTagCommandApiCommand.Create());
                          command.Subcommands.Add(DeleteVolumesByVolumeNamespaceByVolumeNameVersionsByVolumeVersionCommandApiCommand.Create());
@@ -280,6 +281,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(GetTeamsByTeamIdUsersByUserIdCommandApiCommand.Create());
                          command.Subcommands.Add(GetTelemetryExportConfigCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingCapacityCommandApiCommand.Create());
+                         command.Subcommands.Add(GetTrainingCheckpointTtlPolicyCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingJobsByTrainingJobIdQueueContextCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingProjectsCommandApiCommand.Create());
                          command.Subcommands.Add(GetTrainingProjectsByTrainingProjectIdCommandApiCommand.Create());
@@ -305,6 +307,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(GetVolumesSyncsCommandApiCommand.Create());
                          command.Subcommands.Add(GetVolumesSyncsByVolumeSyncIdCommandApiCommand.Create());
                          command.Subcommands.Add(PutLoopsCheckpointsByCheckpointIdTtlCommandApiCommand.Create());
+                         command.Subcommands.Add(PutTrainingCheckpointTtlPolicyCommandApiCommand.Create());
                          command.Subcommands.Add(PutTrainingProjectsByTrainingProjectIdJobsByTrainingJobIdCheckpointsByCheckpointIdTtlCommandApiCommand.Create());
         CustomizeCommand(ref command);
         return command;

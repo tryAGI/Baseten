@@ -55,6 +55,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        Loops,
+        /// <summary>
+        ///
+        /// </summary>
         Metadata,
         /// <summary>
         ///
@@ -84,6 +88,10 @@ namespace Baseten
         ///
         /// </summary>
         TelemetryExport,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobs,
         /// <summary>
         ///
         /// </summary>
@@ -121,6 +129,7 @@ namespace Baseten
                 AuditLogEventTypeGroupV1.Gateway => "GATEWAY",
                 AuditLogEventTypeGroupV1.Grid => "GRID",
                 AuditLogEventTypeGroupV1.InstanceTypeChanged => "INSTANCE_TYPE_CHANGED",
+                AuditLogEventTypeGroupV1.Loops => "LOOPS",
                 AuditLogEventTypeGroupV1.Metadata => "METADATA",
                 AuditLogEventTypeGroupV1.Promoted => "PROMOTED",
                 AuditLogEventTypeGroupV1.ReplicaTerminated => "REPLICA_TERMINATED",
@@ -129,6 +138,7 @@ namespace Baseten
                 AuditLogEventTypeGroupV1.Ssh => "SSH",
                 AuditLogEventTypeGroupV1.TeamManagement => "TEAM_MANAGEMENT",
                 AuditLogEventTypeGroupV1.TelemetryExport => "TELEMETRY_EXPORT",
+                AuditLogEventTypeGroupV1.TrainingJobs => "TRAINING_JOBS",
                 AuditLogEventTypeGroupV1.UserManagement => "USER_MANAGEMENT",
                 AuditLogEventTypeGroupV1.WebhookSigningSecrets => "WEBHOOK_SIGNING_SECRETS",
                 AuditLogEventTypeGroupV1.WorkloadIdentity => "WORKLOAD_IDENTITY",
@@ -153,6 +163,7 @@ namespace Baseten
                 "GATEWAY" => AuditLogEventTypeGroupV1.Gateway,
                 "GRID" => AuditLogEventTypeGroupV1.Grid,
                 "INSTANCE_TYPE_CHANGED" => AuditLogEventTypeGroupV1.InstanceTypeChanged,
+                "LOOPS" => AuditLogEventTypeGroupV1.Loops,
                 "METADATA" => AuditLogEventTypeGroupV1.Metadata,
                 "PROMOTED" => AuditLogEventTypeGroupV1.Promoted,
                 "REPLICA_TERMINATED" => AuditLogEventTypeGroupV1.ReplicaTerminated,
@@ -161,6 +172,7 @@ namespace Baseten
                 "SSH" => AuditLogEventTypeGroupV1.Ssh,
                 "TEAM_MANAGEMENT" => AuditLogEventTypeGroupV1.TeamManagement,
                 "TELEMETRY_EXPORT" => AuditLogEventTypeGroupV1.TelemetryExport,
+                "TRAINING_JOBS" => AuditLogEventTypeGroupV1.TrainingJobs,
                 "USER_MANAGEMENT" => AuditLogEventTypeGroupV1.UserManagement,
                 "WEBHOOK_SIGNING_SECRETS" => AuditLogEventTypeGroupV1.WebhookSigningSecrets,
                 "WORKLOAD_IDENTITY" => AuditLogEventTypeGroupV1.WorkloadIdentity,
