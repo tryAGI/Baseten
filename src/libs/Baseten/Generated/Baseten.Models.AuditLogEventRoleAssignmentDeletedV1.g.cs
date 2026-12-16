@@ -16,7 +16,7 @@ namespace Baseten
         public string EventType { get; set; } = "ROLE_ASSIGNMENT_DELETED";
 
         /// <summary>
-        ///
+        /// ID of the assignment. Direct memberships have a stable audit-only ID prefixed with `membership:`; other assignments use their role assignment record ID.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("role_assignment_id")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -79,7 +79,9 @@ namespace Baseten
         /// <summary>
         /// Initializes a new instance of the <see cref="AuditLogEventRoleAssignmentDeletedV1" /> class.
         /// </summary>
-        /// <param name="roleAssignmentId"></param>
+        /// <param name="roleAssignmentId">
+        /// ID of the assignment. Direct memberships have a stable audit-only ID prefixed with `membership:`; other assignments use their role assignment record ID.
+        /// </param>
         /// <param name="roleId"></param>
         /// <param name="subjectType">
         /// Who held the role: `user` or `directory_group`.

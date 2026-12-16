@@ -23,7 +23,7 @@ namespace Baseten
         public int? Limit { get; set; }
 
         /// <summary>
-        /// When true, returns only users given a team role on this team, leaving out users whose access comes only from a directory group or from being an organization admin<br/>
+        /// When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin<br/>
         /// Default Value: false
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("direct_only")]
@@ -47,7 +47,7 @@ namespace Baseten
         /// Default Value: 100
         /// </param>
         /// <param name="directOnly">
-        /// When true, returns only users given a team role on this team, leaving out users whose access comes only from a directory group or from being an organization admin<br/>
+        /// When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin<br/>
         /// Default Value: false
         /// </param>
 #if NET7_0_OR_GREATER

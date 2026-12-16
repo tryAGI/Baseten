@@ -27,7 +27,7 @@ internal static partial class GetTeamsByTeamIdUsersCommandApiCommand
 
     private static Option<bool?> DirectOnly { get; } = CliRuntime.CreateNullableBoolOption(
         name: @"--direct-only",
-        description: @"When true, returns only users given a team role on this team, leaving out users whose access comes only from a directory group or from being an organization admin");
+        description: @"When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin");
 
                     private static string FormatResponse(ParseResult parseResult, global::Baseten.TeamUsersV1 value, global::System.Text.Json.Serialization.JsonSerializerContext context, bool truncateLongStrings)
                     {
@@ -54,7 +54,7 @@ internal static partial class GetTeamsByTeamIdUsersCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-teams-by-team-id-users", @"Lists a team's users
-Lists the users with access to the team and their team roles, including users whose access comes only from a directory group or from being an organization admin. Pass `direct_only=true` to list only users given a team role. Service accounts and invited users aren't listed. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.");
+Lists users with a standard team role, including users whose access comes only from a directory group or from being an organization admin. For custom-role-only access, see `GET /v1/users/{user_id}/access`. Pass `direct_only=true` to list only users given a team role. Service accounts and invited users aren't listed. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.");
                         command.Arguments.Add(TeamId);
                         command.Options.Add(Cursor);
                         command.Options.Add(Limit);

@@ -41,7 +41,7 @@ namespace Baseten
 
         /// <summary>
         /// Lists permissions and their categories<br/>
-        /// Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`.
+        /// Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it.
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -64,7 +64,7 @@ namespace Baseten
         }
         /// <summary>
         /// Lists permissions and their categories<br/>
-        /// Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`.
+        /// Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it.
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

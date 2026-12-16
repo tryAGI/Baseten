@@ -45,7 +45,7 @@ namespace Baseten
 
         /// <summary>
         /// Removes a user from a team<br/>
-        /// Removes the team role the user was given, which removes them from the team, and reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Removes the team role the user was given, which removes them from the team, and, unless they retain organization admin access, reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="userId"></param>
@@ -74,7 +74,7 @@ namespace Baseten
         }
         /// <summary>
         /// Removes a user from a team<br/>
-        /// Removes the team role the user was given, which removes them from the team, and reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Removes the team role the user was given, which removes them from the team, and, unless they retain organization admin access, reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="userId"></param>

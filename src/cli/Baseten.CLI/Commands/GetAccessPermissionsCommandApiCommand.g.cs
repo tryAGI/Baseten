@@ -34,7 +34,7 @@ internal static partial class GetAccessPermissionsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-access-permissions", @"Lists permissions and their categories
-Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`.");
+Every caller gets the same permissions and categories; only `available` depends on your organization. Users and service accounts can call it.");
 
 
 

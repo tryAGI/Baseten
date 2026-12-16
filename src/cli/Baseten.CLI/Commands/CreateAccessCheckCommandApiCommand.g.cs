@@ -39,7 +39,7 @@ internal static partial class CreateAccessCheckCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-access-check", @"Checks whether you hold permissions
-Answers each check as fine-grained authorization decides it. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`. Returns 503 while authorization is unavailable.");
+Answers each check as fine-grained authorization decides it. A check that can't be answered, such as one on a deleted resource, returns `allowed` false with a `disallowed_reason` saying why, and the other checks are still answered. Users and service accounts can call it. Returns 503 while authorization is unavailable.");
                         command.Options.Add(Checks);
 
 
