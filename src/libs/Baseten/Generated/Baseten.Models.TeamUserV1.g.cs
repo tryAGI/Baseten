@@ -42,13 +42,19 @@ namespace Baseten
         public string? UserEmail { get; set; }
 
         /// <summary>
-        /// Team role given to the user on this team; null when their access comes only from a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Team role set through direct membership. Null when access comes only from catalog roles, a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("direct_team_role")]
         public global::Baseten.TeamRoleV1? DirectTeamRole { get; set; }
 
         /// <summary>
-        /// Team role that applies: the strongest of the direct team role and the user's directory groups' team roles on this team, or `ADMIN` for an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Catalog roles assigned directly to this user across the whole team. Assignments limited to specific resources or environments are omitted.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("access_roles")]
+        public global::System.Collections.Generic.IList<global::Baseten.TeamUserAccessRoleV1>? AccessRoles { get; set; }
+
+        /// <summary>
+        /// Team role that applies: the strongest of the direct team role and the user's directory groups' and assigned built-in team roles, or `ADMIN` for an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("effective_team_role")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.TeamEffectiveRoleV1JsonConverter))]
@@ -74,7 +80,7 @@ namespace Baseten
         /// Unique identifier of the user
         /// </param>
         /// <param name="effectiveTeamRole">
-        /// Team role that applies: the strongest of the direct team role and the user's directory groups' team roles on this team, or `ADMIN` for an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Team role that applies: the strongest of the direct team role and the user's directory groups' and assigned built-in team roles, or `ADMIN` for an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </param>
         /// <param name="userName">
         /// Name of the user, or their email address when they have no name
@@ -83,7 +89,10 @@ namespace Baseten
         /// Email address of the user
         /// </param>
         /// <param name="directTeamRole">
-        /// Team role given to the user on this team; null when their access comes only from a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// Team role set through direct membership. Null when access comes only from catalog roles, a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available.
+        /// </param>
+        /// <param name="accessRoles">
+        /// Catalog roles assigned directly to this user across the whole team. Assignments limited to specific resources or environments are omitted.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -95,7 +104,8 @@ namespace Baseten
             global::Baseten.TeamEffectiveRoleV1 effectiveTeamRole,
             string? userName,
             string? userEmail,
-            global::Baseten.TeamRoleV1? directTeamRole)
+            global::Baseten.TeamRoleV1? directTeamRole,
+            global::System.Collections.Generic.IList<global::Baseten.TeamUserAccessRoleV1>? accessRoles)
         {
             this.TeamId = teamId ?? throw new global::System.ArgumentNullException(nameof(teamId));
             this.TeamName = teamName ?? throw new global::System.ArgumentNullException(nameof(teamName));
@@ -103,6 +113,7 @@ namespace Baseten
             this.UserName = userName;
             this.UserEmail = userEmail;
             this.DirectTeamRole = directTeamRole;
+            this.AccessRoles = accessRoles;
             this.EffectiveTeamRole = effectiveTeamRole;
         }
 

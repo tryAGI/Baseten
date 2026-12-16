@@ -43,7 +43,7 @@ namespace Baseten
 
         /// <summary>
         /// Checks whether you hold permissions<br/>
-        /// Answers each check as fine-grained authorization decides it. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`. Returns 503 while authorization is unavailable.
+        /// Answers each check as fine-grained authorization decides it. A check that can't be answered, such as one on a deleted resource, returns `allowed` false with a `disallowed_reason` saying why, and the other checks are still answered. Users and service accounts can call it. Returns 503 while authorization is unavailable.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -74,7 +74,7 @@ namespace Baseten
         }
         /// <summary>
         /// Checks whether you hold permissions<br/>
-        /// Answers each check as fine-grained authorization decides it. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`. Returns 503 while authorization is unavailable.
+        /// Answers each check as fine-grained authorization decides it. A check that can't be answered, such as one on a deleted resource, returns `allowed` false with a `disallowed_reason` saying why, and the other checks are still answered. Users and service accounts can call it. Returns 503 while authorization is unavailable.
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -451,7 +451,7 @@ namespace Baseten
         }
         /// <summary>
         /// Checks whether you hold permissions<br/>
-        /// Answers each check as fine-grained authorization decides it. Users and service accounts can call it, with the same access as `GET /v1/users/me/access`. Returns 503 while authorization is unavailable.
+        /// Answers each check as fine-grained authorization decides it. A check that can't be answered, such as one on a deleted resource, returns `allowed` false with a `disallowed_reason` saying why, and the other checks are still answered. Users and service accounts can call it. Returns 503 while authorization is unavailable.
         /// </summary>
         /// <param name="checks">
         /// Permissions to check, at most 100

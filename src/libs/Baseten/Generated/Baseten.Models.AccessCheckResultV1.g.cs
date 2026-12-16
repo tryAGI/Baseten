@@ -36,6 +36,18 @@ namespace Baseten
         public required bool Allowed { get; set; }
 
         /// <summary>
+        /// Why the check doesn't allow it: `PERMISSION_DENIED` when you don't hold the permission, or why the check couldn't be answered, such as `RESOURCE_NOT_FOUND` for a resource that was deleted. Null when it's allowed.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("disallowed_reason")]
+        public global::Baseten.AccessCheckDisallowedReasonV1? DisallowedReason { get; set; }
+
+        /// <summary>
+        /// Why the check doesn't allow it, in words. Null when it's allowed.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("disallowed_message")]
+        public string? DisallowedMessage { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -56,6 +68,12 @@ namespace Baseten
         /// <param name="teamId">
         /// ID of the team it was checked in, if any
         /// </param>
+        /// <param name="disallowedReason">
+        /// Why the check doesn't allow it: `PERMISSION_DENIED` when you don't hold the permission, or why the check couldn't be answered, such as `RESOURCE_NOT_FOUND` for a resource that was deleted. Null when it's allowed.
+        /// </param>
+        /// <param name="disallowedMessage">
+        /// Why the check doesn't allow it, in words. Null when it's allowed.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -63,12 +81,16 @@ namespace Baseten
             string permission,
             global::System.Collections.Generic.IList<global::Baseten.AccessResourceV1> resourceSet,
             bool allowed,
-            string? teamId)
+            string? teamId,
+            global::Baseten.AccessCheckDisallowedReasonV1? disallowedReason,
+            string? disallowedMessage)
         {
             this.Permission = permission ?? throw new global::System.ArgumentNullException(nameof(permission));
             this.TeamId = teamId;
             this.ResourceSet = resourceSet ?? throw new global::System.ArgumentNullException(nameof(resourceSet));
             this.Allowed = allowed;
+            this.DisallowedReason = disallowedReason;
+            this.DisallowedMessage = disallowedMessage;
         }
 
         /// <summary>
