@@ -672,6 +672,13 @@ namespace Baseten.JsonConverters
                                throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventOrganizationAccessSettingsUpdatedV1)}");
                 organizationAccessSettingsUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
+            global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1? organizationDefaultRolesUpdated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationDefaultRolesUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1)}");
+                organizationDefaultRolesUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
 
             var __value = new global::Baseten.EventData(
                 discriminator?.EventType,
@@ -859,7 +866,9 @@ namespace Baseten.JsonConverters
 
                 roleAssignmentDeleted,
 
-                organizationAccessSettingsUpdated
+                organizationAccessSettingsUpdated,
+
+                organizationDefaultRolesUpdated
                 );
 
             return __value;
@@ -1431,6 +1440,12 @@ namespace Baseten.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventOrganizationAccessSettingsUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventOrganizationAccessSettingsUpdatedV1?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventOrganizationAccessSettingsUpdatedV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOrganizationAccessSettingsUpdated(), typeInfo);
+            }
+            else if (value.IsOrganizationDefaultRolesUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventOrganizationDefaultRolesUpdatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOrganizationDefaultRolesUpdated(), typeInfo);
             }
         }
     }
