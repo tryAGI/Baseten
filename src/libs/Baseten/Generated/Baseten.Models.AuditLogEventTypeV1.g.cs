@@ -203,6 +203,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        OrganizationDefaultRolesUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ProviderConnectionCreated,
         /// <summary>
         ///
@@ -442,6 +446,7 @@ namespace Baseten
                 AuditLogEventTypeV1.OrganizationAccessSettingsUpdated => "ORGANIZATION_ACCESS_SETTINGS_UPDATED",
                 AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated => "ORGANIZATION_API_KEY_SETTINGS_UPDATED",
                 AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated => "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED",
+                AuditLogEventTypeV1.OrganizationDefaultRolesUpdated => "ORGANIZATION_DEFAULT_ROLES_UPDATED",
                 AuditLogEventTypeV1.ProviderConnectionCreated => "PROVIDER_CONNECTION_CREATED",
                 AuditLogEventTypeV1.ProviderConnectionDeleted => "PROVIDER_CONNECTION_DELETED",
                 AuditLogEventTypeV1.ProviderConnectionUpdated => "PROVIDER_CONNECTION_UPDATED",
@@ -545,6 +550,7 @@ namespace Baseten
                 "ORGANIZATION_ACCESS_SETTINGS_UPDATED" => AuditLogEventTypeV1.OrganizationAccessSettingsUpdated,
                 "ORGANIZATION_API_KEY_SETTINGS_UPDATED" => AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated,
                 "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED" => AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated,
+                "ORGANIZATION_DEFAULT_ROLES_UPDATED" => AuditLogEventTypeV1.OrganizationDefaultRolesUpdated,
                 "PROVIDER_CONNECTION_CREATED" => AuditLogEventTypeV1.ProviderConnectionCreated,
                 "PROVIDER_CONNECTION_DELETED" => AuditLogEventTypeV1.ProviderConnectionDeleted,
                 "PROVIDER_CONNECTION_UPDATED" => AuditLogEventTypeV1.ProviderConnectionUpdated,

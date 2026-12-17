@@ -31,6 +31,12 @@ internal static partial class CreateGridRoutesCommandApiCommand
     {
         Description = @"Short description of the route. Omit for no description; null is not accepted.",
     };
+
+    private static Option<global::Baseten.UpsertGridRouteFallbacksV1?> Fallbacks { get; } = new(
+        name: @"--fallbacks")
+    {
+        Description = @"Fallback settings for the route. When any condition in a rule's `conditions` is met on `target`, the gateway enters that rule's `targets` waterfall: it tries `targets` in order, moving to the next one on any failure, until one succeeds. If all of them fail, the primary error is returned. UPSTREAM_ERROR is met by an upstream status of 400 or above. Omit for no fallbacks; null is not accepted.",
+    };
       private static Option<string?> Input { get; } = new(@"--input")
       {
           Description = "Load request JSON from a file path, '-' for stdin, or an inline JSON object/array string.",
@@ -73,11 +79,12 @@ internal static partial class CreateGridRoutesCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-grid-routes", @"Creates a route
-Creates and derives a name for the provided route configuration. CONNECTION targets reference a connection owned by the route's team; create the connection first. INTELLIGENT targets reference a route classifier from GET /v1/grid/route_classifiers.");
+Creates and derives a name for the provided route configuration. CONNECTION targets reference a connection owned by the route's team; create the connection first. INTELLIGENT targets reference a route classifier from GET /v1/grid/route_classifiers. `fallbacks.rules` holds at most one rule: when any of its `conditions` is met on `target`, the gateway tries its `targets` in order, moving to the next on any failure until one succeeds, and returns the primary error if all fail. UPSTREAM_ERROR is met by an upstream status of 400 or above.");
                         command.Options.Add(TeamId);
                         command.Options.Add(DisplayName);
                         command.Options.Add(Target);
                         command.Options.Add(DescriptionOption);
+                        command.Options.Add(Fallbacks);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -107,6 +114,7 @@ Creates and derives a name for the provided route configuration. CONNECTION targ
                         var displayName = CliRuntime.WasSpecified(parseResult, DisplayName) ? parseResult.GetValue(DisplayName) : (__requestBase is { } __DisplayNameBaseValue ? __DisplayNameBaseValue.DisplayName : default);
                         var target = parseResult.GetRequiredValue(Target);
                         var description = CliRuntime.WasSpecified(parseResult, DescriptionOption) ? parseResult.GetValue(DescriptionOption) : (__requestBase is { } __DescriptionBaseValue ? __DescriptionBaseValue.Description : default);
+                        var fallbacks = CliRuntime.WasSpecified(parseResult, Fallbacks) ? parseResult.GetValue(Fallbacks) : (__requestBase is { } __FallbacksBaseValue ? __FallbacksBaseValue.Fallbacks : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -115,6 +123,7 @@ Creates and derives a name for the provided route configuration. CONNECTION targ
                                     displayName: displayName,
                                     target: target,
                                     description: description,
+                                    fallbacks: fallbacks,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 

@@ -65,6 +65,13 @@ namespace Baseten
         public required global::Baseten.Target Target { get; set; }
 
         /// <summary>
+        /// Fallback settings for the route. When any condition in a rule's `conditions` is met on `target`, the gateway enters that rule's `targets` waterfall: it tries `targets` in order, moving to the next one on any failure, until one succeeds. If all of them fail, the primary error is returned. UPSTREAM_ERROR is met by an upstream status of 400 or above.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fallbacks")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Baseten.GridRouteFallbacksV1 Fallbacks { get; set; }
+
+        /// <summary>
         /// Resolved model metadata; for an intelligent route, the envelope of its servable models' metadata. Null when nothing is linked or the metadata has no supported API formats.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("metadata")]
@@ -114,6 +121,9 @@ namespace Baseten
         /// <param name="target">
         /// Configured upstream target.
         /// </param>
+        /// <param name="fallbacks">
+        /// Fallback settings for the route. When any condition in a rule's `conditions` is met on `target`, the gateway enters that rule's `targets` waterfall: it tries `targets` in order, moving to the next one on any failure, until one succeeds. If all of them fail, the primary error is returned. UPSTREAM_ERROR is met by an upstream status of 400 or above.
+        /// </param>
         /// <param name="invokeUrl">
         /// Base URL for inference requests using this route.
         /// </param>
@@ -137,6 +147,7 @@ namespace Baseten
             string teamName,
             string description,
             global::Baseten.Target target,
+            global::Baseten.GridRouteFallbacksV1 fallbacks,
             string invokeUrl,
             global::System.DateTime createdAt,
             global::System.Collections.Generic.IList<global::Baseten.GridRouteAliasV1>? aliases,
@@ -150,6 +161,7 @@ namespace Baseten
             this.TeamName = teamName ?? throw new global::System.ArgumentNullException(nameof(teamName));
             this.Description = description ?? throw new global::System.ArgumentNullException(nameof(description));
             this.Target = target;
+            this.Fallbacks = fallbacks ?? throw new global::System.ArgumentNullException(nameof(fallbacks));
             this.Metadata = metadata;
             this.InvokeUrl = invokeUrl ?? throw new global::System.ArgumentNullException(nameof(invokeUrl));
             this.CreatedAt = createdAt;

@@ -24,6 +24,12 @@ internal static partial class EditGridRoutesByRouteIdCommandApiCommand
     {
         Description = @"New display label. Omit to keep the current label; null is not accepted.",
     };
+
+    private static Option<global::Baseten.UpsertGridRouteFallbacksV1?> Fallbacks { get; } = new(
+        name: @"--fallbacks")
+    {
+        Description = @"Fallback settings for the route. When any condition in a rule's `conditions` is met on `target`, the gateway enters that rule's `targets` waterfall: it tries `targets` in order, moving to the next one on any failure, until one succeeds. If all of them fail, the primary error is returned. UPSTREAM_ERROR is met by an upstream status of 400 or above. Replaces the route's fallbacks. Omit to keep the current fallbacks; send {""rules"": []} to remove them. Null is not accepted.",
+    };
       private static Option<string?> Input { get; } = new(@"--input")
       {
           Description = "Load request JSON from a file path, '-' for stdin, or an inline JSON object/array string.",
@@ -66,10 +72,11 @@ internal static partial class EditGridRoutesByRouteIdCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"edit-grid-routes-by-route-id", @"Updates a route
-The route name, target, and owning team are immutable.");
+The route name, target, and owning team are immutable. `fallbacks` replaces the route's fallbacks, and `fallbacks.rules` holds at most one rule: when any of its `conditions` is met on `target`, the gateway tries its `targets` in order, moving to the next on any failure until one succeeds, and returns the primary error if all fail. UPSTREAM_ERROR is met by an upstream status of 400 or above. Send {""rules"": []} to clear the fallbacks.");
                         command.Arguments.Add(RouteId);
                         command.Options.Add(DescriptionOption);
                         command.Options.Add(DisplayName);
+                        command.Options.Add(Fallbacks);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
           command.Options.Add(RequestFile);
@@ -98,6 +105,7 @@ The route name, target, and owning team are immutable.");
                         var routeId = parseResult.GetRequiredValue(RouteId);
                         var description = CliRuntime.WasSpecified(parseResult, DescriptionOption) ? parseResult.GetValue(DescriptionOption) : (__requestBase is { } __DescriptionBaseValue ? __DescriptionBaseValue.Description : default);
                         var displayName = CliRuntime.WasSpecified(parseResult, DisplayName) ? parseResult.GetValue(DisplayName) : (__requestBase is { } __DisplayNameBaseValue ? __DisplayNameBaseValue.DisplayName : default);
+                        var fallbacks = CliRuntime.WasSpecified(parseResult, Fallbacks) ? parseResult.GetValue(Fallbacks) : (__requestBase is { } __FallbacksBaseValue ? __FallbacksBaseValue.Fallbacks : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
@@ -105,6 +113,7 @@ The route name, target, and owning team are immutable.");
                                     routeId: routeId,
                                     description: description,
                                     displayName: displayName,
+                                    fallbacks: fallbacks,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 
 
