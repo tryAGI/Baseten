@@ -9,7 +9,7 @@ namespace Baseten
     public sealed partial class GridHarnessModelV1
     {
         /// <summary>
-        /// Where this role's route comes from. `team` covers both a route a team admin set and the default chosen from the team's Model API routes.
+        /// `team` covers explicit team choices and automatic defaults from the team's routes.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("source")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.GridSettingSourceV1JsonConverter))]
@@ -33,7 +33,7 @@ namespace Baseten
         /// Initializes a new instance of the <see cref="GridHarnessModelV1" /> class.
         /// </summary>
         /// <param name="source">
-        /// Where this role's route comes from. `team` covers both a route a team admin set and the default chosen from the team's Model API routes.
+        /// `team` covers explicit team choices and automatic defaults from the team's routes.
         /// </param>
         /// <param name="route">
         /// Route to use for this role.

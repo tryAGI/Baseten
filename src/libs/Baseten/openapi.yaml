@@ -49547,7 +49547,8 @@
                     "CLAUDE_CODE",
                     "OPENCODE",
                     "CODEX",
-                    "PI"
+                    "PI",
+                    "OMP"
                 ],
                 "title": "GridRouteUsageHarnessV1",
                 "type": "string"
@@ -49990,13 +49991,18 @@
                     "pi": {
                         "$ref": "#/components/schemas/GridHarnessModelsV1",
                         "description": "Default models for Pi."
+                    },
+                    "omp": {
+                        "$ref": "#/components/schemas/GridHarnessModelsV1",
+                        "description": "Default models for omp."
                     }
                 },
                 "required": [
                     "claude_code",
                     "opencode",
                     "codex",
-                    "pi"
+                    "pi",
+                    "omp"
                 ],
                 "title": "GridHarnessDefaultsV1",
                 "type": "object"
@@ -50005,7 +50011,7 @@
                 "properties": {
                     "source": {
                         "$ref": "#/components/schemas/GridSettingSourceV1",
-                        "description": "Where this role's route comes from. `team` covers both a route a team admin set and the default chosen from the team's Model API routes."
+                        "description": "`team` covers explicit team choices and automatic defaults from the team's routes."
                     },
                     "route": {
                         "$ref": "#/components/schemas/GridRouteV1",
@@ -50119,7 +50125,7 @@
                     },
                     "harness_defaults": {
                         "$ref": "#/components/schemas/GridHarnessDefaultsV1",
-                        "description": "Route for each model role of each coding harness. A role with no route set by a team admin uses the default chosen from the team's Model API routes: the recommended model for `primary` and the lowest-priced model for `background`. These defaults never use external-provider routes."
+                        "description": "Unless set by a team admin, `primary` uses the recommended Model API route. `background` uses the compatible direct team route with the lowest uncached input price, then output price, across Model APIs and external providers. Routes without both prices are skipped."
                     },
                     "spend_limit": {
                         "$ref": "#/components/schemas/GridTeamSpendLimitSettingV1",
@@ -50202,6 +50208,19 @@
                         "x-null-distinct": true
                     },
                     "pi": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/components/schemas/UpdateGridHarnessModelsV1"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Route IDs for the model roles to change; roles left out are unchanged. Every route must belong to the team. Pass null to clear every role, or omit to leave the harness unchanged.",
+                        "x-null-distinct": true
+                    },
+                    "omp": {
                         "anyOf": [
                             {
                                 "$ref": "#/components/schemas/UpdateGridHarnessModelsV1"

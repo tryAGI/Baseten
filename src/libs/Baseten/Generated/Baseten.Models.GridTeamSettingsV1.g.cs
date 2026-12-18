@@ -23,7 +23,7 @@ namespace Baseten
         public required string TeamName { get; set; }
 
         /// <summary>
-        /// Route for each model role of each coding harness. A role with no route set by a team admin uses the default chosen from the team's Model API routes: the recommended model for `primary` and the lowest-priced model for `background`. These defaults never use external-provider routes.
+        /// Unless set by a team admin, `primary` uses the recommended Model API route. `background` uses the compatible direct team route with the lowest uncached input price, then output price, across Model APIs and external providers. Routes without both prices are skipped.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("harness_defaults")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -52,7 +52,7 @@ namespace Baseten
         /// Name of the team.
         /// </param>
         /// <param name="harnessDefaults">
-        /// Route for each model role of each coding harness. A role with no route set by a team admin uses the default chosen from the team's Model API routes: the recommended model for `primary` and the lowest-priced model for `background`. These defaults never use external-provider routes.
+        /// Unless set by a team admin, `primary` uses the recommended Model API route. `background` uses the compatible direct team route with the lowest uncached input price, then output price, across Model APIs and external providers. Routes without both prices are skipped.
         /// </param>
         /// <param name="spendLimit">
         /// Spend limits for Baseten Grid for members' spend in this team.
