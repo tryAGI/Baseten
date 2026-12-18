@@ -43,7 +43,7 @@ namespace Baseten
         public string? ErrorMessage { get; set; }
 
         /// <summary>
-        /// Instance type of the training job.
+        /// Instance type per node. GPU jobs report CPU and host memory limits from the current cloud resource profile when available. Otherwise, the instance catalog provides both values. Limits can differ from historical container limits.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("instance_type")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -132,7 +132,7 @@ namespace Baseten
         /// Current status of the training job.
         /// </param>
         /// <param name="instanceType">
-        /// Instance type of the training job.
+        /// Instance type per node. GPU jobs report CPU and host memory limits from the current cloud resource profile when available. Otherwise, the instance catalog provides both values. Limits can differ from historical container limits.
         /// </param>
         /// <param name="updatedAt">
         /// Time the job was updated in ISO 8601 format.

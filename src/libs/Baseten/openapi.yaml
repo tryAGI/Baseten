@@ -34120,7 +34120,7 @@
                     },
                     "instance_type": {
                         "$ref": "#/components/schemas/InstanceTypeV1",
-                        "description": "Instance type of the training job."
+                        "description": "Instance type per node. GPU jobs report CPU and host memory limits from the current cloud resource profile when available. Otherwise, the instance catalog provides both values. Limits can differ from historical container limits."
                     },
                     "node_count": {
                         "default": 1,
