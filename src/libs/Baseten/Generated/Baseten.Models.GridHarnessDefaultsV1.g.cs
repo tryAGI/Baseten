@@ -37,6 +37,13 @@ namespace Baseten
         public required global::Baseten.GridHarnessModelsV1 Pi { get; set; }
 
         /// <summary>
+        /// Default models for omp.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("omp")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Baseten.GridHarnessModelsV1 Omp { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -57,6 +64,9 @@ namespace Baseten
         /// <param name="pi">
         /// Default models for Pi.
         /// </param>
+        /// <param name="omp">
+        /// Default models for omp.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -64,12 +74,14 @@ namespace Baseten
             global::Baseten.GridHarnessModelsV1 claudeCode,
             global::Baseten.GridHarnessModelsV1 opencode,
             global::Baseten.GridHarnessModelsV1 codex,
-            global::Baseten.GridHarnessModelsV1 pi)
+            global::Baseten.GridHarnessModelsV1 pi,
+            global::Baseten.GridHarnessModelsV1 omp)
         {
             this.ClaudeCode = claudeCode ?? throw new global::System.ArgumentNullException(nameof(claudeCode));
             this.Opencode = opencode ?? throw new global::System.ArgumentNullException(nameof(opencode));
             this.Codex = codex ?? throw new global::System.ArgumentNullException(nameof(codex));
             this.Pi = pi ?? throw new global::System.ArgumentNullException(nameof(pi));
+            this.Omp = omp ?? throw new global::System.ArgumentNullException(nameof(omp));
         }
 
         /// <summary>

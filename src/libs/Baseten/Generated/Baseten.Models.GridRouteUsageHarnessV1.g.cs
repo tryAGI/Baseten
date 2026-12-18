@@ -19,6 +19,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        Omp,
+        /// <summary>
+        ///
+        /// </summary>
         Opencode,
         /// <summary>
         ///
@@ -40,6 +44,7 @@ namespace Baseten
             {
                 GridRouteUsageHarnessV1.ClaudeCode => "CLAUDE_CODE",
                 GridRouteUsageHarnessV1.Codex => "CODEX",
+                GridRouteUsageHarnessV1.Omp => "OMP",
                 GridRouteUsageHarnessV1.Opencode => "OPENCODE",
                 GridRouteUsageHarnessV1.Pi => "PI",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
@@ -54,6 +59,7 @@ namespace Baseten
             {
                 "CLAUDE_CODE" => GridRouteUsageHarnessV1.ClaudeCode,
                 "CODEX" => GridRouteUsageHarnessV1.Codex,
+                "OMP" => GridRouteUsageHarnessV1.Omp,
                 "OPENCODE" => GridRouteUsageHarnessV1.Opencode,
                 "PI" => GridRouteUsageHarnessV1.Pi,
                 _ => null,
