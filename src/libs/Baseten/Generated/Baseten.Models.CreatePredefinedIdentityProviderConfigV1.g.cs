@@ -17,7 +17,7 @@ namespace Baseten
         public required global::Baseten.PredefinedIdentityProviderKindV1 Kind { get; set; }
 
         /// <summary>
-        /// The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, or Azure Kubernetes Service, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.<br/>
+        /// The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, or Google Kubernetes Engine, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("issuer_url")]
@@ -36,7 +36,7 @@ namespace Baseten
         /// Which predefined provider. Can't be changed.
         /// </param>
         /// <param name="issuerUrl">
-        /// The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, or Azure Kubernetes Service, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.<br/>
+        /// The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, or Google Kubernetes Engine, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
 #if NET7_0_OR_GREATER
