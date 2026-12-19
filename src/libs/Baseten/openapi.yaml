@@ -44907,7 +44907,6 @@
                     "MODEL_API",
                     "SECRET",
                     "SERVICE_ACCOUNT",
-                    "TRAINING_LOOPS",
                     "TRAINING_PROJECT",
                     "VOLUME",
                     "WEBHOOK_CONFIG",
@@ -45728,7 +45727,9 @@
                     "AWS_EKS",
                     "AZURE_MANAGED_IDENTITY_V1",
                     "AZURE_MANAGED_IDENTITY_V2",
-                    "AZURE_AKS"
+                    "AZURE_AKS",
+                    "GCP_GKE",
+                    "GITLAB"
                 ],
                 "title": "PredefinedIdentityProviderKindV1",
                 "type": "string"
@@ -45966,7 +45967,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, or Azure Kubernetes Service, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.",
+                        "description": "The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, or Google Kubernetes Engine, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.",
                         "title": "Issuer Url"
                     }
                 },
@@ -46113,7 +46114,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, or Azure Kubernetes Service, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.",
+                        "description": "The `iss` claim of the provider's tokens. When adding AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, or Google Kubernetes Engine, pass your issuer in the format the predefined identity providers endpoint shows; it's unique in the organization. Can't be passed for other providers, or changed. Always set in responses.",
                         "title": "Issuer Url"
                     }
                 },
@@ -46268,7 +46269,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, and Azure Kubernetes Service, in the format the predefined identity providers endpoint shows",
+                        "description": "The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, and Google Kubernetes Engine, in the format the predefined identity providers endpoint shows",
                         "title": "Issuer Url"
                     }
                 },

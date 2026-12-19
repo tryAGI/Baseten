@@ -39,7 +39,15 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        GcpGke,
+        /// <summary>
+        ///
+        /// </summary>
         GithubActions,
+        /// <summary>
+        ///
+        /// </summary>
+        Gitlab,
     }
 
     /// <summary>
@@ -61,7 +69,9 @@ namespace Baseten
                 PredefinedIdentityProviderKindV1.AzureManagedIdentityV2 => "AZURE_MANAGED_IDENTITY_V2",
                 PredefinedIdentityProviderKindV1.Baseten => "BASETEN",
                 PredefinedIdentityProviderKindV1.Gcp => "GCP",
+                PredefinedIdentityProviderKindV1.GcpGke => "GCP_GKE",
                 PredefinedIdentityProviderKindV1.GithubActions => "GITHUB_ACTIONS",
+                PredefinedIdentityProviderKindV1.Gitlab => "GITLAB",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -79,7 +89,9 @@ namespace Baseten
                 "AZURE_MANAGED_IDENTITY_V2" => PredefinedIdentityProviderKindV1.AzureManagedIdentityV2,
                 "BASETEN" => PredefinedIdentityProviderKindV1.Baseten,
                 "GCP" => PredefinedIdentityProviderKindV1.Gcp,
+                "GCP_GKE" => PredefinedIdentityProviderKindV1.GcpGke,
                 "GITHUB_ACTIONS" => PredefinedIdentityProviderKindV1.GithubActions,
+                "GITLAB" => PredefinedIdentityProviderKindV1.Gitlab,
                 _ => null,
             };
         }

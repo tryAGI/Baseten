@@ -17,7 +17,7 @@ namespace Baseten
         public required global::Baseten.PredefinedIdentityProviderKindV1 Kind { get; set; }
 
         /// <summary>
-        /// The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, and Azure Kubernetes Service, in the format the predefined identity providers endpoint shows<br/>
+        /// The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, and Google Kubernetes Engine, in the format the predefined identity providers endpoint shows<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("issuer_url")]
@@ -36,7 +36,7 @@ namespace Baseten
         /// Which predefined provider
         /// </param>
         /// <param name="issuerUrl">
-        /// The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, and Azure Kubernetes Service, in the format the predefined identity providers endpoint shows<br/>
+        /// The issuer to check, for AWS IAM, Amazon EKS, Azure managed identity, Azure Kubernetes Service, and Google Kubernetes Engine, in the format the predefined identity providers endpoint shows<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
 #if NET7_0_OR_GREATER
