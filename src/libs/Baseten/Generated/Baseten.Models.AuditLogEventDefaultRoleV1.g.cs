@@ -4,7 +4,8 @@
 namespace Baseten
 {
     /// <summary>
-    /// A role new members start with. Not itself an event payload.
+    /// A role summary: a role new members start with, or a role an invitation grants. Not<br/>
+    /// itself an event payload.
     /// </summary>
     public sealed partial class AuditLogEventDefaultRoleV1
     {

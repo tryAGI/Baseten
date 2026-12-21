@@ -1567,7 +1567,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/teams/{team_id}\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"PATCH\",\n    url,\n    headers=headers,\n    json={'name': 'ml-platform', 'icon': '\ud83d\ude80'}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Updates the fields you send. Renaming a team keeps its ID. Requires an organization admin.",
+                "description": "Updates the fields you send. Renaming a team keeps its ID. Requires an admin of this team or an organization admin. Returns 403 if you can see the team but can't manage it, or 404 if you can't see it.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -1681,7 +1681,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/teams/{team_id}/users\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"POST\",\n    url,\n    headers=headers,\n    json={'user_id': '4kq2v9p', 'team_role': 'TEAM_VIEWER'}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Gives the user a team role. Returns 409 when the user already has a team role on the team; to change it, update their team role instead. Organization admins have access to every team and can't be given a team role. In an organization without teams enabled, giving a user `TEAM_ADMIN` on the default team returns 409. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.",
+                "description": "Gives the user a team role. Returns 409 when the user already has a team role on the team; to change it, update their team role instead. Organization admins have access to every team and can't be given a team role. In an organization without teams enabled, giving a user `TEAM_ADMIN` on the default team returns 409. Requires an admin of this team or an organization admin. Returns 403 if you can see the team but can't manage it, or 404 if you can't see it. Temporary; may be removed once fine-grained access control is available.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -1720,7 +1720,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/teams/{team_id}/users/{user_id}\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"DELETE\",\n    url,\n    headers=headers,\n    json={}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Removes the team role the user was given, which removes them from the team, and, unless they retain organization admin access, reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.",
+                "description": "Removes the team role the user was given, which removes them from the team, and, unless they retain organization admin access, reassigns their models, chains, and training projects in the team to an organization admin. Access through a directory group or from being an organization admin remains. Returns 404 when the user wasn't given a team role. Users can't be removed from the default team. Requires an admin of this team or an organization admin. Returns 403 if you can see the team but can't manage it, or 404 if you can't see it. Temporary; may be removed once fine-grained access control is available.",
                 "responses": {
                     "200": {
                         "description": "",
@@ -1782,7 +1782,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/teams/{team_id}/users/{user_id}\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"PATCH\",\n    url,\n    headers=headers,\n    json={'team_role': 'TEAM_VIEWER'}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Replaces the team role the user was given. Setting the team role they already have changes nothing. Returns 404 when the user wasn't given a team role; to give them one, add them to the team instead. In an organization without teams enabled, giving a user `TEAM_ADMIN` on the default team returns 409. Requires an organization admin. Temporary; may be removed once fine-grained access control is available.",
+                "description": "Replaces the team role the user was given. Setting the team role they already have changes nothing. Returns 404 when the user wasn't given a team role; to give them one, add them to the team instead. In an organization without teams enabled, giving a user `TEAM_ADMIN` on the default team returns 409. Requires an admin of this team or an organization admin. Returns 403 if you can see the team but can't manage it, or 404 if you can't see it. Temporary; may be removed once fine-grained access control is available.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -7857,7 +7857,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/training_projects/{training_project_id}/jobs/{training_job_id}/ssh/sign\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"POST\",\n    url,\n    headers=headers,\n    json={'public_key': None, 'replica_id': None}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Signs a short-lived SSH certificate granting access to a specific training job pod. Returns the signed SSH certificate, a JWT token for SSH proxy authentication, the proxy address to connect through, and the certificate expiry time.",
+                "description": "Signs a short-lived SSH certificate granting access to a specific training job pod. Returns the signed SSH certificate, a JWT token for SSH proxy authentication, the proxy address to connect through, the certificate expiry time, and the pod's SSH host public key to verify the host against.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -13021,7 +13021,7 @@
             "post": {
                 "summary": "Exchanges an identity provider's JWT for an access token",
                 "security": [],
-                "description": "Exchanges a JWT from your identity provider for a short-lived Baseten access token, as described in RFC 8693. Send no API key: the JWT is the credential. Name the trust rule to check the JWT against as the `audience`, and send the access token as `Authorization: Bearer` on later requests. Errors follow RFC 6749 section 5.2: a 400 response with an `error` of `invalid_request`, `unsupported_grant_type`, or `invalid_grant`. A well-formed request that fails a check always returns `invalid_grant`, whatever the check. Exchanges are rate limited per trust rule, per organization and per client IP. Over a limit, the response is a 429 with an `error` of `slow_down` and a `Retry-After` header.",
+                "description": "Exchanges a JWT from your identity provider for a short-lived Baseten access token, as described in RFC 8693. Send no API key: the JWT is the credential. Name the trust rule to check the JWT against in `audience`. Clients that can't send `audience`, such as the OpenAI Python SDK, send `identity_provider_id` as `trust-rule-<trust rule ID>` (not a Baseten identity provider ID) and the rule's `service_account_id` instead. Send the access token as `Authorization: Bearer` on later requests. Errors follow RFC 6749 section 5.2: a 400 response with an `error` of `invalid_request`, `unsupported_grant_type`, or `invalid_grant`. A well-formed request that fails a check always returns `invalid_grant`, whatever the check. Exchanges are rate limited per trust rule, per organization and per client IP. Over a limit, the response is a 429 with an `error` of `slow_down` and a `Retry-After` header.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -21925,6 +21925,10 @@
                                 "IDENTITY_PROVIDER_CREATED": "#/components/schemas/AuditLogEventIdentityProviderCreatedV1",
                                 "IDENTITY_PROVIDER_DELETED": "#/components/schemas/AuditLogEventIdentityProviderDeletedV1",
                                 "IDENTITY_PROVIDER_UPDATED": "#/components/schemas/AuditLogEventIdentityProviderUpdatedV1",
+                                "INVITED_USER_REMOVED": "#/components/schemas/AuditLogEventInvitedUserRemovedV1",
+                                "INVITED_USER_REMOVED_FROM_TEAM": "#/components/schemas/AuditLogEventInvitedUserRemovedFromTeamV1",
+                                "INVITED_USER_ROLE_UPDATED": "#/components/schemas/AuditLogEventInvitedUserRoleUpdatedV1",
+                                "INVITED_USER_TEAM_ROLE_UPDATED": "#/components/schemas/AuditLogEventInvitedUserTeamRoleUpdatedV1",
                                 "LOOPS_CHECKPOINT_TTL_UPDATED": "#/components/schemas/AuditLogEventLoopsCheckpointTtlUpdatedV1",
                                 "MODEL_DELETED": "#/components/schemas/AuditLogEventModelDeletedV1",
                                 "MODEL_DEPLOYED": "#/components/schemas/AuditLogEventModelDeployedV1",
@@ -22134,6 +22138,18 @@
                             },
                             {
                                 "$ref": "#/components/schemas/AuditLogEventUserRemovedV1"
+                            },
+                            {
+                                "$ref": "#/components/schemas/AuditLogEventInvitedUserRoleUpdatedV1"
+                            },
+                            {
+                                "$ref": "#/components/schemas/AuditLogEventInvitedUserTeamRoleUpdatedV1"
+                            },
+                            {
+                                "$ref": "#/components/schemas/AuditLogEventInvitedUserRemovedFromTeamV1"
+                            },
+                            {
+                                "$ref": "#/components/schemas/AuditLogEventInvitedUserRemovedV1"
                             },
                             {
                                 "$ref": "#/components/schemas/AuditLogEventTeamCreatedV1"
@@ -23949,7 +23965,7 @@
                 "type": "object"
             },
             "AuditLogEventDefaultRoleV1": {
-                "description": "A role new members start with. Not itself an event payload.",
+                "description": "A role summary: a role new members start with, or a role an invitation grants. Not\nitself an event payload.",
                 "properties": {
                     "role_id": {
                         "description": "ID of the role.",
@@ -25352,6 +25368,260 @@
                     "changes"
                 ],
                 "title": "AuditLogEventIdentityProviderUpdatedV1",
+                "type": "object"
+            },
+            "AuditLogEventInvitedUserRemovedFromTeamV1": {
+                "description": "A pending invitation was removed from a team.",
+                "properties": {
+                    "event_type": {
+                        "const": "INVITED_USER_REMOVED_FROM_TEAM",
+                        "title": "Event Type",
+                        "type": "string"
+                    },
+                    "invited_user_email": {
+                        "title": "Invited User Email",
+                        "type": "string"
+                    },
+                    "team_id": {
+                        "title": "Team Id",
+                        "type": "string"
+                    },
+                    "team_name": {
+                        "title": "Team Name",
+                        "type": "string"
+                    },
+                    "role_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Membership role name the invitation held in the team, or null if none was set. For a custom team role this is an internal placeholder, and team_roles carries the granted roles.",
+                        "title": "Role Name"
+                    },
+                    "team_roles": {
+                        "description": "Roles the invitation held in the team at removal.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "Team Roles",
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "event_type",
+                    "invited_user_email",
+                    "team_id",
+                    "team_name",
+                    "role_name",
+                    "team_roles"
+                ],
+                "title": "AuditLogEventInvitedUserRemovedFromTeamV1",
+                "type": "object"
+            },
+            "AuditLogEventInvitedUserRemovedV1": {
+                "description": "A pending invitation was revoked.",
+                "properties": {
+                    "event_type": {
+                        "const": "INVITED_USER_REMOVED",
+                        "title": "Event Type",
+                        "type": "string"
+                    },
+                    "invited_user_email": {
+                        "title": "Invited User Email",
+                        "type": "string"
+                    },
+                    "role_name": {
+                        "description": "Membership role name in the organization. For a custom-role invitation this is an internal placeholder, and org_roles carries the granted roles.",
+                        "title": "Role Name",
+                        "type": "string"
+                    },
+                    "org_roles": {
+                        "description": "Roles the invitation granted in the organization at revocation.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "Org Roles",
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "event_type",
+                    "invited_user_email",
+                    "role_name",
+                    "org_roles"
+                ],
+                "title": "AuditLogEventInvitedUserRemovedV1",
+                "type": "object"
+            },
+            "AuditLogEventInvitedUserRoleUpdatedV1": {
+                "description": "A pending invitation's organization role was changed.",
+                "properties": {
+                    "event_type": {
+                        "const": "INVITED_USER_ROLE_UPDATED",
+                        "title": "Event Type",
+                        "type": "string"
+                    },
+                    "invited_user_email": {
+                        "title": "Invited User Email",
+                        "type": "string"
+                    },
+                    "previous_role_name": {
+                        "description": "Previous membership role name. For a custom role this is an internal placeholder, and previous_org_roles carries the granted roles.",
+                        "title": "Previous Role Name",
+                        "type": "string"
+                    },
+                    "new_role_name": {
+                        "description": "New membership role name. For a custom role this is an internal placeholder, and new_org_roles carries the granted roles.",
+                        "title": "New Role Name",
+                        "type": "string"
+                    },
+                    "previous_org_roles": {
+                        "description": "Roles the invitation granted in the organization before the change.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "Previous Org Roles",
+                        "type": "array"
+                    },
+                    "new_org_roles": {
+                        "description": "Roles the invitation grants in the organization after the change.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "New Org Roles",
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "event_type",
+                    "invited_user_email",
+                    "previous_role_name",
+                    "new_role_name",
+                    "previous_org_roles",
+                    "new_org_roles"
+                ],
+                "title": "AuditLogEventInvitedUserRoleUpdatedV1",
+                "type": "object"
+            },
+            "AuditLogEventInvitedUserTeamAssignmentV1": {
+                "description": "A team and team role an invitation grants when accepted. Not itself an event\npayload.",
+                "properties": {
+                    "team_id": {
+                        "description": "ID of the team.",
+                        "title": "Team Id",
+                        "type": "string"
+                    },
+                    "team_name": {
+                        "description": "Name of the team.",
+                        "title": "Team Name",
+                        "type": "string"
+                    },
+                    "team_role_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Membership role name in the team, or null if none was set. For a custom team role this is an internal placeholder, and team_roles carries the granted roles.",
+                        "title": "Team Role Name"
+                    },
+                    "team_roles": {
+                        "anyOf": [
+                            {
+                                "items": {
+                                    "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                                },
+                                "type": "array"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Roles the invitation grants in the team. Null on rows recorded before roles were recorded.",
+                        "title": "Team Roles"
+                    }
+                },
+                "required": [
+                    "team_id",
+                    "team_name",
+                    "team_role_name"
+                ],
+                "title": "AuditLogEventInvitedUserTeamAssignmentV1",
+                "type": "object"
+            },
+            "AuditLogEventInvitedUserTeamRoleUpdatedV1": {
+                "description": "A pending invitation was added to a team, or its team role was changed.",
+                "properties": {
+                    "event_type": {
+                        "const": "INVITED_USER_TEAM_ROLE_UPDATED",
+                        "title": "Event Type",
+                        "type": "string"
+                    },
+                    "invited_user_email": {
+                        "title": "Invited User Email",
+                        "type": "string"
+                    },
+                    "team_id": {
+                        "title": "Team Id",
+                        "type": "string"
+                    },
+                    "team_name": {
+                        "title": "Team Name",
+                        "type": "string"
+                    },
+                    "previous_role_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Previous membership role name in the team. Null when the invitation was newly added to the team. For a custom team role this is an internal placeholder, and previous_team_roles carries the granted roles.",
+                        "title": "Previous Role Name"
+                    },
+                    "new_role_name": {
+                        "description": "New membership role name in the team. For a custom team role this is an internal placeholder, and new_team_roles carries the granted roles.",
+                        "title": "New Role Name",
+                        "type": "string"
+                    },
+                    "previous_team_roles": {
+                        "description": "Roles the invitation granted in the team before the change. Empty when the invitation was newly added to the team.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "Previous Team Roles",
+                        "type": "array"
+                    },
+                    "new_team_roles": {
+                        "description": "Roles the invitation grants in the team after the change.",
+                        "items": {
+                            "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                        },
+                        "title": "New Team Roles",
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "event_type",
+                    "invited_user_email",
+                    "team_id",
+                    "team_name",
+                    "previous_role_name",
+                    "new_role_name",
+                    "previous_team_roles",
+                    "new_team_roles"
+                ],
+                "title": "AuditLogEventInvitedUserTeamRoleUpdatedV1",
                 "type": "object"
             },
             "AuditLogEventLoopsCheckpointTtlUpdatedV1": {
@@ -27372,6 +27642,30 @@
                             }
                         ],
                         "title": "Enabled"
+                    },
+                    "previous_endpoint_origin": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Scheme, host, and optional port before an endpoint change. Null for older events or when the endpoint did not change.",
+                        "title": "Previous Endpoint Origin"
+                    },
+                    "new_endpoint_origin": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "description": "Scheme, host, and optional port after an endpoint change. Null for older events or when the endpoint did not change.",
+                        "title": "New Endpoint Origin"
                     }
                 },
                 "required": [
@@ -27379,7 +27673,9 @@
                     "export_type",
                     "event_type",
                     "credential_rotated",
-                    "enabled"
+                    "enabled",
+                    "previous_endpoint_origin",
+                    "new_endpoint_origin"
                 ],
                 "title": "AuditLogEventTelemetryExportUpdatedV1",
                 "type": "object"
@@ -27871,6 +28167,10 @@
                     "USER_TEAM_ROLE_UPDATED",
                     "USER_REMOVED_FROM_TEAM",
                     "USER_REMOVED",
+                    "INVITED_USER_ROLE_UPDATED",
+                    "INVITED_USER_TEAM_ROLE_UPDATED",
+                    "INVITED_USER_REMOVED_FROM_TEAM",
+                    "INVITED_USER_REMOVED",
                     "TEAM_CREATED",
                     "TEAM_UPDATED",
                     "TEAM_DELETED",
@@ -27935,8 +28235,41 @@
                         "type": "string"
                     },
                     "role_name": {
+                        "description": "Membership role name in the organization. For a custom-role invitation this is an internal placeholder, and org_roles carries the granted roles.",
                         "title": "Role Name",
                         "type": "string"
+                    },
+                    "teams": {
+                        "anyOf": [
+                            {
+                                "items": {
+                                    "$ref": "#/components/schemas/AuditLogEventInvitedUserTeamAssignmentV1"
+                                },
+                                "type": "array"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Teams and team roles the invite grants when accepted. Null when the inviting path did not record teams.",
+                        "title": "Teams"
+                    },
+                    "org_roles": {
+                        "anyOf": [
+                            {
+                                "items": {
+                                    "$ref": "#/components/schemas/AuditLogEventDefaultRoleV1"
+                                },
+                                "type": "array"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Roles the invitation grants in the organization. Null on rows recorded before roles were recorded, or when the inviting path did not record them.",
+                        "title": "Org Roles"
                     }
                 },
                 "required": [
@@ -28722,7 +29055,7 @@
                         "type": "string"
                     },
                     "deployments_count": {
-                        "description": "Number of deployments of the model",
+                        "description": "Number of deployments of the model that the caller can read",
                         "title": "Deployments Count",
                         "type": "integer"
                     },
@@ -28735,7 +29068,7 @@
                                 "type": "null"
                             }
                         ],
-                        "description": "Unique identifier of the production deployment of the model",
+                        "description": "Unique identifier of the production deployment of the model, or null if it has none or the caller can't read it",
                         "title": "Production Deployment Id"
                     },
                     "development_deployment_id": {
@@ -28747,11 +29080,11 @@
                                 "type": "null"
                             }
                         ],
-                        "description": "Unique identifier of the development deployment of the model",
+                        "description": "Unique identifier of the development deployment of the model, or null if it has none or the caller can't read it",
                         "title": "Development Deployment Id"
                     },
                     "instance_type_name": {
-                        "description": "Name of the instance type for the production deployment of the model",
+                        "description": "Instance type of a readable deployment, or an empty string when deployment access is withheld",
                         "title": "Instance Type Name",
                         "type": "string"
                     },
@@ -31528,6 +31861,19 @@
                         "format": "date-time",
                         "title": "Ssh Cert Expires At",
                         "type": "string"
+                    },
+                    "ssh_host_public_key": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "The ed25519 host public key most recently reported by the replica's pod, in 'ssh-ed25519 <base64>' form. Null when no key has been recorded for that replica yet, and always null for inference deployments. It changes when the pod is recreated. Clients should pin it for the connection and treat null or a mismatch as a failure, not as permission to connect unverified. After pod replacement, the previous key may be returned until the new pod successfully reports its key. On mismatch, request a new certificate and retry with the newly returned key. The replica offers only this ed25519 host key.",
+                        "title": "Ssh Host Public Key"
                     }
                 },
                 "required": [
@@ -31853,7 +32199,7 @@
                                 "type": "null"
                             }
                         ],
-                        "description": "Current deployment of the environment"
+                        "description": "Current deployment of the environment, or null if it has none or the caller can't read the environment's deployments"
                     },
                     "candidate_deployment": {
                         "anyOf": [
@@ -31865,7 +32211,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "Candidate deployment being promoted to the environment, if a promotion is in progress"
+                        "description": "Candidate deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments"
                     },
                     "in_progress_promotion": {
                         "anyOf": [
@@ -31877,7 +32223,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "Details of the in-progress promotion, if any"
+                        "description": "Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments"
                     },
                     "autoscaling_settings": {
                         "$ref": "#/components/schemas/AutoscalingSettingsV1",
@@ -32213,7 +32559,7 @@
                         "type": "string"
                     },
                     "targets": {
-                        "description": "Where the rule sends traffic. Empty if the target has been deleted.",
+                        "description": "Where the rule sends traffic. Empty if the target was deleted or the caller cannot read the target deployment.",
                         "items": {
                             "$ref": "#/components/schemas/TrafficRoutingTargetV1"
                         },
@@ -33143,7 +33489,7 @@
                         "type": "string"
                     },
                     "deployments_count": {
-                        "description": "Number of deployments of the chain",
+                        "description": "Number of chain deployments the caller can read",
                         "title": "Deployments Count",
                         "type": "integer"
                     },
@@ -33663,7 +34009,7 @@
                                 "type": "null"
                             }
                         ],
-                        "description": "Current chain deployment of the environment"
+                        "description": "Current chain deployment of the environment, or null if it has none or the caller can't read the environment's deployments"
                     },
                     "candidate_deployment": {
                         "anyOf": [
@@ -33675,7 +34021,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "Candidate chain deployment being promoted to the environment, if a promotion is in progress"
+                        "description": "Candidate chain deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments"
                     },
                     "in_progress_promotion": {
                         "anyOf": [
@@ -33687,7 +34033,7 @@
                             }
                         ],
                         "default": null,
-                        "description": "Details of the in-progress promotion, if any"
+                        "description": "Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments"
                     }
                 },
                 "required": [
@@ -47791,7 +48137,7 @@
                 "type": "object"
             },
             "TokenExchangeRequestV1": {
-                "description": "An RFC 8693 token exchange request naming the trust rule to check as its audience.",
+                "description": "A token exchange request (RFC 8693). The trust rule goes in `audience`. Clients that can't\nsend `audience`, such as the OpenAI Python SDK, send `identity_provider_id` and\n`service_account_id` instead.",
                 "properties": {
                     "grant_type": {
                         "description": "Always `urn:ietf:params:oauth:grant-type:token-exchange`",
@@ -47819,13 +48165,55 @@
                         "type": "string"
                     },
                     "audience": {
-                        "description": "ID of the trust rule to check the JWT against",
+                        "anyOf": [
+                            {
+                                "maxLength": 64,
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "ID of the trust rule to check the JWT against. Leave it out when you send `identity_provider_id`.",
                         "examples": [
                             "abcd1234"
                         ],
-                        "maxLength": 64,
-                        "title": "Audience",
-                        "type": "string"
+                        "title": "Audience"
+                    },
+                    "identity_provider_id": {
+                        "anyOf": [
+                            {
+                                "maxLength": 75,
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Only for clients that can't send `audience`, such as the OpenAI Python SDK. Despite its name, this is not a Baseten identity provider ID: it holds `trust-rule-` followed by the trust rule's ID. Send it with `service_account_id` and without `audience`.",
+                        "examples": [
+                            "trust-rule-abcd1234"
+                        ],
+                        "title": "Identity Provider Id"
+                    },
+                    "service_account_id": {
+                        "anyOf": [
+                            {
+                                "maxLength": 64,
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "ID of the trust rule's service account. Required with `identity_provider_id`, and accepted only with it. The exchange fails if this isn't the rule's service account.",
+                        "examples": [
+                            "wxyz5678"
+                        ],
+                        "title": "Service Account Id"
                     },
                     "requested_token_type": {
                         "anyOf": [
@@ -47858,8 +48246,7 @@
                 "required": [
                     "grant_type",
                     "subject_token",
-                    "subject_token_type",
-                    "audience"
+                    "subject_token_type"
                 ],
                 "title": "TokenExchangeRequestV1",
                 "type": "object"

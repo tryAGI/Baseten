@@ -4,7 +4,9 @@
 namespace Baseten
 {
     /// <summary>
-    /// An RFC 8693 token exchange request naming the trust rule to check as its audience.
+    /// A token exchange request (RFC 8693). The trust rule goes in `audience`. Clients that can't<br/>
+    /// send `audience`, such as the OpenAI Python SDK, send `identity_provider_id` and<br/>
+    /// `service_account_id` instead.
     /// </summary>
     public sealed partial class TokenExchangeRequestV1
     {
@@ -30,11 +32,25 @@ namespace Baseten
         public required string SubjectTokenType { get; set; }
 
         /// <summary>
-        /// ID of the trust rule to check the JWT against
+        /// ID of the trust rule to check the JWT against. Leave it out when you send `identity_provider_id`.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("audience")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string Audience { get; set; }
+        public string? Audience { get; set; }
+
+        /// <summary>
+        /// Only for clients that can't send `audience`, such as the OpenAI Python SDK. Despite its name, this is not a Baseten identity provider ID: it holds `trust-rule-` followed by the trust rule's ID. Send it with `service_account_id` and without `audience`.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("identity_provider_id")]
+        public string? IdentityProviderId { get; set; }
+
+        /// <summary>
+        /// ID of the trust rule's service account. Required with `identity_provider_id`, and accepted only with it. The exchange fails if this isn't the rule's service account.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("service_account_id")]
+        public string? ServiceAccountId { get; set; }
 
         /// <summary>
         /// Optional; only `urn:ietf:params:oauth:token-type:access_token` is issued<br/>
@@ -69,7 +85,16 @@ namespace Baseten
         /// `urn:ietf:params:oauth:token-type:jwt` or `urn:ietf:params:oauth:token-type:id_token`
         /// </param>
         /// <param name="audience">
-        /// ID of the trust rule to check the JWT against
+        /// ID of the trust rule to check the JWT against. Leave it out when you send `identity_provider_id`.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="identityProviderId">
+        /// Only for clients that can't send `audience`, such as the OpenAI Python SDK. Despite its name, this is not a Baseten identity provider ID: it holds `trust-rule-` followed by the trust rule's ID. Send it with `service_account_id` and without `audience`.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="serviceAccountId">
+        /// ID of the trust rule's service account. Required with `identity_provider_id`, and accepted only with it. The exchange fails if this isn't the rule's service account.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="requestedTokenType">
         /// Optional; only `urn:ietf:params:oauth:token-type:access_token` is issued<br/>
@@ -86,14 +111,18 @@ namespace Baseten
             string grantType,
             string subjectToken,
             string subjectTokenType,
-            string audience,
+            string? audience,
+            string? identityProviderId,
+            string? serviceAccountId,
             string? requestedTokenType,
             int? accessTokenLifetimeSeconds)
         {
             this.GrantType = grantType ?? throw new global::System.ArgumentNullException(nameof(grantType));
             this.SubjectToken = subjectToken ?? throw new global::System.ArgumentNullException(nameof(subjectToken));
             this.SubjectTokenType = subjectTokenType ?? throw new global::System.ArgumentNullException(nameof(subjectTokenType));
-            this.Audience = audience ?? throw new global::System.ArgumentNullException(nameof(audience));
+            this.Audience = audience;
+            this.IdentityProviderId = identityProviderId;
+            this.ServiceAccountId = serviceAccountId;
             this.RequestedTokenType = requestedTokenType;
             this.AccessTokenLifetimeSeconds = accessTokenLifetimeSeconds;
         }

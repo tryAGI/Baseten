@@ -139,6 +139,22 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        InvitedUserRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserRemovedFromTeam,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserRoleUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserTeamRoleUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         LoopsCheckpointTtlUpdated,
         /// <summary>
         ///
@@ -430,6 +446,10 @@ namespace Baseten
                 AuditLogEventTypeV1.IdentityProviderCreated => "IDENTITY_PROVIDER_CREATED",
                 AuditLogEventTypeV1.IdentityProviderDeleted => "IDENTITY_PROVIDER_DELETED",
                 AuditLogEventTypeV1.IdentityProviderUpdated => "IDENTITY_PROVIDER_UPDATED",
+                AuditLogEventTypeV1.InvitedUserRemoved => "INVITED_USER_REMOVED",
+                AuditLogEventTypeV1.InvitedUserRemovedFromTeam => "INVITED_USER_REMOVED_FROM_TEAM",
+                AuditLogEventTypeV1.InvitedUserRoleUpdated => "INVITED_USER_ROLE_UPDATED",
+                AuditLogEventTypeV1.InvitedUserTeamRoleUpdated => "INVITED_USER_TEAM_ROLE_UPDATED",
                 AuditLogEventTypeV1.LoopsCheckpointTtlUpdated => "LOOPS_CHECKPOINT_TTL_UPDATED",
                 AuditLogEventTypeV1.ModelDeleted => "MODEL_DELETED",
                 AuditLogEventTypeV1.ModelDeployed => "MODEL_DEPLOYED",
@@ -534,6 +554,10 @@ namespace Baseten
                 "IDENTITY_PROVIDER_CREATED" => AuditLogEventTypeV1.IdentityProviderCreated,
                 "IDENTITY_PROVIDER_DELETED" => AuditLogEventTypeV1.IdentityProviderDeleted,
                 "IDENTITY_PROVIDER_UPDATED" => AuditLogEventTypeV1.IdentityProviderUpdated,
+                "INVITED_USER_REMOVED" => AuditLogEventTypeV1.InvitedUserRemoved,
+                "INVITED_USER_REMOVED_FROM_TEAM" => AuditLogEventTypeV1.InvitedUserRemovedFromTeam,
+                "INVITED_USER_ROLE_UPDATED" => AuditLogEventTypeV1.InvitedUserRoleUpdated,
+                "INVITED_USER_TEAM_ROLE_UPDATED" => AuditLogEventTypeV1.InvitedUserTeamRoleUpdated,
                 "LOOPS_CHECKPOINT_TTL_UPDATED" => AuditLogEventTypeV1.LoopsCheckpointTtlUpdated,
                 "MODEL_DELETED" => AuditLogEventTypeV1.ModelDeleted,
                 "MODEL_DEPLOYED" => AuditLogEventTypeV1.ModelDeployed,

@@ -30,20 +30,20 @@ namespace Baseten
         public required string ModelId { get; set; }
 
         /// <summary>
-        /// Current deployment of the environment
+        /// Current deployment of the environment, or null if it has none or the caller can't read the environment's deployments
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("current_deployment")]
         public global::Baseten.DeploymentV1? CurrentDeployment { get; set; }
 
         /// <summary>
-        /// Candidate deployment being promoted to the environment, if a promotion is in progress<br/>
+        /// Candidate deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("candidate_deployment")]
         public global::Baseten.DeploymentV1? CandidateDeployment { get; set; }
 
         /// <summary>
-        /// Details of the in-progress promotion, if any<br/>
+        /// Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("in_progress_promotion")]
@@ -122,14 +122,14 @@ namespace Baseten
         /// Request backpressure settings for the environment.
         /// </param>
         /// <param name="currentDeployment">
-        /// Current deployment of the environment
+        /// Current deployment of the environment, or null if it has none or the caller can't read the environment's deployments
         /// </param>
         /// <param name="candidateDeployment">
-        /// Candidate deployment being promoted to the environment, if a promotion is in progress<br/>
+        /// Candidate deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="inProgressPromotion">
-        /// Details of the in-progress promotion, if any<br/>
+        /// Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="autoscalingSchedules">

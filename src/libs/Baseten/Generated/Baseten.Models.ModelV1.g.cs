@@ -30,26 +30,26 @@ namespace Baseten
         public required string Name { get; set; }
 
         /// <summary>
-        /// Number of deployments of the model
+        /// Number of deployments of the model that the caller can read
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("deployments_count")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required int DeploymentsCount { get; set; }
 
         /// <summary>
-        /// Unique identifier of the production deployment of the model
+        /// Unique identifier of the production deployment of the model, or null if it has none or the caller can't read it
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("production_deployment_id")]
         public string? ProductionDeploymentId { get; set; }
 
         /// <summary>
-        /// Unique identifier of the development deployment of the model
+        /// Unique identifier of the development deployment of the model, or null if it has none or the caller can't read it
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("development_deployment_id")]
         public string? DevelopmentDeploymentId { get; set; }
 
         /// <summary>
-        /// Name of the instance type for the production deployment of the model
+        /// Instance type of a readable deployment, or an empty string when deployment access is withheld
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("instance_type_name")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -81,19 +81,19 @@ namespace Baseten
         /// Name of the model
         /// </param>
         /// <param name="deploymentsCount">
-        /// Number of deployments of the model
+        /// Number of deployments of the model that the caller can read
         /// </param>
         /// <param name="instanceTypeName">
-        /// Name of the instance type for the production deployment of the model
+        /// Instance type of a readable deployment, or an empty string when deployment access is withheld
         /// </param>
         /// <param name="teamName">
         /// Name of the team associated with the model.
         /// </param>
         /// <param name="productionDeploymentId">
-        /// Unique identifier of the production deployment of the model
+        /// Unique identifier of the production deployment of the model, or null if it has none or the caller can't read it
         /// </param>
         /// <param name="developmentDeploymentId">
-        /// Unique identifier of the development deployment of the model
+        /// Unique identifier of the development deployment of the model, or null if it has none or the caller can't read it
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
