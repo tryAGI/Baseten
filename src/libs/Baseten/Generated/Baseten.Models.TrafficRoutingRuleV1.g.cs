@@ -23,7 +23,7 @@ namespace Baseten
         public string Type { get; set; } = "SHADOW";
 
         /// <summary>
-        /// Where the rule sends traffic. Empty if the target has been deleted.
+        /// Where the rule sends traffic. Empty if the target was deleted or the caller cannot read the target deployment.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("targets")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -71,7 +71,7 @@ namespace Baseten
         /// Unique identifier of the rule
         /// </param>
         /// <param name="targets">
-        /// Where the rule sends traffic. Empty if the target has been deleted.
+        /// Where the rule sends traffic. Empty if the target was deleted or the caller cannot read the target deployment.
         /// </param>
         /// <param name="percentTraffic">
         /// Percentage of the environment's traffic shadowed

@@ -44,20 +44,20 @@ namespace Baseten
         public required global::System.Collections.Generic.IList<global::Baseten.ChainletEnvironmentSettingsV1> ChainletSettings { get; set; }
 
         /// <summary>
-        /// Current chain deployment of the environment
+        /// Current chain deployment of the environment, or null if it has none or the caller can't read the environment's deployments
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("current_deployment")]
         public global::Baseten.ChainDeploymentV1? CurrentDeployment { get; set; }
 
         /// <summary>
-        /// Candidate chain deployment being promoted to the environment, if a promotion is in progress<br/>
+        /// Candidate chain deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("candidate_deployment")]
         public global::Baseten.ChainDeploymentV1? CandidateDeployment { get; set; }
 
         /// <summary>
-        /// Details of the in-progress promotion, if any<br/>
+        /// Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("in_progress_promotion")]
@@ -88,14 +88,14 @@ namespace Baseten
         /// Environment settings for the chainlets
         /// </param>
         /// <param name="currentDeployment">
-        /// Current chain deployment of the environment
+        /// Current chain deployment of the environment, or null if it has none or the caller can't read the environment's deployments
         /// </param>
         /// <param name="candidateDeployment">
-        /// Candidate chain deployment being promoted to the environment, if a promotion is in progress<br/>
+        /// Candidate chain deployment being promoted to the environment, if a promotion is in progress. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="inProgressPromotion">
-        /// Details of the in-progress promotion, if any<br/>
+        /// Details of the in-progress promotion, if any. Null if the caller can't read the environment's deployments<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
 #if NET7_0_OR_GREATER

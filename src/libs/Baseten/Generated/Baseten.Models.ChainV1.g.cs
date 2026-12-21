@@ -30,7 +30,7 @@ namespace Baseten
         public required string Name { get; set; }
 
         /// <summary>
-        /// Number of deployments of the chain
+        /// Number of chain deployments the caller can read
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("deployments_count")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -62,7 +62,7 @@ namespace Baseten
         /// Name of the chain
         /// </param>
         /// <param name="deploymentsCount">
-        /// Number of deployments of the chain
+        /// Number of chain deployments the caller can read
         /// </param>
         /// <param name="teamName">
         /// Name of the team associated with the chain

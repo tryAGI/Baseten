@@ -357,6 +357,34 @@ namespace Baseten.JsonConverters
                                throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventUserRemovedV1)}");
                 userRemoved = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
+            global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1? invitedUserRoleUpdated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRoleUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1)}");
+                invitedUserRoleUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1? invitedUserTeamRoleUpdated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserTeamRoleUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1)}");
+                invitedUserTeamRoleUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1? invitedUserRemovedFromTeam = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemovedFromTeam)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1)}");
+                invitedUserRemovedFromTeam = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventInvitedUserRemovedV1? invitedUserRemoved = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemoved)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRemovedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRemovedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventInvitedUserRemovedV1)}");
+                invitedUserRemoved = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
             global::Baseten.AuditLogEventTeamCreatedV1? teamCreated = default;
             if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TeamCreated)
             {
@@ -778,6 +806,14 @@ namespace Baseten.JsonConverters
 
                 userRemoved,
 
+                invitedUserRoleUpdated,
+
+                invitedUserTeamRoleUpdated,
+
+                invitedUserRemovedFromTeam,
+
+                invitedUserRemoved,
+
                 teamCreated,
 
                 teamUpdated,
@@ -1170,6 +1206,30 @@ namespace Baseten.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventUserRemovedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventUserRemovedV1?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventUserRemovedV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickUserRemoved(), typeInfo);
+            }
+            else if (value.IsInvitedUserRoleUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventInvitedUserRoleUpdatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInvitedUserRoleUpdated(), typeInfo);
+            }
+            else if (value.IsInvitedUserTeamRoleUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventInvitedUserTeamRoleUpdatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInvitedUserTeamRoleUpdated(), typeInfo);
+            }
+            else if (value.IsInvitedUserRemovedFromTeam)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventInvitedUserRemovedFromTeamV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInvitedUserRemovedFromTeam(), typeInfo);
+            }
+            else if (value.IsInvitedUserRemoved)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventInvitedUserRemovedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventInvitedUserRemovedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventInvitedUserRemovedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInvitedUserRemoved(), typeInfo);
             }
             else if (value.IsTeamCreated)
             {

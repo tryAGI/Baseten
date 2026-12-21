@@ -61,7 +61,7 @@ internal static partial class CreateTrainingProjectsByTrainingProjectIdJobsByTra
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"create-training-projects-by-training-project-id-jobs-by-training-job-id-ssh-sign", @"Signs an SSH certificate for a training job
-Signs a short-lived SSH certificate granting access to a specific training job pod. Returns the signed SSH certificate, a JWT token for SSH proxy authentication, the proxy address to connect through, and the certificate expiry time.");
+Signs a short-lived SSH certificate granting access to a specific training job pod. Returns the signed SSH certificate, a JWT token for SSH proxy authentication, the proxy address to connect through, the certificate expiry time, and the pod's SSH host public key to verify the host against.");
                         command.Arguments.Add(TrainingProjectId);
                         command.Arguments.Add(TrainingJobId);                        command.Options.Add(SignSSHCertificateRequestV1OptionSetOptions.PublicKey);
                         command.Options.Add(SignSSHCertificateRequestV1OptionSetOptions.ReplicaId);

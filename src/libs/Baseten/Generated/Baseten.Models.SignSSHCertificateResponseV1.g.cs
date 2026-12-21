@@ -37,6 +37,13 @@ namespace Baseten
         public required global::System.DateTime SshCertExpiresAt { get; set; }
 
         /// <summary>
+        /// The ed25519 host public key most recently reported by the replica's pod, in 'ssh-ed25519 &lt;base64&gt;' form. Null when no key has been recorded for that replica yet, and always null for inference deployments. It changes when the pod is recreated. Clients should pin it for the connection and treat null or a mismatch as a failure, not as permission to connect unverified. After pod replacement, the previous key may be returned until the new pod successfully reports its key. On mismatch, request a new certificate and retry with the newly returned key. The replica offers only this ed25519 host key.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("ssh_host_public_key")]
+        public string? SshHostPublicKey { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -57,6 +64,10 @@ namespace Baseten
         /// <param name="sshCertExpiresAt">
         /// When the certificate expires, in ISO 8601 format.
         /// </param>
+        /// <param name="sshHostPublicKey">
+        /// The ed25519 host public key most recently reported by the replica's pod, in 'ssh-ed25519 &lt;base64&gt;' form. Null when no key has been recorded for that replica yet, and always null for inference deployments. It changes when the pod is recreated. Clients should pin it for the connection and treat null or a mismatch as a failure, not as permission to connect unverified. After pod replacement, the previous key may be returned until the new pod successfully reports its key. On mismatch, request a new certificate and retry with the newly returned key. The replica offers only this ed25519 host key.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -64,12 +75,14 @@ namespace Baseten
             string sshCertificate,
             string jwt,
             string proxyAddress,
-            global::System.DateTime sshCertExpiresAt)
+            global::System.DateTime sshCertExpiresAt,
+            string? sshHostPublicKey)
         {
             this.SshCertificate = sshCertificate ?? throw new global::System.ArgumentNullException(nameof(sshCertificate));
             this.Jwt = jwt ?? throw new global::System.ArgumentNullException(nameof(jwt));
             this.ProxyAddress = proxyAddress ?? throw new global::System.ArgumentNullException(nameof(proxyAddress));
             this.SshCertExpiresAt = sshCertExpiresAt;
+            this.SshHostPublicKey = sshHostPublicKey;
         }
 
         /// <summary>

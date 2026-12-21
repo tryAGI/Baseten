@@ -66,7 +66,7 @@ internal static partial class EditTeamsByTeamIdCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"edit-teams-by-team-id", @"Updates a team
-Updates the fields you send. Renaming a team keeps its ID. Requires an organization admin.");
+Updates the fields you send. Renaming a team keeps its ID. Requires an admin of this team or an organization admin. Returns 403 if you can see the team but can't manage it, or 404 if you can't see it.");
                         command.Arguments.Add(TeamId);
                         command.Options.Add(NameOption);
                         command.Options.Add(Icon);

@@ -139,6 +139,22 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        InvitedUserRemoved,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserRemovedFromTeam,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserRoleUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        InvitedUserTeamRoleUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         LoopsCheckpointTtlUpdated,
         /// <summary>
         ///
@@ -430,6 +446,10 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderCreated => "IDENTITY_PROVIDER_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderDeleted => "IDENTITY_PROVIDER_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderUpdated => "IDENTITY_PROVIDER_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemoved => "INVITED_USER_REMOVED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemovedFromTeam => "INVITED_USER_REMOVED_FROM_TEAM",
+                AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRoleUpdated => "INVITED_USER_ROLE_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserTeamRoleUpdated => "INVITED_USER_TEAM_ROLE_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointTtlUpdated => "LOOPS_CHECKPOINT_TTL_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeleted => "MODEL_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeployed => "MODEL_DEPLOYED",
@@ -534,6 +554,10 @@ namespace Baseten
                 "IDENTITY_PROVIDER_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderCreated,
                 "IDENTITY_PROVIDER_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderDeleted,
                 "IDENTITY_PROVIDER_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.IdentityProviderUpdated,
+                "INVITED_USER_REMOVED" => AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemoved,
+                "INVITED_USER_REMOVED_FROM_TEAM" => AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRemovedFromTeam,
+                "INVITED_USER_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserRoleUpdated,
+                "INVITED_USER_TEAM_ROLE_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.InvitedUserTeamRoleUpdated,
                 "LOOPS_CHECKPOINT_TTL_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointTtlUpdated,
                 "MODEL_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeleted,
                 "MODEL_DEPLOYED" => AuditLogEntryV1EventDataDiscriminatorEventType.ModelDeployed,
