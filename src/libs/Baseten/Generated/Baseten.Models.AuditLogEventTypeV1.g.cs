@@ -223,6 +223,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        OrganizationIpAllowlistUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ProviderConnectionCreated,
         /// <summary>
         ///
@@ -280,6 +284,10 @@ namespace Baseten
         ///
         /// </summary>
         TeamDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamIpAllowlistUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -467,6 +475,7 @@ namespace Baseten
                 AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated => "ORGANIZATION_API_KEY_SETTINGS_UPDATED",
                 AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated => "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED",
                 AuditLogEventTypeV1.OrganizationDefaultRolesUpdated => "ORGANIZATION_DEFAULT_ROLES_UPDATED",
+                AuditLogEventTypeV1.OrganizationIpAllowlistUpdated => "ORGANIZATION_IP_ALLOWLIST_UPDATED",
                 AuditLogEventTypeV1.ProviderConnectionCreated => "PROVIDER_CONNECTION_CREATED",
                 AuditLogEventTypeV1.ProviderConnectionDeleted => "PROVIDER_CONNECTION_DELETED",
                 AuditLogEventTypeV1.ProviderConnectionUpdated => "PROVIDER_CONNECTION_UPDATED",
@@ -482,6 +491,7 @@ namespace Baseten
                 AuditLogEventTypeV1.SshCertificateSigned => "SSH_CERTIFICATE_SIGNED",
                 AuditLogEventTypeV1.TeamCreated => "TEAM_CREATED",
                 AuditLogEventTypeV1.TeamDeleted => "TEAM_DELETED",
+                AuditLogEventTypeV1.TeamIpAllowlistUpdated => "TEAM_IP_ALLOWLIST_UPDATED",
                 AuditLogEventTypeV1.TeamUpdated => "TEAM_UPDATED",
                 AuditLogEventTypeV1.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEventTypeV1.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
@@ -575,6 +585,7 @@ namespace Baseten
                 "ORGANIZATION_API_KEY_SETTINGS_UPDATED" => AuditLogEventTypeV1.OrganizationApiKeySettingsUpdated,
                 "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED" => AuditLogEventTypeV1.OrganizationCheckpointTtlPolicyUpdated,
                 "ORGANIZATION_DEFAULT_ROLES_UPDATED" => AuditLogEventTypeV1.OrganizationDefaultRolesUpdated,
+                "ORGANIZATION_IP_ALLOWLIST_UPDATED" => AuditLogEventTypeV1.OrganizationIpAllowlistUpdated,
                 "PROVIDER_CONNECTION_CREATED" => AuditLogEventTypeV1.ProviderConnectionCreated,
                 "PROVIDER_CONNECTION_DELETED" => AuditLogEventTypeV1.ProviderConnectionDeleted,
                 "PROVIDER_CONNECTION_UPDATED" => AuditLogEventTypeV1.ProviderConnectionUpdated,
@@ -590,6 +601,7 @@ namespace Baseten
                 "SSH_CERTIFICATE_SIGNED" => AuditLogEventTypeV1.SshCertificateSigned,
                 "TEAM_CREATED" => AuditLogEventTypeV1.TeamCreated,
                 "TEAM_DELETED" => AuditLogEventTypeV1.TeamDeleted,
+                "TEAM_IP_ALLOWLIST_UPDATED" => AuditLogEventTypeV1.TeamIpAllowlistUpdated,
                 "TEAM_UPDATED" => AuditLogEventTypeV1.TeamUpdated,
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEventTypeV1.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEventTypeV1.TelemetryExportDeleted,

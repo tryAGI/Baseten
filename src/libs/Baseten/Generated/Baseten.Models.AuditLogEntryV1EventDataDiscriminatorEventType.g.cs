@@ -223,6 +223,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        OrganizationIpAllowlistUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         ProviderConnectionCreated,
         /// <summary>
         ///
@@ -280,6 +284,10 @@ namespace Baseten
         ///
         /// </summary>
         TeamDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TeamIpAllowlistUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -467,6 +475,7 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationApiKeySettingsUpdated => "ORGANIZATION_API_KEY_SETTINGS_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationCheckpointTtlPolicyUpdated => "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationDefaultRolesUpdated => "ORGANIZATION_DEFAULT_ROLES_UPDATED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationIpAllowlistUpdated => "ORGANIZATION_IP_ALLOWLIST_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionCreated => "PROVIDER_CONNECTION_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionDeleted => "PROVIDER_CONNECTION_DELETED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionUpdated => "PROVIDER_CONNECTION_UPDATED",
@@ -482,6 +491,7 @@ namespace Baseten
                 AuditLogEntryV1EventDataDiscriminatorEventType.SshCertificateSigned => "SSH_CERTIFICATE_SIGNED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TeamCreated => "TEAM_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TeamDeleted => "TEAM_DELETED",
+                AuditLogEntryV1EventDataDiscriminatorEventType.TeamIpAllowlistUpdated => "TEAM_IP_ALLOWLIST_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TeamUpdated => "TEAM_UPDATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
@@ -575,6 +585,7 @@ namespace Baseten
                 "ORGANIZATION_API_KEY_SETTINGS_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationApiKeySettingsUpdated,
                 "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationCheckpointTtlPolicyUpdated,
                 "ORGANIZATION_DEFAULT_ROLES_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationDefaultRolesUpdated,
+                "ORGANIZATION_IP_ALLOWLIST_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationIpAllowlistUpdated,
                 "PROVIDER_CONNECTION_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionCreated,
                 "PROVIDER_CONNECTION_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionDeleted,
                 "PROVIDER_CONNECTION_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.ProviderConnectionUpdated,
@@ -590,6 +601,7 @@ namespace Baseten
                 "SSH_CERTIFICATE_SIGNED" => AuditLogEntryV1EventDataDiscriminatorEventType.SshCertificateSigned,
                 "TEAM_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamCreated,
                 "TEAM_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamDeleted,
+                "TEAM_IP_ALLOWLIST_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamIpAllowlistUpdated,
                 "TEAM_UPDATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TeamUpdated,
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEntryV1EventDataDiscriminatorEventType.TelemetryExportDeleted,

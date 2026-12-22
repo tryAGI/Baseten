@@ -16,22 +16,21 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Text.Json.JsonElement?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(string))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigV1ExportType), TypeInfoPropertyName = "TelemetryExportConfigV1ExportType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality), TypeInfoPropertyName = "TelemetryExportConfigV1MetricsTemporality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportTypeV1), TypeInfoPropertyName = "TelemetryExportTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportProtocolV1), TypeInfoPropertyName = "TelemetryExportProtocolV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportMetricsTemporalityV1), TypeInfoPropertyName = "TelemetryExportMetricsTemporalityV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GetTelemetryExportConfigRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType), TypeInfoPropertyName = "GetTelemetryExportConfigRequestV1ExportType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigsV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.TelemetryExportConfigV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTelemetryExportConfigRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType), TypeInfoPropertyName = "CreateTelemetryExportConfigRequestV1ExportType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality), TypeInfoPropertyName = "CreateTelemetryExportConfigRequestV1MetricsTemporality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PatchTelemetryExportConfigRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality), TypeInfoPropertyName = "PatchTelemetryExportConfigRequestV1MetricsTemporality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigTombstoneV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateTelemetryExportConfigRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PaginationResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.VolumeTagV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.VolumeV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(int))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.VolumeVersionSummaryV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.VolumeTagV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long))]
@@ -195,6 +194,8 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventApiKeyDeletedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventApiKeyLifetimeLimitsUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventOrganizationApiKeySettingsUpdatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventOrganizationIpAllowlistUpdatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTeamIpAllowlistUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventGatewayEndpointCreatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventGatewayEndpointUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventGatewayEndpointDeletedV1))]
@@ -508,7 +509,6 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobAcceleratorV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobCacheConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobCheckpointingConfig))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobComputeV1))]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -519,6 +519,8 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobComputeV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobFabricV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobImageV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.DockerAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobOIDCConfigV1))]
@@ -1017,8 +1019,6 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigVertexV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigXAIV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config2), TypeInfoPropertyName = "Config22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminator))]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,6 +1029,8 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config2), TypeInfoPropertyName = "Config22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider), TypeInfoPropertyName = "CreateGridConnectionRequestV1ConfigDiscriminatorProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionTombstoneV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateGridConnectionRequestV1))]
@@ -1174,19 +1176,15 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.DriveV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListDrivesResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.DriveV1>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GetTelemetryExportConfigExportType), TypeInfoPropertyName = "GetTelemetryExportConfigExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxMetricNameV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeStatusV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.DriveStatusV1>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigV1ExportType?), TypeInfoPropertyName = "NullableTelemetryExportConfigV1ExportType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality?), TypeInfoPropertyName = "NullableTelemetryExportConfigV1MetricsTemporality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportTypeV1?), TypeInfoPropertyName = "NullableTelemetryExportTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportProtocolV1?), TypeInfoPropertyName = "NullableTelemetryExportProtocolV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TelemetryExportMetricsTemporalityV1?), TypeInfoPropertyName = "NullableTelemetryExportMetricsTemporalityV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType?), TypeInfoPropertyName = "NullableGetTelemetryExportConfigRequestV1ExportType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType?), TypeInfoPropertyName = "NullableCreateTelemetryExportConfigRequestV1ExportType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality?), TypeInfoPropertyName = "NullableCreateTelemetryExportConfigRequestV1MetricsTemporality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality?), TypeInfoPropertyName = "NullablePatchTelemetryExportConfigRequestV1MetricsTemporality2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.VolumeHostingV1?), TypeInfoPropertyName = "NullableVolumeHostingV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.VolumeTokenScopeV1?), TypeInfoPropertyName = "NullableVolumeTokenScopeV12")]
@@ -1349,7 +1347,7 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxPreviewV1?), TypeInfoPropertyName = "NullableSandboxPreviewV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxVolumeStatusV1?), TypeInfoPropertyName = "NullableSandboxVolumeStatusV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.DriveStatusV1?), TypeInfoPropertyName = "NullableDriveStatusV12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GetTelemetryExportConfigExportType?), TypeInfoPropertyName = "NullableGetTelemetryExportConfigExportType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.TelemetryExportConfigV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.VolumeTagV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.VolumeV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.VolumeTokenScopeV1>))]
@@ -1529,19 +1527,9 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxVolumeV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.DriveV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxMetricNameV1>))]
-    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxVolumeStatusV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.DriveStatusV1>))]
-    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
     /// <summary>
@@ -1667,29 +1655,17 @@ namespace Baseten
             public override bool CanConvert(global::System.Type typeToConvert)
             {
                 return
-                    typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1ExportType)
+                    typeToConvert == typeof(global::Baseten.TelemetryExportMetricsTemporalityV1)
 
-                    || typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1ExportType?)
+                    || typeToConvert == typeof(global::Baseten.TelemetryExportMetricsTemporalityV1?)
 
-                    || typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality)
+                    || typeToConvert == typeof(global::Baseten.TelemetryExportProtocolV1)
 
-                    || typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality?)
+                    || typeToConvert == typeof(global::Baseten.TelemetryExportProtocolV1?)
 
-                    || typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType)
+                    || typeToConvert == typeof(global::Baseten.TelemetryExportTypeV1)
 
-                    || typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType?)
-
-                    || typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType)
-
-                    || typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType?)
-
-                    || typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality)
-
-                    || typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality?)
-
-                    || typeToConvert == typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality)
-
-                    || typeToConvert == typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality?)
+                    || typeToConvert == typeof(global::Baseten.TelemetryExportTypeV1?)
 
                     || typeToConvert == typeof(global::Baseten.VolumeHostingV1)
 
@@ -2213,75 +2189,41 @@ namespace Baseten
 
                     || typeToConvert == typeof(global::Baseten.DriveStatusV1)
 
-                    || typeToConvert == typeof(global::Baseten.DriveStatusV1?)
-
-                    || typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigExportType)
-
-                    || typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigExportType?);
+                    || typeToConvert == typeof(global::Baseten.DriveStatusV1?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
                 global::System.Type typeToConvert,
                 global::System.Text.Json.JsonSerializerOptions options)
             {
-                if (typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1ExportType))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportMetricsTemporalityV1))
                 {
-                    return new global::Baseten.JsonConverters.TelemetryExportConfigV1ExportTypeJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportMetricsTemporalityV1JsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1ExportType?))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportMetricsTemporalityV1?))
                 {
-                    return new global::Baseten.JsonConverters.TelemetryExportConfigV1ExportTypeNullableJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportMetricsTemporalityV1NullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportProtocolV1))
                 {
-                    return new global::Baseten.JsonConverters.TelemetryExportConfigV1MetricsTemporalityJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportProtocolV1JsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.TelemetryExportConfigV1MetricsTemporality?))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportProtocolV1?))
                 {
-                    return new global::Baseten.JsonConverters.TelemetryExportConfigV1MetricsTemporalityNullableJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportProtocolV1NullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportTypeV1))
                 {
-                    return new global::Baseten.JsonConverters.GetTelemetryExportConfigRequestV1ExportTypeJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportTypeV1JsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigRequestV1ExportType?))
+                if (typeToConvert == typeof(global::Baseten.TelemetryExportTypeV1?))
                 {
-                    return new global::Baseten.JsonConverters.GetTelemetryExportConfigRequestV1ExportTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType))
-                {
-                    return new global::Baseten.JsonConverters.CreateTelemetryExportConfigRequestV1ExportTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1ExportType?))
-                {
-                    return new global::Baseten.JsonConverters.CreateTelemetryExportConfigRequestV1ExportTypeNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality))
-                {
-                    return new global::Baseten.JsonConverters.CreateTelemetryExportConfigRequestV1MetricsTemporalityJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.CreateTelemetryExportConfigRequestV1MetricsTemporality?))
-                {
-                    return new global::Baseten.JsonConverters.CreateTelemetryExportConfigRequestV1MetricsTemporalityNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality))
-                {
-                    return new global::Baseten.JsonConverters.PatchTelemetryExportConfigRequestV1MetricsTemporalityJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.PatchTelemetryExportConfigRequestV1MetricsTemporality?))
-                {
-                    return new global::Baseten.JsonConverters.PatchTelemetryExportConfigRequestV1MetricsTemporalityNullableJsonConverter();
+                    return new global::Baseten.JsonConverters.TelemetryExportTypeV1NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.VolumeHostingV1))
@@ -3593,16 +3535,6 @@ namespace Baseten
                 {
                     return new global::Baseten.JsonConverters.DriveStatusV1NullableJsonConverter();
                 }
-
-                if (typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigExportType))
-                {
-                    return new global::Baseten.JsonConverters.GetTelemetryExportConfigExportTypeJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.GetTelemetryExportConfigExportType?))
-                {
-                    return new global::Baseten.JsonConverters.GetTelemetryExportConfigExportTypeNullableJsonConverter();
-                }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
         }
@@ -3610,7 +3542,7 @@ namespace Baseten
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
         {
             private readonly object _gate = new();
-            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[4];
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[3];
 
             public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
                 global::System.Type type,
@@ -3651,8 +3583,6 @@ namespace Baseten
                     1 => new SourceGenerationContextChunk1(new global::System.Text.Json.JsonSerializerOptions()),
 
                     2 => new SourceGenerationContextChunk2(new global::System.Text.Json.JsonSerializerOptions()),
-
-                    3 => new SourceGenerationContextChunk3(new global::System.Text.Json.JsonSerializerOptions()),
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }

@@ -97,6 +97,12 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
     {
         Description = @"Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_<host> secrets named here.",
     };
+
+    private static Option<global::System.Collections.Generic.IList<string>?> RuntimeSecrets { get; } = new(
+        name: @"--runtime-secrets")
+    {
+        Description = @"Names of the secrets the deployment's pods may read, as in a Truss config. When set, the pods get only these and hf_access_token. A custom engine build pulls the engine image with the DOCKER_REGISTRY_<host> secrets named here. Can't be set with secrets.",
+    };
     private static readonly UpdateAutoscalingSettingsV1OptionSet AutoscalingSettingsOptions = UpdateAutoscalingSettingsV1OptionSet.Create(@"autoscaling-settings");
 
     private static readonly LLMMetricsEndpointRequestV1OptionSet MetricsEndpointOptions = LLMMetricsEndpointRequestV1OptionSet.Create(@"metrics-endpoint");
@@ -156,7 +162,8 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
                         command.Options.Add(Bdn);
                         command.Options.Add(EgressRestrictions);
                         command.Options.Add(Runtime);
-                        command.Options.Add(Secrets);                        command.Options.Add(AutoscalingSettingsOptions.MinReplica);
+                        command.Options.Add(Secrets);
+                        command.Options.Add(RuntimeSecrets);                        command.Options.Add(AutoscalingSettingsOptions.MinReplica);
                         command.Options.Add(AutoscalingSettingsOptions.MaxReplica);
                         command.Options.Add(AutoscalingSettingsOptions.AutoscalingWindow);
                         command.Options.Add(AutoscalingSettingsOptions.ScaleDownDelay);
@@ -204,6 +211,7 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
                         var egressRestrictions = CliRuntime.WasSpecified(parseResult, EgressRestrictions) ? parseResult.GetValue(EgressRestrictions) : (__requestBase is { } __EgressRestrictionsBaseValue ? __EgressRestrictionsBaseValue.EgressRestrictions : default);
                         var runtime = CliRuntime.WasSpecified(parseResult, Runtime) ? parseResult.GetValue(Runtime) : (__requestBase is { } __RuntimeBaseValue ? __RuntimeBaseValue.Runtime : default);
                         var secrets = CliRuntime.WasSpecified(parseResult, Secrets) ? parseResult.GetValue(Secrets) : (__requestBase is { } __SecretsBaseValue ? __SecretsBaseValue.Secrets : default);
+                        var runtimeSecrets = CliRuntime.WasSpecified(parseResult, RuntimeSecrets) ? parseResult.GetValue(RuntimeSecrets) : (__requestBase is { } __RuntimeSecretsBaseValue ? __RuntimeSecretsBaseValue.RuntimeSecrets : default);
 
                         var __AutoscalingSettingsBase = __requestBase is { } __AutoscalingSettingsBaseValue ? __AutoscalingSettingsBaseValue.AutoscalingSettings : default;                        var autoscalingSettingsMinReplica = CliRuntime.WasSpecified(parseResult, AutoscalingSettingsOptions.MinReplica) ? parseResult.GetValue(AutoscalingSettingsOptions.MinReplica) : (__AutoscalingSettingsBase is { } __AutoscalingSettingsminReplicaBaseValue ? __AutoscalingSettingsminReplicaBaseValue.MinReplica : default);
                         var autoscalingSettingsMaxReplica = CliRuntime.WasSpecified(parseResult, AutoscalingSettingsOptions.MaxReplica) ? parseResult.GetValue(AutoscalingSettingsOptions.MaxReplica) : (__AutoscalingSettingsBase is { } __AutoscalingSettingsmaxReplicaBaseValue ? __AutoscalingSettingsmaxReplicaBaseValue.MaxReplica : default);
@@ -259,6 +267,7 @@ internal static partial class CreateLlmModelsByModelIdDeploymentsCommandApiComma
                                     egressRestrictions: egressRestrictions,
                                     runtime: runtime,
                                     secrets: secrets,
+                                    runtimeSecrets: runtimeSecrets,
                                     autoscalingSettings: autoscalingSettings,
                                     metricsEndpoint: metricsEndpoint,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);

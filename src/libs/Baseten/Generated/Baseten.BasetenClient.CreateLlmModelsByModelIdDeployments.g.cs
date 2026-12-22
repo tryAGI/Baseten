@@ -95,7 +95,8 @@ namespace Baseten
         ///   "metrics_endpoint": null,<br/>
         ///   "secrets": {<br/>
         ///     "DOCKER_REGISTRY_https://index.docker.io/v1/": null<br/>
-        ///   }<br/>
+        ///   },<br/>
+        ///   "runtime_secrets": null<br/>
         /// }'
         /// </remarks>
         public async global::System.Threading.Tasks.Task<global::Baseten.LLMModelHandleV1> CreateLlmModelsByModelIdDeploymentsAsync(
@@ -167,7 +168,8 @@ namespace Baseten
         ///   "metrics_endpoint": null,<br/>
         ///   "secrets": {<br/>
         ///     "DOCKER_REGISTRY_https://index.docker.io/v1/": null<br/>
-        ///   }<br/>
+        ///   },<br/>
+        ///   "runtime_secrets": null<br/>
         /// }'
         /// </remarks>
         public async global::System.Threading.Tasks.Task<global::Baseten.AutoSDKHttpResponse<global::Baseten.LLMModelHandleV1>> CreateLlmModelsByModelIdDeploymentsAsResponseAsync(
@@ -599,6 +601,10 @@ namespace Baseten
         /// Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="runtimeSecrets">
+        /// Names of the secrets the deployment's pods may read, as in a Truss config. When set, the pods get only these and hf_access_token. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here. Can't be set with secrets.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
@@ -620,6 +626,7 @@ namespace Baseten
             global::Baseten.LLMRuntimeV1? runtime = default,
             global::Baseten.LLMMetricsEndpointRequestV1? metricsEndpoint = default,
             global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? secrets = default,
+            global::System.Collections.Generic.IList<string>? runtimeSecrets = default,
             global::Baseten.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -641,6 +648,7 @@ namespace Baseten
                 Runtime = runtime,
                 MetricsEndpoint = metricsEndpoint,
                 Secrets = secrets,
+                RuntimeSecrets = runtimeSecrets,
             };
 
             return await CreateLlmModelsByModelIdDeploymentsAsync(
