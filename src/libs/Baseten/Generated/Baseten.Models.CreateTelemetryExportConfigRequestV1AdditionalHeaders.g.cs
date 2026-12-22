@@ -4,7 +4,7 @@
 namespace Baseten
 {
     /// <summary>
-    ///
+    /// Up to 3 additional HTTP headers sent with each export request. Do not include secrets. Baseten stores these values in plaintext and returns them to callers who can edit the export configuration.
     /// </summary>
     public sealed partial class CreateTelemetryExportConfigRequestV1AdditionalHeaders
     {

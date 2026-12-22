@@ -45,6 +45,13 @@ namespace Baseten
         public global::Baseten.AvailabilityModelV1? AvailabilityModel { get; set; }
 
         /// <summary>
+        /// Network fabric requirements for the training job. RDMA is available only to organizations with it enabled, on supported Alibaba clusters.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("fabric")]
+        public global::Baseten.CreateTrainingJobFabricV1? Fabric { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -73,6 +80,10 @@ namespace Baseten
         /// Capacity guarantee for the job. Defaults to 'standard'. 'standard' runs on capacity that is not preempted. 'spot' runs on interruptible capacity that may be preempted; you are responsible for checkpointing your own progress.<br/>
         /// Default Value: standard
         /// </param>
+        /// <param name="fabric">
+        /// Network fabric requirements for the training job. RDMA is available only to organizations with it enabled, on supported Alibaba clusters.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -81,13 +92,15 @@ namespace Baseten
             int? cpuCount,
             string? memory,
             global::Baseten.CreateTrainingJobAcceleratorV1? accelerator,
-            global::Baseten.AvailabilityModelV1? availabilityModel)
+            global::Baseten.AvailabilityModelV1? availabilityModel,
+            global::Baseten.CreateTrainingJobFabricV1? fabric)
         {
             this.NodeCount = nodeCount;
             this.CpuCount = cpuCount;
             this.Memory = memory;
             this.Accelerator = accelerator;
             this.AvailabilityModel = availabilityModel;
+            this.Fabric = fabric;
         }
 
         /// <summary>

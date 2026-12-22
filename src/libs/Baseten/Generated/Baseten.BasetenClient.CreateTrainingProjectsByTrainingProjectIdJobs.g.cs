@@ -71,7 +71,8 @@ namespace Baseten
         ///         "accelerator": "H100",<br/>
         ///         "count": 2<br/>
         ///       },<br/>
-        ///       "availability_model": "spot"<br/>
+        ///       "availability_model": "spot",<br/>
+        ///       "fabric": null<br/>
         ///     },<br/>
         ///     "runtime": {<br/>
         ///       "start_commands": [<br/>
@@ -81,6 +82,7 @@ namespace Baseten
         ///         "API_KEY": "your_api_key_here",<br/>
         ///         "PATH": "/usr/bin"<br/>
         ///       },<br/>
+        ///       "runtime_secrets": null,<br/>
         ///       "enable_cache": true,<br/>
         ///       "cache_config": {<br/>
         ///         "enable_legacy_hf_mount": true,<br/>
@@ -160,7 +162,8 @@ namespace Baseten
         ///         "accelerator": "H100",<br/>
         ///         "count": 2<br/>
         ///       },<br/>
-        ///       "availability_model": "spot"<br/>
+        ///       "availability_model": "spot",<br/>
+        ///       "fabric": null<br/>
         ///     },<br/>
         ///     "runtime": {<br/>
         ///       "start_commands": [<br/>
@@ -170,6 +173,7 @@ namespace Baseten
         ///         "API_KEY": "your_api_key_here",<br/>
         ///         "PATH": "/usr/bin"<br/>
         ///       },<br/>
+        ///       "runtime_secrets": null,<br/>
         ///       "enable_cache": true,<br/>
         ///       "cache_config": {<br/>
         ///         "enable_legacy_hf_mount": true,<br/>

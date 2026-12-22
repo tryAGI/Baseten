@@ -120,6 +120,13 @@ namespace Baseten
         public global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? Secrets { get; set; }
 
         /// <summary>
+        /// Names of the secrets the deployment's pods may read, as in a Truss config. When set, the pods get only these and hf_access_token. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here. Can't be set with secrets.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("runtime_secrets")]
+        public global::System.Collections.Generic.IList<string>? RuntimeSecrets { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -189,6 +196,10 @@ namespace Baseten
         /// Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="runtimeSecrets">
+        /// Names of the secrets the deployment's pods may read, as in a Truss config. When set, the pods get only these and hf_access_token. A custom engine build pulls the engine image with the DOCKER_REGISTRY_&lt;host&gt; secrets named here. Can't be set with secrets.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -208,7 +219,8 @@ namespace Baseten
             global::Baseten.EgressRestrictionsV1? egressRestrictions,
             global::Baseten.LLMRuntimeV1? runtime,
             global::Baseten.LLMMetricsEndpointRequestV1? metricsEndpoint,
-            global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? secrets)
+            global::Baseten.AnyOf<object, global::System.Collections.Generic.IList<string>>? secrets,
+            global::System.Collections.Generic.IList<string>? runtimeSecrets)
         {
             this.Resources = resources ?? throw new global::System.ArgumentNullException(nameof(resources));
             this.DeploymentName = deploymentName;
@@ -226,6 +238,7 @@ namespace Baseten
             this.Runtime = runtime;
             this.MetricsEndpoint = metricsEndpoint;
             this.Secrets = secrets;
+            this.RuntimeSecrets = runtimeSecrets;
         }
 
         /// <summary>

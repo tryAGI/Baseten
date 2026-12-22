@@ -20,6 +20,10 @@ namespace Baseten
         ///
         /// </summary>
         Metrics,
+        /// <summary>
+        ///
+        /// </summary>
+        Traces,
     }
 
     /// <summary>
@@ -37,6 +41,7 @@ namespace Baseten
                 AuditLogEventTelemetryExportDeletedV1ExportType.GenaiTraces => "genai_traces",
                 AuditLogEventTelemetryExportDeletedV1ExportType.Logs => "logs",
                 AuditLogEventTelemetryExportDeletedV1ExportType.Metrics => "metrics",
+                AuditLogEventTelemetryExportDeletedV1ExportType.Traces => "traces",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -50,6 +55,7 @@ namespace Baseten
                 "genai_traces" => AuditLogEventTelemetryExportDeletedV1ExportType.GenaiTraces,
                 "logs" => AuditLogEventTelemetryExportDeletedV1ExportType.Logs,
                 "metrics" => AuditLogEventTelemetryExportDeletedV1ExportType.Metrics,
+                "traces" => AuditLogEventTelemetryExportDeletedV1ExportType.Traces,
                 _ => null,
             };
         }

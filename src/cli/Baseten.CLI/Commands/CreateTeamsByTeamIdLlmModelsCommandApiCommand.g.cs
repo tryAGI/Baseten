@@ -79,6 +79,12 @@ internal static partial class CreateTeamsByTeamIdLlmModelsCommandApiCommand
     {
         Description = @"Names of the secrets the deployment declares, as in a Truss config. Values are ignored. A custom engine build pulls the engine image with the DOCKER_REGISTRY_<host> secrets named here.",
     };
+
+    private static Option<global::System.Collections.Generic.IList<string>?> RuntimeSecrets { get; } = new(
+        name: @"--runtime-secrets")
+    {
+        Description = @"Names of the secrets the deployment's pods may read, as in a Truss config. When set, the pods get only these and hf_access_token. A custom engine build pulls the engine image with the DOCKER_REGISTRY_<host> secrets named here. Can't be set with secrets.",
+    };
     private static readonly CreateLLMModelRequestV1OptionSet CreateLLMModelRequestV1OptionSetOptions = CreateLLMModelRequestV1OptionSet.Create();
 
     private static readonly UpdateAutoscalingSettingsV1OptionSet AutoscalingSettingsOptions = UpdateAutoscalingSettingsV1OptionSet.Create(@"autoscaling-settings");
@@ -137,7 +143,8 @@ internal static partial class CreateTeamsByTeamIdLlmModelsCommandApiCommand
                         command.Options.Add(Bdn);
                         command.Options.Add(EgressRestrictions);
                         command.Options.Add(Runtime);
-                        command.Options.Add(Secrets);                        command.Options.Add(CreateLLMModelRequestV1OptionSetOptions.DeploymentName);
+                        command.Options.Add(Secrets);
+                        command.Options.Add(RuntimeSecrets);                        command.Options.Add(CreateLLMModelRequestV1OptionSetOptions.DeploymentName);
                         command.Options.Add(CreateLLMModelRequestV1OptionSetOptions.Region);
                         command.Options.Add(CreateLLMModelRequestV1OptionSetOptions.LlmVersion);
                         command.Options.Add(CreateLLMModelRequestV1OptionSetOptions.NameOption);                        command.Options.Add(AutoscalingSettingsOptions.MinReplica);
@@ -184,7 +191,8 @@ internal static partial class CreateTeamsByTeamIdLlmModelsCommandApiCommand
                         var bdn = CliRuntime.WasSpecified(parseResult, Bdn) ? parseResult.GetValue(Bdn) : (__requestBase is { } __BdnBaseValue ? __BdnBaseValue.Bdn : default);
                         var egressRestrictions = CliRuntime.WasSpecified(parseResult, EgressRestrictions) ? parseResult.GetValue(EgressRestrictions) : (__requestBase is { } __EgressRestrictionsBaseValue ? __EgressRestrictionsBaseValue.EgressRestrictions : default);
                         var runtime = CliRuntime.WasSpecified(parseResult, Runtime) ? parseResult.GetValue(Runtime) : (__requestBase is { } __RuntimeBaseValue ? __RuntimeBaseValue.Runtime : default);
-                        var secrets = CliRuntime.WasSpecified(parseResult, Secrets) ? parseResult.GetValue(Secrets) : (__requestBase is { } __SecretsBaseValue ? __SecretsBaseValue.Secrets : default);                        var deploymentName = CliRuntime.WasSpecified(parseResult, CreateLLMModelRequestV1OptionSetOptions.DeploymentName) ? parseResult.GetValue(CreateLLMModelRequestV1OptionSetOptions.DeploymentName) : (__requestBase is { } __DeploymentNameBaseValue ? __DeploymentNameBaseValue.DeploymentName : default);
+                        var secrets = CliRuntime.WasSpecified(parseResult, Secrets) ? parseResult.GetValue(Secrets) : (__requestBase is { } __SecretsBaseValue ? __SecretsBaseValue.Secrets : default);
+                        var runtimeSecrets = CliRuntime.WasSpecified(parseResult, RuntimeSecrets) ? parseResult.GetValue(RuntimeSecrets) : (__requestBase is { } __RuntimeSecretsBaseValue ? __RuntimeSecretsBaseValue.RuntimeSecrets : default);                        var deploymentName = CliRuntime.WasSpecified(parseResult, CreateLLMModelRequestV1OptionSetOptions.DeploymentName) ? parseResult.GetValue(CreateLLMModelRequestV1OptionSetOptions.DeploymentName) : (__requestBase is { } __DeploymentNameBaseValue ? __DeploymentNameBaseValue.DeploymentName : default);
                         var region = CliRuntime.WasSpecified(parseResult, CreateLLMModelRequestV1OptionSetOptions.Region) ? parseResult.GetValue(CreateLLMModelRequestV1OptionSetOptions.Region) : (__requestBase is { } __RegionBaseValue ? __RegionBaseValue.Region : default);
                         var llmVersion = CliRuntime.WasSpecified(parseResult, CreateLLMModelRequestV1OptionSetOptions.LlmVersion) ? parseResult.GetValue(CreateLLMModelRequestV1OptionSetOptions.LlmVersion) : (__requestBase is { } __LlmVersionBaseValue ? __LlmVersionBaseValue.LlmVersion : default);
                         var name = parseResult.GetRequiredValue(CreateLLMModelRequestV1OptionSetOptions.NameOption);
@@ -240,6 +248,7 @@ internal static partial class CreateTeamsByTeamIdLlmModelsCommandApiCommand
                                     egressRestrictions: egressRestrictions,
                                     runtime: runtime,
                                     secrets: secrets,
+                                    runtimeSecrets: runtimeSecrets,
                                     deploymentName: deploymentName,
                                     region: region,
                                     llmVersion: llmVersion,

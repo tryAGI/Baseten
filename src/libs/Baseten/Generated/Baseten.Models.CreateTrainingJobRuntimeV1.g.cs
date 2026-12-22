@@ -21,6 +21,12 @@ namespace Baseten
         public object? EnvironmentVariables { get; set; }
 
         /// <summary>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("runtime_secrets")]
+        public global::System.Collections.Generic.IList<string>? RuntimeSecrets { get; set; }
+
+        /// <summary>
         /// Runtime artifacts for the training job.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("artifacts")]
@@ -74,6 +80,9 @@ namespace Baseten
         /// <param name="environmentVariables">
         /// Environment variables to set in the runtime.
         /// </param>
+        /// <param name="runtimeSecrets">
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="artifacts">
         /// Runtime artifacts for the training job.
         /// </param>
@@ -101,6 +110,7 @@ namespace Baseten
         public CreateTrainingJobRuntimeV1(
             global::System.Collections.Generic.IList<string>? startCommands,
             object? environmentVariables,
+            global::System.Collections.Generic.IList<string>? runtimeSecrets,
             global::System.Collections.Generic.IList<global::Baseten.CreateTrainingJobS3Artifact>? artifacts,
             bool? enableCache,
             global::Baseten.CreateTrainingJobCacheConfig? cacheConfig,
@@ -110,6 +120,7 @@ namespace Baseten
         {
             this.StartCommands = startCommands;
             this.EnvironmentVariables = environmentVariables;
+            this.RuntimeSecrets = runtimeSecrets;
             this.Artifacts = artifacts;
             this.EnableCache = enableCache;
             this.CacheConfig = cacheConfig;
