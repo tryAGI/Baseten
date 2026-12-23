@@ -80,6 +80,14 @@ namespace Baseten
         public global::System.Collections.Generic.IList<global::Baseten.SandboxPortV1>? Ports { get; set; }
 
         /// <summary>
+        /// Network configuration for a sandbox including firewall rulesets, domain filtering, and proxy settings<br/>
+        /// Example: {"proxy":{"allowed_domains":["api.openai.com","pypi.org","files.pythonhosted.org","registry.npmjs.org"],"routing":[{"destinations":["api.openai.com"],"headers":{"Authorization":"Bearer {{SECRET:openai-key}}"},"body":{"user":"baseten-api-review-0916"},"secrets":{"openai-key":"sk-proj-demo-not-a-valid-api-key"}}]}}
+        /// </summary>
+        /// <example>{"proxy":{"allowed_domains":["api.openai.com","pypi.org","files.pythonhosted.org","registry.npmjs.org"],"routing":[{"destinations":["api.openai.com"],"headers":{"Authorization":"Bearer {{SECRET:openai-key}}"},"body":{"user":"baseten-api-review-0916"},"secrets":{"openai-key":"sk-proj-demo-not-a-valid-api-key"}}]}}</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("network")]
+        public global::Baseten.SandboxNetworkV1? Network { get; set; }
+
+        /// <summary>
         /// Caller-owned identifier for external lookups. Max 64 chars, alphanumeric + dash.<br/>
         /// Example: api-review-20260916-001
         /// </summary>
@@ -139,6 +147,10 @@ namespace Baseten
         /// Set of ports for a resource<br/>
         /// Example: [{"name":"http","protocol":"HTTP","target":3000}]
         /// </param>
+        /// <param name="network">
+        /// Network configuration for a sandbox including firewall rulesets, domain filtering, and proxy settings<br/>
+        /// Example: {"proxy":{"allowed_domains":["api.openai.com","pypi.org","files.pythonhosted.org","registry.npmjs.org"],"routing":[{"destinations":["api.openai.com"],"headers":{"Authorization":"Bearer {{SECRET:openai-key}}"},"body":{"user":"baseten-api-review-0916"},"secrets":{"openai-key":"sk-proj-demo-not-a-valid-api-key"}}]}}
+        /// </param>
         /// <param name="externalId">
         /// Caller-owned identifier for external lookups. Max 64 chars, alphanumeric + dash.<br/>
         /// Example: api-review-20260916-001
@@ -160,6 +172,7 @@ namespace Baseten
             global::Baseten.SandboxFilesystemV1? filesystem,
             global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? volumes,
             global::System.Collections.Generic.IList<global::Baseten.SandboxPortV1>? ports,
+            global::Baseten.SandboxNetworkV1? network,
             string? externalId,
             global::System.Collections.Generic.Dictionary<string, string>? labels)
         {
@@ -172,6 +185,7 @@ namespace Baseten
             this.Filesystem = filesystem;
             this.Volumes = volumes;
             this.Ports = ports;
+            this.Network = network;
             this.ExternalId = externalId;
             this.Labels = labels;
         }
