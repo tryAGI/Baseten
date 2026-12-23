@@ -56,7 +56,7 @@ internal static partial class GetExploreMetadataCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-explore-metadata", @"Lists model metadata
-Lists all live model metadata rows, e.g. for model pickers.");
+Returns model metadata visible to your organization, including external catalog models and accessible Model APIs, for example for model pickers.");
                         command.Options.Add(Cursor);
                         command.Options.Add(Limit);
                         command.Options.Add(Provider);

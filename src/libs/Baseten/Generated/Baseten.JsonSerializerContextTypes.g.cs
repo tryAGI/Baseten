@@ -4394,231 +4394,259 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxConfigurationV1? Type1089 { get; set; }
+        public global::Baseten.SandboxNetworkV1? Type1089 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxEnvV1>? Type1090 { get; set; }
+        public global::Baseten.SandboxFirewallConfigV1? Type1090 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? Type1091 { get; set; }
+        public global::Baseten.SandboxProxyConfigV1? Type1091 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeAttachmentV1? Type1092 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxFirewallConfigV1Ruleset>? Type1092 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxRequestV1? Type1093 { get; set; }
+        public global::Baseten.SandboxFirewallConfigV1Ruleset? Type1093 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxRequestV1? Type1094 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxProxyTargetV1>? Type1094 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxV1? Type1095 { get; set; }
+        public global::Baseten.SandboxProxyTargetV1? Type1095 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxV1Variant2? Type1096 { get; set; }
+        public global::Baseten.SandboxConfigurationV1? Type1096 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxStatusV1? Type1097 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxEnvV1>? Type1097 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxApiPaginationV1? Type1098 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? Type1098 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxesResponseV1? Type1099 { get; set; }
+        public global::Baseten.SandboxVolumeAttachmentV1? Type1099 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxV1>? Type1100 { get; set; }
+        public global::Baseten.CreateSandboxRequestV1? Type1100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxImagesResponseV1? Type1101 { get; set; }
+        public global::Baseten.UpdateSandboxRequestV1? Type1101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageV1>? Type1102 { get; set; }
+        public global::Baseten.SandboxV1? Type1102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageV1? Type1103 { get; set; }
+        public global::Baseten.SandboxV1Variant2? Type1103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxImageTagsResponseV1? Type1104 { get; set; }
+        public global::Baseten.SandboxStatusV1? Type1104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageTagV1>? Type1105 { get; set; }
+        public global::Baseten.SandboxApiPaginationV1? Type1105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageTagV1? Type1106 { get; set; }
+        public global::Baseten.ListSandboxesResponseV1? Type1106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxImageStatusV1? Type1107 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxV1>? Type1107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PushSandboxImageRequestV1? Type1108 { get; set; }
+        public global::Baseten.ListSandboxImagesResponseV1? Type1108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.PushSandboxImageResponseV1? Type1109 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageV1>? Type1109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageVolumeV1? Type1110 { get; set; }
+        public global::Baseten.SandboxImageV1? Type1110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageCreationOptionsV1? Type1111 { get; set; }
+        public global::Baseten.ListSandboxImageTagsResponseV1? Type1111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageVolumeV1>? Type1112 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxImageTagV1>? Type1112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxLibraryImageV1? Type1113 { get; set; }
+        public global::Baseten.SandboxImageTagV1? Type1113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxLibraryImagesResponseV1? Type1114 { get; set; }
+        public global::Baseten.SandboxImageStatusV1? Type1114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageV1>? Type1115 { get; set; }
+        public global::Baseten.PushSandboxImageRequestV1? Type1115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CleanupSandboxImagesResponseV1? Type1116 { get; set; }
+        public global::Baseten.PushSandboxImageResponseV1? Type1116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewStatusV1? Type1117 { get; set; }
+        public global::Baseten.SandboxLibraryImageVolumeV1? Type1117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewConfigurationV1? Type1118 { get; set; }
+        public global::Baseten.SandboxLibraryImageCreationOptionsV1? Type1118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewRequestV1? Type1119 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageVolumeV1>? Type1119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewRequestV1Variant2? Type1120 { get; set; }
+        public global::Baseten.SandboxLibraryImageV1? Type1120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxPreviewRequestV1? Type1121 { get; set; }
+        public global::Baseten.ListSandboxLibraryImagesResponseV1? Type1121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxPreviewRequestV1Variant2? Type1122 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxLibraryImageV1>? Type1122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewV1? Type1123 { get; set; }
+        public global::Baseten.CleanupSandboxImagesResponseV1? Type1123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewV1Variant2? Type1124 { get; set; }
+        public global::Baseten.SandboxPreviewStatusV1? Type1124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxPreviewsResponseV1? Type1125 { get; set; }
+        public global::Baseten.SandboxPreviewConfigurationV1? Type1125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewV1>? Type1126 { get; set; }
+        public global::Baseten.CreateSandboxPreviewRequestV1? Type1126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxPreviewTokenRequestV1? Type1127 { get; set; }
+        public global::Baseten.CreateSandboxPreviewRequestV1Variant2? Type1127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxPreviewTokenV1? Type1128 { get; set; }
+        public global::Baseten.UpdateSandboxPreviewRequestV1? Type1128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxPreviewTokensResponseV1? Type1129 { get; set; }
+        public global::Baseten.UpdateSandboxPreviewRequestV1Variant2? Type1129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewTokenV1>? Type1130 { get; set; }
+        public global::Baseten.SandboxPreviewV1? Type1130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeStatusV1? Type1131 { get; set; }
+        public global::Baseten.SandboxPreviewV1Variant2? Type1131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateSandboxVolumeRequestV1? Type1132 { get; set; }
+        public global::Baseten.ListSandboxPreviewsResponseV1? Type1132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateSandboxVolumeRequestV1? Type1133 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewV1>? Type1133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.SandboxVolumeV1? Type1134 { get; set; }
+        public global::Baseten.CreateSandboxPreviewTokenRequestV1? Type1134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListSandboxVolumesResponseV1? Type1135 { get; set; }
+        public global::Baseten.SandboxPreviewTokenV1? Type1135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeV1>? Type1136 { get; set; }
+        public global::Baseten.ListSandboxPreviewTokensResponseV1? Type1136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DriveStatusV1? Type1137 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxPreviewTokenV1>? Type1137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.CreateDriveRequestV1? Type1138 { get; set; }
+        public global::Baseten.SandboxVolumeStatusV1? Type1138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpdateDriveRequestV1? Type1139 { get; set; }
+        public global::Baseten.CreateSandboxVolumeRequestV1? Type1139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.DriveV1? Type1140 { get; set; }
+        public global::Baseten.UpdateSandboxVolumeRequestV1? Type1140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.ListDrivesResponseV1? Type1141 { get; set; }
+        public global::Baseten.SandboxVolumeV1? Type1141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DriveV1>? Type1142 { get; set; }
+        public global::Baseten.ListSandboxVolumesResponseV1? Type1142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricNameV1>? Type1143 { get; set; }
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeV1>? Type1143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeStatusV1>? Type1144 { get; set; }
+        public global::Baseten.DriveStatusV1? Type1144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Baseten.DriveStatusV1>? Type1145 { get; set; }
+        public global::Baseten.CreateDriveRequestV1? Type1145 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Baseten.UpdateDriveRequestV1? Type1146 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Baseten.DriveV1? Type1147 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Baseten.ListDrivesResponseV1? Type1148 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Baseten.DriveV1>? Type1149 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxMetricNameV1>? Type1150 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeStatusV1>? Type1151 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Baseten.DriveStatusV1>? Type1152 { get; set; }
 
         /// <summary>
         ///
@@ -5299,58 +5327,66 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxEnvV1>? ListType169 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxFirewallConfigV1Ruleset>? ListType169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeAttachmentV1>? ListType170 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxProxyTargetV1>? ListType170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxV1>? ListType171 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxEnvV1>? ListType171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxImageV1>? ListType172 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeAttachmentV1>? ListType172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxImageTagV1>? ListType173 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxV1>? ListType173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageVolumeV1>? ListType174 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxImageV1>? ListType174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageV1>? ListType175 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxImageTagV1>? ListType175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewV1>? ListType176 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageVolumeV1>? ListType176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewTokenV1>? ListType177 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxLibraryImageV1>? ListType177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeV1>? ListType178 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewV1>? ListType178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DriveV1>? ListType179 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxPreviewTokenV1>? ListType179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricNameV1>? ListType180 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeV1>? ListType180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeStatusV1>? ListType181 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.DriveV1>? ListType181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Baseten.DriveStatusV1>? ListType182 { get; set; }
+        public global::System.Collections.Generic.List<global::Baseten.SandboxMetricNameV1>? ListType182 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Baseten.SandboxVolumeStatusV1>? ListType183 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Baseten.DriveStatusV1>? ListType184 { get; set; }
     }
 }

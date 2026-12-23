@@ -701,6 +701,10 @@ namespace Baseten
         /// Set of ports for a resource<br/>
         /// Example: [{"name":"http","protocol":"HTTP","target":3000}]
         /// </param>
+        /// <param name="network">
+        /// Network configuration for a sandbox including firewall rulesets, domain filtering, and proxy settings. Creating a sandbox with a non-empty network requires the sandbox network feature for the team; without it, creation returns 403 with details.error_code FEATURE_NOT_ENABLED.<br/>
+        /// Example: {"proxy":{"allowed_domains":["api.openai.com","pypi.org","files.pythonhosted.org","registry.npmjs.org"],"routing":[{"destinations":["api.openai.com"],"headers":{"Authorization":"Bearer {{SECRET:openai-key}}"},"body":{"user":"baseten-api-review-0916"},"secrets":{"openai-key":"sk-proj-demo-not-a-valid-api-key"}}]}}
+        /// </param>
         /// <param name="externalId">
         /// Caller-owned identifier for external lookups. Max 64 chars, alphanumeric + dash.<br/>
         /// Example: api-review-20260916-001
@@ -726,6 +730,7 @@ namespace Baseten
             global::Baseten.SandboxFilesystemV1? filesystem = default,
             global::System.Collections.Generic.IList<global::Baseten.SandboxVolumeAttachmentV1>? volumes = default,
             global::System.Collections.Generic.IList<global::Baseten.SandboxPortV1>? ports = default,
+            global::Baseten.SandboxNetworkV1? network = default,
             string? externalId = default,
             global::System.Collections.Generic.Dictionary<string, string>? labels = default,
             global::Baseten.AutoSDKRequestOptions? requestOptions = default,
@@ -744,6 +749,7 @@ namespace Baseten
                 Filesystem = filesystem,
                 Volumes = volumes,
                 Ports = ports,
+                Network = network,
                 ExternalId = externalId,
                 Labels = labels,
             };

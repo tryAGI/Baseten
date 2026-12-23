@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// Lists model metadata<br/>
-        /// Lists all live model metadata rows, e.g. for model pickers.
+        /// Returns model metadata visible to your organization, including external catalog models and accessible Model APIs, for example for model pickers.
         /// </summary>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -37,7 +37,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Lists model metadata<br/>
-        /// Lists all live model metadata rows, e.g. for model pickers.
+        /// Returns model metadata visible to your organization, including external catalog models and accessible Model APIs, for example for model pickers.
         /// </summary>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
