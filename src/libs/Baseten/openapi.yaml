@@ -1143,6 +1143,73 @@
                 }
             ]
         },
+        "/v1/secrets/{secret_id}/usages": {
+            "get": {
+                "summary": "Lists the workloads that use a secret",
+                "x-codeSamples": [
+                    {
+                        "lang": "bash",
+                        "source": "curl --request GET \\\n--url https://api.baseten.co/v1/secrets/{secret_id}/usages \\\n--header \"Authorization: Bearer $BASETEN_API_KEY\"\n"
+                    },
+                    {
+                        "lang": "python",
+                        "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/secrets/{secret_id}/usages\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"GET\",\n    url,\n    headers=headers,\n    params={'cursor': None}\n)\n\nprint(response.text)"
+                    }
+                ],
+                "description": "Lists the workloads that import the secret, in their build, while running, or both: those building or running first, then the most recently active. Requires read access to every workload in the secret's team that can receive secrets, so the list is never partial.",
+                "parameters": [
+                    {
+                        "name": "cursor",
+                        "in": "query",
+                        "required": false,
+                        "description": "Opaque cursor returned by a previous page. Omit to fetch the first page.",
+                        "schema": {
+                            "anyOf": [
+                                {
+                                    "type": "string"
+                                },
+                                {
+                                    "type": "null"
+                                }
+                            ],
+                            "default": null,
+                            "title": "Cursor"
+                        }
+                    },
+                    {
+                        "name": "limit",
+                        "in": "query",
+                        "required": false,
+                        "description": "Maximum number of items to return.",
+                        "schema": {
+                            "default": 100,
+                            "maximum": 1000,
+                            "minimum": 1,
+                            "title": "Limit",
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/SecretUsagesV1"
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-stability": "unstable"
+            },
+            "parameters": [
+                {
+                    "$ref": "#/components/parameters/secret_id"
+                }
+            ]
+        },
         "/v1/teams/{team_id}/secrets": {
             "get": {
                 "summary": "Gets all secrets for a team (metadata only, no plain text keys)",
@@ -1678,7 +1745,7 @@
                         "name": "direct_only",
                         "in": "query",
                         "required": false,
-                        "description": "When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin",
+                        "description": "When true, lists only users given a team role directly, through team membership or a standard team role assigned for the entire team. Leaves out users whose access comes only from a directory group or from being an organization admin",
                         "schema": {
                             "default": false,
                             "title": "Direct Only",
@@ -1791,7 +1858,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/teams/{team_id}/users/{user_id}\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"GET\",\n    url,\n    headers=headers,\n    json={}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Returns a user's standard team role and, when visible, catalog roles assigned directly across the whole team. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.",
+                "description": "Returns a user's standard team role and, when visible, catalog roles assigned directly in the team, including roles limited to specific resources or environments. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.",
                 "responses": {
                     "200": {
                         "description": "",
@@ -11421,7 +11488,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/users/me/access\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"GET\",\n    url,\n    headers=headers,\n    json={}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Lists every role you hold: assigned to you or a directory group you're in, or held through organization and team membership. Users and service accounts can call it. Once fine-grained authorization decides your organization's requests, it needs `access.self.read`.",
+                "description": "Lists your role assignments and effective permissions, including roles held through directory groups and membership. When fine-grained authorization is enforced, `access.self.read` for the organization shows all your access. A grant in one or more teams shows only your assignments and effective permissions in those teams.",
                 "responses": {
                     "200": {
                         "description": "",
@@ -11538,11 +11605,11 @@
                 "x-codeSamples": [
                     {
                         "lang": "bash",
-                        "source": "curl --request PATCH \\\n--url https://api.baseten.co/v1/organizations/me \\\n--header \"Authorization: Bearer $BASETEN_API_KEY\" \\\n--data '{\n  \"allow_personal_api_keys\": null,\n  \"allow_service_account_api_keys\": null,\n  \"allow_team_admins_to_manage_roles\": null\n}'"
+                        "source": "curl --request PATCH \\\n--url https://api.baseten.co/v1/organizations/me \\\n--header \"Authorization: Bearer $BASETEN_API_KEY\" \\\n--data '{\n  \"allow_personal_api_keys\": null,\n  \"allow_service_account_api_keys\": null,\n  \"everyone_can_see_pricing\": null,\n  \"allow_team_admins_to_manage_roles\": null\n}'"
                     },
                     {
                         "lang": "python",
-                        "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/organizations/me\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"PATCH\",\n    url,\n    headers=headers,\n    json={'allow_personal_api_keys': None, 'allow_service_account_api_keys': None, 'allow_team_admins_to_manage_roles': None}\n)\n\nprint(response.text)"
+                        "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/organizations/me\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"PATCH\",\n    url,\n    headers=headers,\n    json={'allow_personal_api_keys': None, 'allow_service_account_api_keys': None, 'everyone_can_see_pricing': None, 'allow_team_admins_to_manage_roles': None}\n)\n\nprint(response.text)"
                     }
                 ],
                 "description": "Updates settings of the organization of the user making the request. Only organization admins can call it. Omitted fields are unchanged.",
@@ -11898,7 +11965,7 @@
                         "source": "import requests\nimport os\nAPI_KEY = os.environ.get(\"BASETEN_API_KEY\", \"<YOUR_API_KEY>\")\nurl = \"https://api.baseten.co/v1/access/identity_providers\"\n\nheaders = {\"Authorization\": f\"Bearer {API_KEY}\"}\n\nresponse = requests.request(\n    \"GET\",\n    url,\n    headers=headers,\n    params={'cursor': None, 'name': None, 'predefined_kind': None, 'type': None}\n)\n\nprint(response.text)"
                     }
                 ],
-                "description": "Lists the organization's identity providers. Organization and team admins can list them.",
+                "description": "Organization admins, team admins, and API Key Managers can list all identity providers in the organization.",
                 "parameters": [
                     {
                         "name": "cursor",
@@ -19796,6 +19863,33 @@
                         "description": "Name of the team the secret belongs to",
                         "title": "Team Name",
                         "type": "string"
+                    },
+                    "active": {
+                        "anyOf": [
+                            {
+                                "type": "boolean"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Whether a workload that imports this secret is building or running with it now, including workloads you can't read. Absent until secret usage is available for your organization.",
+                        "title": "Active"
+                    },
+                    "last_active_at": {
+                        "anyOf": [
+                            {
+                                "format": "date-time",
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Last time a workload that imports this secret built or ran with it, in ISO 8601 format, including workloads you can't read. The current time while one is building or running. Null when no workload that still imports it has built or run with it. Absent until secret usage is available for your organization.",
+                        "title": "Last Active At"
                     }
                 },
                 "required": [
@@ -19864,6 +19958,145 @@
                     "name"
                 ],
                 "title": "SecretTombstoneV1",
+                "type": "object"
+            },
+            "SecretDeploymentUsageV1": {
+                "description": "A deployment that imports a secret.",
+                "properties": {
+                    "active": {
+                        "description": "Whether this workload is building or running now.",
+                        "title": "Active",
+                        "type": "boolean"
+                    },
+                    "last_active_at": {
+                        "anyOf": [
+                            {
+                                "format": "date-time",
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Last time this workload built or ran with the secret, in ISO 8601 format. The current time while it is building or running. Null when no usage is recorded.",
+                        "title": "Last Active At"
+                    },
+                    "workload_type": {
+                        "const": "DEPLOYMENT",
+                        "title": "Workload Type",
+                        "type": "string"
+                    },
+                    "deployment": {
+                        "$ref": "#/components/schemas/SecretDeploymentV1"
+                    }
+                },
+                "required": [
+                    "active",
+                    "workload_type",
+                    "deployment"
+                ],
+                "title": "SecretDeploymentUsageV1",
+                "type": "object"
+            },
+            "SecretDeploymentV1": {
+                "description": "A deployment and its parent model.",
+                "properties": {
+                    "id": {
+                        "title": "Id",
+                        "type": "string"
+                    },
+                    "name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Name"
+                    },
+                    "model_id": {
+                        "title": "Model Id",
+                        "type": "string"
+                    },
+                    "model_name": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "title": "Model Name"
+                    }
+                },
+                "required": [
+                    "id",
+                    "name",
+                    "model_id",
+                    "model_name"
+                ],
+                "title": "SecretDeploymentV1",
+                "type": "object"
+            },
+            "SecretUsagesV1": {
+                "description": "A page of the workloads that import a secret: those building or running first, then the\nmost recently active.",
+                "properties": {
+                    "items": {
+                        "description": "Items in this page.",
+                        "items": {
+                            "$ref": "#/components/schemas/SecretDeploymentUsageV1"
+                        },
+                        "title": "Items",
+                        "type": "array"
+                    },
+                    "pagination": {
+                        "$ref": "#/components/schemas/PaginationResponseV1",
+                        "description": "Pagination metadata for the page."
+                    },
+                    "total_count": {
+                        "description": "Number of workloads that import the secret, in all pages.",
+                        "title": "Total Count",
+                        "type": "integer"
+                    }
+                },
+                "required": [
+                    "items",
+                    "pagination",
+                    "total_count"
+                ],
+                "title": "SecretUsagesV1",
+                "type": "object"
+            },
+            "SecretUsagesRequestV1": {
+                "description": "Query params for listing the workloads that import a secret.",
+                "properties": {
+                    "cursor": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Opaque cursor returned by a previous page. Omit to fetch the first page.",
+                        "title": "Cursor"
+                    },
+                    "limit": {
+                        "default": 100,
+                        "description": "Maximum number of items to return.",
+                        "maximum": 1000,
+                        "minimum": 1,
+                        "title": "Limit",
+                        "type": "integer"
+                    }
+                },
+                "title": "SecretUsagesRequestV1",
                 "type": "object"
             },
             "EnvironmentGroupManageAccessV1": {
@@ -20245,7 +20478,7 @@
                 "type": "string"
             },
             "TeamUserAccessRoleV1": {
-                "description": "A catalog role assigned directly to a user for the entire team.",
+                "description": "A catalog role assigned directly to a user in a team.",
                 "properties": {
                     "id": {
                         "description": "Identifier of the assigned role",
@@ -20319,7 +20552,7 @@
                         "description": "Team role set through direct membership. Null when access comes only from catalog roles, a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available."
                     },
                     "access_roles": {
-                        "description": "Catalog roles assigned directly to this user across the whole team. Assignments limited to specific resources or environments are omitted.",
+                        "description": "Catalog roles assigned directly to this user in the team, including roles limited to specific resources or environments. To see what a role is limited to, use `GET /v1/users/{user_id}/access`.",
                         "items": {
                             "$ref": "#/components/schemas/TeamUserAccessRoleV1"
                         },
@@ -20392,7 +20625,7 @@
                     },
                     "direct_only": {
                         "default": false,
-                        "description": "When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin",
+                        "description": "When true, lists only users given a team role directly, through team membership or a standard team role assigned for the entire team. Leaves out users whose access comes only from a directory group or from being an organization admin",
                         "title": "Direct Only",
                         "type": "boolean"
                     }
@@ -26613,6 +26846,16 @@
                     },
                     "new_allow_team_admins_to_manage_roles": {
                         "title": "New Allow Team Admins To Manage Roles",
+                        "type": "boolean"
+                    },
+                    "previous_everyone_can_see_pricing": {
+                        "default": true,
+                        "title": "Previous Everyone Can See Pricing",
+                        "type": "boolean"
+                    },
+                    "new_everyone_can_see_pricing": {
+                        "default": true,
+                        "title": "New Everyone Can See Pricing",
                         "type": "boolean"
                     }
                 },
@@ -45693,7 +45936,7 @@
                         "type": "string"
                     },
                     "assignments": {
-                        "description": "Every role held: assigned to the user or service account, or to a directory group it is in, or held through organization or team membership",
+                        "description": "Roles in the visible scope, including direct assignments, directory group assignments and roles held through organization or team membership",
                         "items": {
                             "$ref": "#/components/schemas/AccessAssignmentV1"
                         },
@@ -45712,7 +45955,7 @@
                                 "type": "null"
                             }
                         ],
-                        "description": "Every permission held, and where. Null until fine-grained authorization decides your organization's requests.",
+                        "description": "Effective permissions in the visible scope. Null until fine-grained authorization decides your organization's requests.",
                         "title": "Permissions"
                     }
                 },
@@ -45796,6 +46039,19 @@
                         "title": "Allow Service Account Api Keys",
                         "type": "boolean"
                     },
+                    "everyone_can_see_pricing": {
+                        "anyOf": [
+                            {
+                                "type": "boolean"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Whether everyone, including API keys, can view organization pricing. Defaults to true. Null when access settings are unavailable to the caller.",
+                        "title": "Everyone Can See Pricing"
+                    },
                     "allow_team_admins_to_manage_roles": {
                         "anyOf": [
                             {
@@ -45848,6 +46104,19 @@
                         "default": null,
                         "description": "Whether new team and organization API keys can be created. Null is not accepted.",
                         "title": "Allow Service Account Api Keys"
+                    },
+                    "everyone_can_see_pricing": {
+                        "anyOf": [
+                            {
+                                "type": "boolean"
+                            },
+                            {
+                                "type": "null"
+                            }
+                        ],
+                        "default": null,
+                        "description": "Allow everyone, including API keys, to see pricing. When false, only organization roles with pricing.read grant access. Null is not accepted.",
+                        "title": "Everyone Can See Pricing"
                     },
                     "allow_team_admins_to_manage_roles": {
                         "anyOf": [
@@ -56260,6 +56529,14 @@
                     "type": "string"
                 },
                 "name": "secret_name",
+                "in": "path",
+                "required": true
+            },
+            "secret_id": {
+                "schema": {
+                    "type": "string"
+                },
+                "name": "secret_id",
                 "in": "path",
                 "required": true
             },

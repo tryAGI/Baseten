@@ -51,7 +51,7 @@ namespace Baseten
 
         /// <summary>
         /// Lists identity providers<br/>
-        /// Lists the organization's identity providers. Organization and team admins can list them.
+        /// Organization admins, team admins, and API Key Managers can list all identity providers in the organization.
         /// </summary>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -99,7 +99,7 @@ namespace Baseten
         }
         /// <summary>
         /// Lists identity providers<br/>
-        /// Lists the organization's identity providers. Organization and team admins can list them.
+        /// Organization admins, team admins, and API Key Managers can list all identity providers in the organization.
         /// </summary>
         /// <param name="cursor">
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464

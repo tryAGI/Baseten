@@ -62,7 +62,7 @@ internal static partial class GetAccessIdentityProvidersCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-access-identity-providers", @"Lists identity providers
-Lists the organization's identity providers. Organization and team admins can list them.");
+Organization admins, team admins, and API Key Managers can list all identity providers in the organization.");
                         command.Options.Add(Cursor);
                         command.Options.Add(Limit);
                         command.Options.Add(NameOption);

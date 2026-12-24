@@ -23,6 +23,13 @@ namespace Baseten
         public bool? AllowServiceAccountApiKeys { get; set; }
 
         /// <summary>
+        /// Allow everyone, including API keys, to see pricing. When false, only organization roles with pricing.read grant access. Null is not accepted.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("everyone_can_see_pricing")]
+        public bool? EveryoneCanSeePricing { get; set; }
+
+        /// <summary>
         /// Whether team admins create, change, and delete their team's custom roles. Needs `access.role.write` for the organization. Null is not accepted.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -46,6 +53,10 @@ namespace Baseten
         /// Whether new team and organization API keys can be created. Null is not accepted.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="everyoneCanSeePricing">
+        /// Allow everyone, including API keys, to see pricing. When false, only organization roles with pricing.read grant access. Null is not accepted.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="allowTeamAdminsToManageRoles">
         /// Whether team admins create, change, and delete their team's custom roles. Needs `access.role.write` for the organization. Null is not accepted.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -56,10 +67,12 @@ namespace Baseten
         public UpdateOrganizationRequestV1(
             bool? allowPersonalApiKeys,
             bool? allowServiceAccountApiKeys,
+            bool? everyoneCanSeePricing,
             bool? allowTeamAdminsToManageRoles)
         {
             this.AllowPersonalApiKeys = allowPersonalApiKeys;
             this.AllowServiceAccountApiKeys = allowServiceAccountApiKeys;
+            this.EveryoneCanSeePricing = everyoneCanSeePricing;
             this.AllowTeamAdminsToManageRoles = allowTeamAdminsToManageRoles;
         }
 

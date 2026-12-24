@@ -4,7 +4,7 @@
 namespace Baseten
 {
     /// <summary>
-    /// A catalog role assigned directly to a user for the entire team.
+    /// A catalog role assigned directly to a user in a team.
     /// </summary>
     public sealed partial class TeamUserAccessRoleV1
     {

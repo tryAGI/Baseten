@@ -15,6 +15,10 @@ internal static partial class EditOrganizationsMeCommandApiCommand
         name: @"--allow-service-account-api-keys",
         description: @"Whether new team and organization API keys can be created. Null is not accepted.");
 
+    private static Option<bool?> EveryoneCanSeePricing { get; } = CliRuntime.CreateNullableBoolOption(
+        name: @"--everyone-can-see-pricing",
+        description: @"Allow everyone, including API keys, to see pricing. When false, only organization roles with pricing.read grant access. Null is not accepted.");
+
     private static Option<bool?> AllowTeamAdminsToManageRoles { get; } = CliRuntime.CreateNullableBoolOption(
         name: @"--allow-team-admins-to-manage-roles",
         description: @"Whether team admins create, change, and delete their team's custom roles. Needs `access.role.write` for the organization. Null is not accepted.");
@@ -63,6 +67,7 @@ internal static partial class EditOrganizationsMeCommandApiCommand
 Updates settings of the organization of the user making the request. Only organization admins can call it. Omitted fields are unchanged.");
                         command.Options.Add(AllowPersonalApiKeys);
                         command.Options.Add(AllowServiceAccountApiKeys);
+                        command.Options.Add(EveryoneCanSeePricing);
                         command.Options.Add(AllowTeamAdminsToManageRoles);
           command.Options.Add(Input);
           command.Options.Add(RequestJson);
@@ -91,6 +96,7 @@ Updates settings of the organization of the user making the request. Only organi
                             cancellationToken).ConfigureAwait(false);
                         var allowPersonalApiKeys = CliRuntime.WasSpecified(parseResult, AllowPersonalApiKeys) ? parseResult.GetValue(AllowPersonalApiKeys) : (__requestBase is { } __AllowPersonalApiKeysBaseValue ? __AllowPersonalApiKeysBaseValue.AllowPersonalApiKeys : default);
                         var allowServiceAccountApiKeys = CliRuntime.WasSpecified(parseResult, AllowServiceAccountApiKeys) ? parseResult.GetValue(AllowServiceAccountApiKeys) : (__requestBase is { } __AllowServiceAccountApiKeysBaseValue ? __AllowServiceAccountApiKeysBaseValue.AllowServiceAccountApiKeys : default);
+                        var everyoneCanSeePricing = CliRuntime.WasSpecified(parseResult, EveryoneCanSeePricing) ? parseResult.GetValue(EveryoneCanSeePricing) : (__requestBase is { } __EveryoneCanSeePricingBaseValue ? __EveryoneCanSeePricingBaseValue.EveryoneCanSeePricing : default);
                         var allowTeamAdminsToManageRoles = CliRuntime.WasSpecified(parseResult, AllowTeamAdminsToManageRoles) ? parseResult.GetValue(AllowTeamAdminsToManageRoles) : (__requestBase is { } __AllowTeamAdminsToManageRolesBaseValue ? __AllowTeamAdminsToManageRolesBaseValue.AllowTeamAdminsToManageRoles : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
@@ -98,6 +104,7 @@ Updates settings of the organization of the user making the request. Only organi
                                 var response = await client.EditOrganizationsMeAsync(
                                     allowPersonalApiKeys: allowPersonalApiKeys,
                                     allowServiceAccountApiKeys: allowServiceAccountApiKeys,
+                                    everyoneCanSeePricing: everyoneCanSeePricing,
                                     allowTeamAdminsToManageRoles: allowTeamAdminsToManageRoles,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);
 

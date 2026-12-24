@@ -31,14 +31,14 @@ namespace Baseten
         public required string SubjectName { get; set; }
 
         /// <summary>
-        /// Every role held: assigned to the user or service account, or to a directory group it is in, or held through organization or team membership
+        /// Roles in the visible scope, including direct assignments, directory group assignments and roles held through organization or team membership
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("assignments")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::System.Collections.Generic.IList<global::Baseten.AccessAssignmentV1> Assignments { get; set; }
 
         /// <summary>
-        /// Every permission held, and where. Null until fine-grained authorization decides your organization's requests.
+        /// Effective permissions in the visible scope. Null until fine-grained authorization decides your organization's requests.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("permissions")]
         public global::System.Collections.Generic.IList<global::Baseten.EffectiveAccessPermissionV1>? Permissions { get; set; }
@@ -62,10 +62,10 @@ namespace Baseten
         /// Name of the user or service account
         /// </param>
         /// <param name="assignments">
-        /// Every role held: assigned to the user or service account, or to a directory group it is in, or held through organization or team membership
+        /// Roles in the visible scope, including direct assignments, directory group assignments and roles held through organization or team membership
         /// </param>
         /// <param name="permissions">
-        /// Every permission held, and where. Null until fine-grained authorization decides your organization's requests.
+        /// Effective permissions in the visible scope. Null until fine-grained authorization decides your organization's requests.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

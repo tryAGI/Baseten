@@ -56,6 +56,7 @@ namespace Baseten
         /// --data '{<br/>
         ///   "allow_personal_api_keys": null,<br/>
         ///   "allow_service_account_api_keys": null,<br/>
+        ///   "everyone_can_see_pricing": null,<br/>
         ///   "allow_team_admins_to_manage_roles": null<br/>
         /// }'
         /// </remarks>
@@ -89,6 +90,7 @@ namespace Baseten
         /// --data '{<br/>
         ///   "allow_personal_api_keys": null,<br/>
         ///   "allow_service_account_api_keys": null,<br/>
+        ///   "everyone_can_see_pricing": null,<br/>
         ///   "allow_team_admins_to_manage_roles": null<br/>
         /// }'
         /// </remarks>
@@ -465,6 +467,10 @@ namespace Baseten
         /// Whether new team and organization API keys can be created. Null is not accepted.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="everyoneCanSeePricing">
+        /// Allow everyone, including API keys, to see pricing. When false, only organization roles with pricing.read grant access. Null is not accepted.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="allowTeamAdminsToManageRoles">
         /// Whether team admins create, change, and delete their team's custom roles. Needs `access.role.write` for the organization. Null is not accepted.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -475,6 +481,7 @@ namespace Baseten
         public async global::System.Threading.Tasks.Task<global::Baseten.OrganizationInfoV1> EditOrganizationsMeAsync(
             bool? allowPersonalApiKeys = default,
             bool? allowServiceAccountApiKeys = default,
+            bool? everyoneCanSeePricing = default,
             bool? allowTeamAdminsToManageRoles = default,
             global::Baseten.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
@@ -483,6 +490,7 @@ namespace Baseten
             {
                 AllowPersonalApiKeys = allowPersonalApiKeys,
                 AllowServiceAccountApiKeys = allowServiceAccountApiKeys,
+                EveryoneCanSeePricing = everyoneCanSeePricing,
                 AllowTeamAdminsToManageRoles = allowTeamAdminsToManageRoles,
             };
 
