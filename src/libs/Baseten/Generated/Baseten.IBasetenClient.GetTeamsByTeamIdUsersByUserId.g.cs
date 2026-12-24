@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// Gets a user on a team<br/>
-        /// Returns a user's standard team role and, when visible, catalog roles assigned directly across the whole team. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.
+        /// Returns a user's standard team role and, when visible, catalog roles assigned directly in the team, including roles limited to specific resources or environments. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="userId"></param>
@@ -25,7 +25,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Gets a user on a team<br/>
-        /// Returns a user's standard team role and, when visible, catalog roles assigned directly across the whole team. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.
+        /// Returns a user's standard team role and, when visible, catalog roles assigned directly in the team, including roles limited to specific resources or environments. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="userId"></param>

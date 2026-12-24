@@ -44,7 +44,7 @@ internal static partial class GetTeamsByTeamIdUsersByUserIdCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-teams-by-team-id-users-by-user-id", @"Gets a user on a team
-Returns a user's standard team role and, when visible, catalog roles assigned directly across the whole team. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.");
+Returns a user's standard team role and, when visible, catalog roles assigned directly in the team, including roles limited to specific resources or environments. A user with only custom roles is available through `GET /v1/users/{user_id}/access`. Returns 404 when the user has no standard role on the team. Needs `team.read` on the team; without it, returns 404. May be deprecated later in favor of another way to look up a team's users.");
                         command.Arguments.Add(TeamId);
                         command.Arguments.Add(UserId);
 

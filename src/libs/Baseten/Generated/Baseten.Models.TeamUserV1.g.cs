@@ -48,7 +48,7 @@ namespace Baseten
         public global::Baseten.TeamRoleV1? DirectTeamRole { get; set; }
 
         /// <summary>
-        /// Catalog roles assigned directly to this user across the whole team. Assignments limited to specific resources or environments are omitted.
+        /// Catalog roles assigned directly to this user in the team, including roles limited to specific resources or environments. To see what a role is limited to, use `GET /v1/users/{user_id}/access`.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("access_roles")]
         public global::System.Collections.Generic.IList<global::Baseten.TeamUserAccessRoleV1>? AccessRoles { get; set; }
@@ -92,7 +92,7 @@ namespace Baseten
         /// Team role set through direct membership. Null when access comes only from catalog roles, a directory group or from being an organization admin. Temporary; may be removed once fine-grained access control is available.
         /// </param>
         /// <param name="accessRoles">
-        /// Catalog roles assigned directly to this user across the whole team. Assignments limited to specific resources or environments are omitted.
+        /// Catalog roles assigned directly to this user in the team, including roles limited to specific resources or environments. To see what a role is limited to, use `GET /v1/users/{user_id}/access`.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

@@ -37,6 +37,18 @@ namespace Baseten
         public required bool NewAllowTeamAdminsToManageRoles { get; set; }
 
         /// <summary>
+        /// Default Value: true
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("previous_everyone_can_see_pricing")]
+        public bool? PreviousEveryoneCanSeePricing { get; set; }
+
+        /// <summary>
+        /// Default Value: true
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("new_everyone_can_see_pricing")]
+        public bool? NewEveryoneCanSeePricing { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -48,6 +60,12 @@ namespace Baseten
         /// <param name="organizationId"></param>
         /// <param name="previousAllowTeamAdminsToManageRoles"></param>
         /// <param name="newAllowTeamAdminsToManageRoles"></param>
+        /// <param name="previousEveryoneCanSeePricing">
+        /// Default Value: true
+        /// </param>
+        /// <param name="newEveryoneCanSeePricing">
+        /// Default Value: true
+        /// </param>
         /// <param name="eventType"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -56,12 +74,16 @@ namespace Baseten
             string organizationId,
             bool previousAllowTeamAdminsToManageRoles,
             bool newAllowTeamAdminsToManageRoles,
+            bool? previousEveryoneCanSeePricing,
+            bool? newEveryoneCanSeePricing,
             string eventType = "ORGANIZATION_ACCESS_SETTINGS_UPDATED")
         {
             this.EventType = eventType;
             this.OrganizationId = organizationId ?? throw new global::System.ArgumentNullException(nameof(organizationId));
             this.PreviousAllowTeamAdminsToManageRoles = previousAllowTeamAdminsToManageRoles;
             this.NewAllowTeamAdminsToManageRoles = newAllowTeamAdminsToManageRoles;
+            this.PreviousEveryoneCanSeePricing = previousEveryoneCanSeePricing;
+            this.NewEveryoneCanSeePricing = newEveryoneCanSeePricing;
         }
 
         /// <summary>

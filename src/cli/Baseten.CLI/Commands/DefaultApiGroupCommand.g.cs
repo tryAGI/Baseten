@@ -258,6 +258,7 @@ internal static partial class DefaultApiGroupCommand
                          command.Subcommands.Add(GetOrganizationsMeCommandApiCommand.Create());
                          command.Subcommands.Add(GetRegionsCommandApiCommand.Create());
                          command.Subcommands.Add(GetSecretsCommandApiCommand.Create());
+                         command.Subcommands.Add(GetSecretsBySecretIdUsagesCommandApiCommand.Create());
                          command.Subcommands.Add(GetServiceAccountsCommandApiCommand.Create());
                          command.Subcommands.Add(GetServiceAccountsByServiceAccountIdCommandApiCommand.Create());
                          command.Subcommands.Add(GetServiceAccountsByServiceAccountIdAccessCommandApiCommand.Create());

@@ -51,6 +51,13 @@ namespace Baseten
         public required bool AllowServiceAccountApiKeys { get; set; }
 
         /// <summary>
+        /// Whether everyone, including API keys, can view organization pricing. Defaults to true. Null when access settings are unavailable to the caller.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("everyone_can_see_pricing")]
+        public bool? EveryoneCanSeePricing { get; set; }
+
+        /// <summary>
         /// Whether team admins create, change, and delete their team's custom roles. When false, only organization admins do, and team admins still assign roles in their team. Null when custom roles aren't available to your organization, or you can't read its roles.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </summary>
@@ -86,6 +93,10 @@ namespace Baseten
         /// AWS AssumeRole trust-policy inputs; null while the method is not enabled for the organization<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="everyoneCanSeePricing">
+        /// Whether everyone, including API keys, can view organization pricing. Defaults to true. Null when access settings are unavailable to the caller.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="allowTeamAdminsToManageRoles">
         /// Whether team admins create, change, and delete their team's custom roles. When false, only organization admins do, and team admins still assign roles in their team. Null when custom roles aren't available to your organization, or you can't read its roles.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
@@ -100,6 +111,7 @@ namespace Baseten
             bool allowServiceAccountApiKeys,
             string? name,
             global::Baseten.AwsAssumeRoleV1? awsAssumeRole,
+            bool? everyoneCanSeePricing,
             bool? allowTeamAdminsToManageRoles)
         {
             this.OrgId = orgId ?? throw new global::System.ArgumentNullException(nameof(orgId));
@@ -108,6 +120,7 @@ namespace Baseten
             this.AwsAssumeRole = awsAssumeRole;
             this.AllowPersonalApiKeys = allowPersonalApiKeys;
             this.AllowServiceAccountApiKeys = allowServiceAccountApiKeys;
+            this.EveryoneCanSeePricing = everyoneCanSeePricing;
             this.AllowTeamAdminsToManageRoles = allowTeamAdminsToManageRoles;
         }
 

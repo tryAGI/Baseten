@@ -27,7 +27,7 @@ internal static partial class GetTeamsByTeamIdUsersCommandApiCommand
 
     private static Option<bool?> DirectOnly { get; } = CliRuntime.CreateNullableBoolOption(
         name: @"--direct-only",
-        description: @"When true, includes direct team memberships and unrestricted direct standard team role assignments in `access_roles`, leaving out users whose access comes only from a directory group or from being an organization admin");
+        description: @"When true, lists only users given a team role directly, through team membership or a standard team role assigned for the entire team. Leaves out users whose access comes only from a directory group or from being an organization admin");
 
                     private static string FormatResponse(ParseResult parseResult, global::Baseten.TeamUsersV1 value, global::System.Text.Json.Serialization.JsonSerializerContext context, bool truncateLongStrings)
                     {

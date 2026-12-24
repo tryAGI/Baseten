@@ -34,7 +34,7 @@ internal static partial class GetUsersMeAccessCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-users-me-access", @"Gets your roles and the permissions they grant
-Lists every role you hold: assigned to you or a directory group you're in, or held through organization and team membership. Users and service accounts can call it. Once fine-grained authorization decides your organization's requests, it needs `access.self.read`.");
+Lists your role assignments and effective permissions, including roles held through directory groups and membership. When fine-grained authorization is enforced, `access.self.read` for the organization shows all your access. A grant in one or more teams shows only your assignments and effective permissions in those teams.");
 
 
 

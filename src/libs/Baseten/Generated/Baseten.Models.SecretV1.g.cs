@@ -37,6 +37,20 @@ namespace Baseten
         public required string TeamName { get; set; }
 
         /// <summary>
+        /// Whether a workload that imports this secret is building or running with it now, including workloads you can't read. Absent until secret usage is available for your organization.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("active")]
+        public bool? Active { get; set; }
+
+        /// <summary>
+        /// Last time a workload that imports this secret built or ran with it, in ISO 8601 format, including workloads you can't read. The current time while one is building or running. Null when no workload that still imports it has built or run with it. Absent until secret usage is available for your organization.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("last_active_at")]
+        public global::System.DateTime? LastActiveAt { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -57,6 +71,14 @@ namespace Baseten
         /// <param name="teamName">
         /// Name of the team the secret belongs to
         /// </param>
+        /// <param name="active">
+        /// Whether a workload that imports this secret is building or running with it now, including workloads you can't read. Absent until secret usage is available for your organization.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="lastActiveAt">
+        /// Last time a workload that imports this secret built or ran with it, in ISO 8601 format, including workloads you can't read. The current time while one is building or running. Null when no workload that still imports it has built or run with it. Absent until secret usage is available for your organization.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -64,12 +86,16 @@ namespace Baseten
             string id,
             global::System.DateTime createdAt,
             string name,
-            string teamName)
+            string teamName,
+            bool? active,
+            global::System.DateTime? lastActiveAt)
         {
             this.Id = id ?? throw new global::System.ArgumentNullException(nameof(id));
             this.CreatedAt = createdAt;
             this.Name = name ?? throw new global::System.ArgumentNullException(nameof(name));
             this.TeamName = teamName ?? throw new global::System.ArgumentNullException(nameof(teamName));
+            this.Active = active;
+            this.LastActiveAt = lastActiveAt;
         }
 
         /// <summary>
