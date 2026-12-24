@@ -41,7 +41,7 @@ namespace Baseten
 
         /// <summary>
         /// Gets the organization's checkpoint TTL policy<br/>
-        /// Gets the TTL that new training job and Loops checkpoints get when they're saved without one, and the longest TTL they can be given.
+        /// Gets what new training job and Loops checkpoints get when they're saved without a TTL (a mode, and the seconds when the mode is `CUSTOM`), the longest TTL they can be given, and the platform default.
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -64,7 +64,7 @@ namespace Baseten
         }
         /// <summary>
         /// Gets the organization's checkpoint TTL policy<br/>
-        /// Gets the TTL that new training job and Loops checkpoints get when they're saved without one, and the longest TTL they can be given.
+        /// Gets what new training job and Loops checkpoints get when they're saved without a TTL (a mode, and the seconds when the mode is `CUSTOM`), the longest TTL they can be given, and the platform default.
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

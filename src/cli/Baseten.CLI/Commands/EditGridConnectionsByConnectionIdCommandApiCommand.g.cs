@@ -45,7 +45,7 @@ internal static partial class EditGridConnectionsByConnectionIdCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"edit-grid-connections-by-connection-id", @"Updates a connection
-Updates the connection's fields. The provider and owning team are immutable; point the connection at a new team secret to change its API key, or rotate the key itself by updating the secret.");
+Replaces the connection's configuration. The provider and owning team are immutable. Pass a different `auth` to change the credential or switch auth methods; routes that use the connection keep working. A secret that Baseten created for the connection is deleted once the connection stops using it, and any other secret is left in place.");
                         command.Arguments.Add(ConnectionId);
                         command.Options.Add(Config);
 

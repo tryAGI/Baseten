@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// List image tags<br/>
-        /// Return one cursor-paginated page of image versions.
+        /// Return one cursor-paginated page of image versions. This list is eventually consistent: right after a build, it can be empty or incomplete for a few seconds even when GET /sandboxes/images/{image_name} already reports the image as BUILT. To wait for every tag, retry until the number of items matches tag_count from GET /sandboxes/images/{image_name}.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -39,7 +39,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// List image tags<br/>
-        /// Return one cursor-paginated page of image versions.
+        /// Return one cursor-paginated page of image versions. This list is eventually consistent: right after a build, it can be empty or incomplete for a few seconds even when GET /sandboxes/images/{image_name} already reports the image as BUILT. To wait for every tag, retry until the number of items matches tag_count from GET /sandboxes/images/{image_name}.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>

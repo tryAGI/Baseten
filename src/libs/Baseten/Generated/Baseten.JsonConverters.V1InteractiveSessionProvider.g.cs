@@ -18,7 +18,7 @@ namespace Baseten.JsonConverters
                     var stringValue = reader.GetString();
                     if (stringValue != null)
                     {
-                        return global::Baseten.V1InteractiveSessionProviderExtensions.ToEnum(stringValue) ?? throw new global::System.Text.Json.JsonException($"Unknown value '{stringValue}' for global::Baseten.V1InteractiveSessionProvider.");
+                        return global::Baseten.V1InteractiveSessionProviderExtensions.ToEnum(stringValue) ?? default;
                     }
 
                     break;

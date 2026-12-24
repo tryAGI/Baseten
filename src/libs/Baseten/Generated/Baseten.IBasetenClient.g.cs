@@ -68,6 +68,16 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        public SchedulesClient Schedules { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public SnapshotsClient Snapshots { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public VolumesClient Volumes { get; }
 
     }

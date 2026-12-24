@@ -17,30 +17,30 @@ namespace Baseten.JsonConverters
 
 
             var readerCopy = reader;
-            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator> ??
-                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator)}");
+            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminator> ??
+                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminator)}");
             var discriminator = global::System.Text.Json.JsonSerializer.Deserialize(ref readerCopy, discriminatorTypeInfo);
 
-            global::Baseten.GridConnectionBedrockApiKeyAuthV1? apiKey = default;
-            if (discriminator?.Method == global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey)
+            global::Baseten.GridConnectionApiKeyAuthV1? apiKey = default;
+            if (discriminator?.Method == global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod.ApiKey)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionBedrockApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionBedrockApiKeyAuthV1> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionBedrockApiKeyAuthV1)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionApiKeyAuthV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionApiKeyAuthV1)}");
                 apiKey = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Baseten.GridConnectionBedrockAccessKeysAuthV1? accessKeys = default;
-            if (discriminator?.Method == global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys)
+            global::Baseten.GridConnectionOpenAIOidcAuthV1? oidc = default;
+            if (discriminator?.Method == global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod.Oidc)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionBedrockAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionBedrockAccessKeysAuthV1> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionBedrockAccessKeysAuthV1)}");
-                accessKeys = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionOpenAIOidcAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionOpenAIOidcAuthV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionOpenAIOidcAuthV1)}");
+                oidc = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
 
             var __value = new global::Baseten.Auth(
                 discriminator?.Method,
                 apiKey,
 
-                accessKeys
+                oidc
                 );
 
             return __value;
@@ -57,15 +57,15 @@ namespace Baseten.JsonConverters
 
             if (value.IsApiKey)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionBedrockApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionBedrockApiKeyAuthV1?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionBedrockApiKeyAuthV1).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionApiKeyAuthV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionApiKeyAuthV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickApiKey(), typeInfo);
             }
-            else if (value.IsAccessKeys)
+            else if (value.IsOidc)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionBedrockAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionBedrockAccessKeysAuthV1?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionBedrockAccessKeysAuthV1).Name}");
-                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickAccessKeys(), typeInfo);
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionOpenAIOidcAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionOpenAIOidcAuthV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionOpenAIOidcAuthV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOidc(), typeInfo);
             }
         }
     }

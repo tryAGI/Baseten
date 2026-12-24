@@ -34,7 +34,7 @@ internal static partial class GetTrainingCheckpointTtlPolicyCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"get-training-checkpoint-ttl-policy", @"Gets the organization's checkpoint TTL policy
-Gets the TTL that new training job and Loops checkpoints get when they're saved without one, and the longest TTL they can be given.");
+Gets what new training job and Loops checkpoints get when they're saved without a TTL (a mode, and the seconds when the mode is `CUSTOM`), the longest TTL they can be given, and the platform default.");
 
 
 

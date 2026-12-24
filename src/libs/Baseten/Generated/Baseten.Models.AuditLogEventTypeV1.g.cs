@@ -155,7 +155,39 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        LoopsCheckpointDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsCheckpointDeployed,
+        /// <summary>
+        ///
+        /// </summary>
         LoopsCheckpointTtlUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsRunCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsRunDeactivated,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsRunDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsRunRenamed,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsSamplerCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        LoopsSamplerDeactivated,
         /// <summary>
         ///
         /// </summary>
@@ -291,6 +323,10 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TeamTrainingGpuCapacityUpdated,
+        /// <summary>
+        ///
+        /// </summary>
         TeamUpdated,
         /// <summary>
         ///
@@ -307,6 +343,18 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TrainingJobArtifactsDownloaded,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCheckpointDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobCheckpointDeployed,
+        /// <summary>
+        ///
+        /// </summary>
         TrainingJobCheckpointTtlUpdated,
         /// <summary>
         ///
@@ -319,7 +367,15 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
+        TrainingJobInteractiveSessionStarted,
+        /// <summary>
+        ///
+        /// </summary>
         TrainingJobStopped,
+        /// <summary>
+        ///
+        /// </summary>
+        TrainingJobUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -458,7 +514,15 @@ namespace Baseten
                 AuditLogEventTypeV1.InvitedUserRemovedFromTeam => "INVITED_USER_REMOVED_FROM_TEAM",
                 AuditLogEventTypeV1.InvitedUserRoleUpdated => "INVITED_USER_ROLE_UPDATED",
                 AuditLogEventTypeV1.InvitedUserTeamRoleUpdated => "INVITED_USER_TEAM_ROLE_UPDATED",
+                AuditLogEventTypeV1.LoopsCheckpointDeleted => "LOOPS_CHECKPOINT_DELETED",
+                AuditLogEventTypeV1.LoopsCheckpointDeployed => "LOOPS_CHECKPOINT_DEPLOYED",
                 AuditLogEventTypeV1.LoopsCheckpointTtlUpdated => "LOOPS_CHECKPOINT_TTL_UPDATED",
+                AuditLogEventTypeV1.LoopsRunCreated => "LOOPS_RUN_CREATED",
+                AuditLogEventTypeV1.LoopsRunDeactivated => "LOOPS_RUN_DEACTIVATED",
+                AuditLogEventTypeV1.LoopsRunDeleted => "LOOPS_RUN_DELETED",
+                AuditLogEventTypeV1.LoopsRunRenamed => "LOOPS_RUN_RENAMED",
+                AuditLogEventTypeV1.LoopsSamplerCreated => "LOOPS_SAMPLER_CREATED",
+                AuditLogEventTypeV1.LoopsSamplerDeactivated => "LOOPS_SAMPLER_DEACTIVATED",
                 AuditLogEventTypeV1.ModelDeleted => "MODEL_DELETED",
                 AuditLogEventTypeV1.ModelDeployed => "MODEL_DEPLOYED",
                 AuditLogEventTypeV1.ModelDeploymentActivated => "MODEL_DEPLOYMENT_ACTIVATED",
@@ -492,14 +556,20 @@ namespace Baseten
                 AuditLogEventTypeV1.TeamCreated => "TEAM_CREATED",
                 AuditLogEventTypeV1.TeamDeleted => "TEAM_DELETED",
                 AuditLogEventTypeV1.TeamIpAllowlistUpdated => "TEAM_IP_ALLOWLIST_UPDATED",
+                AuditLogEventTypeV1.TeamTrainingGpuCapacityUpdated => "TEAM_TRAINING_GPU_CAPACITY_UPDATED",
                 AuditLogEventTypeV1.TeamUpdated => "TEAM_UPDATED",
                 AuditLogEventTypeV1.TelemetryExportCreated => "TELEMETRY_EXPORT_CREATED",
                 AuditLogEventTypeV1.TelemetryExportDeleted => "TELEMETRY_EXPORT_DELETED",
                 AuditLogEventTypeV1.TelemetryExportUpdated => "TELEMETRY_EXPORT_UPDATED",
+                AuditLogEventTypeV1.TrainingJobArtifactsDownloaded => "TRAINING_JOB_ARTIFACTS_DOWNLOADED",
+                AuditLogEventTypeV1.TrainingJobCheckpointDeleted => "TRAINING_JOB_CHECKPOINT_DELETED",
+                AuditLogEventTypeV1.TrainingJobCheckpointDeployed => "TRAINING_JOB_CHECKPOINT_DEPLOYED",
                 AuditLogEventTypeV1.TrainingJobCheckpointTtlUpdated => "TRAINING_JOB_CHECKPOINT_TTL_UPDATED",
                 AuditLogEventTypeV1.TrainingJobCreated => "TRAINING_JOB_CREATED",
                 AuditLogEventTypeV1.TrainingJobDeleted => "TRAINING_JOB_DELETED",
+                AuditLogEventTypeV1.TrainingJobInteractiveSessionStarted => "TRAINING_JOB_INTERACTIVE_SESSION_STARTED",
                 AuditLogEventTypeV1.TrainingJobStopped => "TRAINING_JOB_STOPPED",
+                AuditLogEventTypeV1.TrainingJobUpdated => "TRAINING_JOB_UPDATED",
                 AuditLogEventTypeV1.TrainingProjectCreated => "TRAINING_PROJECT_CREATED",
                 AuditLogEventTypeV1.TrainingProjectDeleted => "TRAINING_PROJECT_DELETED",
                 AuditLogEventTypeV1.TrustRuleCreated => "TRUST_RULE_CREATED",
@@ -568,7 +638,15 @@ namespace Baseten
                 "INVITED_USER_REMOVED_FROM_TEAM" => AuditLogEventTypeV1.InvitedUserRemovedFromTeam,
                 "INVITED_USER_ROLE_UPDATED" => AuditLogEventTypeV1.InvitedUserRoleUpdated,
                 "INVITED_USER_TEAM_ROLE_UPDATED" => AuditLogEventTypeV1.InvitedUserTeamRoleUpdated,
+                "LOOPS_CHECKPOINT_DELETED" => AuditLogEventTypeV1.LoopsCheckpointDeleted,
+                "LOOPS_CHECKPOINT_DEPLOYED" => AuditLogEventTypeV1.LoopsCheckpointDeployed,
                 "LOOPS_CHECKPOINT_TTL_UPDATED" => AuditLogEventTypeV1.LoopsCheckpointTtlUpdated,
+                "LOOPS_RUN_CREATED" => AuditLogEventTypeV1.LoopsRunCreated,
+                "LOOPS_RUN_DEACTIVATED" => AuditLogEventTypeV1.LoopsRunDeactivated,
+                "LOOPS_RUN_DELETED" => AuditLogEventTypeV1.LoopsRunDeleted,
+                "LOOPS_RUN_RENAMED" => AuditLogEventTypeV1.LoopsRunRenamed,
+                "LOOPS_SAMPLER_CREATED" => AuditLogEventTypeV1.LoopsSamplerCreated,
+                "LOOPS_SAMPLER_DEACTIVATED" => AuditLogEventTypeV1.LoopsSamplerDeactivated,
                 "MODEL_DELETED" => AuditLogEventTypeV1.ModelDeleted,
                 "MODEL_DEPLOYED" => AuditLogEventTypeV1.ModelDeployed,
                 "MODEL_DEPLOYMENT_ACTIVATED" => AuditLogEventTypeV1.ModelDeploymentActivated,
@@ -602,14 +680,20 @@ namespace Baseten
                 "TEAM_CREATED" => AuditLogEventTypeV1.TeamCreated,
                 "TEAM_DELETED" => AuditLogEventTypeV1.TeamDeleted,
                 "TEAM_IP_ALLOWLIST_UPDATED" => AuditLogEventTypeV1.TeamIpAllowlistUpdated,
+                "TEAM_TRAINING_GPU_CAPACITY_UPDATED" => AuditLogEventTypeV1.TeamTrainingGpuCapacityUpdated,
                 "TEAM_UPDATED" => AuditLogEventTypeV1.TeamUpdated,
                 "TELEMETRY_EXPORT_CREATED" => AuditLogEventTypeV1.TelemetryExportCreated,
                 "TELEMETRY_EXPORT_DELETED" => AuditLogEventTypeV1.TelemetryExportDeleted,
                 "TELEMETRY_EXPORT_UPDATED" => AuditLogEventTypeV1.TelemetryExportUpdated,
+                "TRAINING_JOB_ARTIFACTS_DOWNLOADED" => AuditLogEventTypeV1.TrainingJobArtifactsDownloaded,
+                "TRAINING_JOB_CHECKPOINT_DELETED" => AuditLogEventTypeV1.TrainingJobCheckpointDeleted,
+                "TRAINING_JOB_CHECKPOINT_DEPLOYED" => AuditLogEventTypeV1.TrainingJobCheckpointDeployed,
                 "TRAINING_JOB_CHECKPOINT_TTL_UPDATED" => AuditLogEventTypeV1.TrainingJobCheckpointTtlUpdated,
                 "TRAINING_JOB_CREATED" => AuditLogEventTypeV1.TrainingJobCreated,
                 "TRAINING_JOB_DELETED" => AuditLogEventTypeV1.TrainingJobDeleted,
+                "TRAINING_JOB_INTERACTIVE_SESSION_STARTED" => AuditLogEventTypeV1.TrainingJobInteractiveSessionStarted,
                 "TRAINING_JOB_STOPPED" => AuditLogEventTypeV1.TrainingJobStopped,
+                "TRAINING_JOB_UPDATED" => AuditLogEventTypeV1.TrainingJobUpdated,
                 "TRAINING_PROJECT_CREATED" => AuditLogEventTypeV1.TrainingProjectCreated,
                 "TRAINING_PROJECT_DELETED" => AuditLogEventTypeV1.TrainingProjectDeleted,
                 "TRUST_RULE_CREATED" => AuditLogEventTypeV1.TrustRuleCreated,

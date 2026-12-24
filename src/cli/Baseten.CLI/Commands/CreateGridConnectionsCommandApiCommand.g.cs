@@ -16,7 +16,7 @@ internal static partial class CreateGridConnectionsCommandApiCommand
     private static Option<global::Baseten.Config2> Config { get; } = new(
         name: @"--config")
     {
-        Description = @"Provider the connection authenticates with, and the team secret holding its API key.",
+        Description = @"Provider the connection authenticates with, and how it authenticates.",
         Required = true,
     };
       private static Option<string?> Input { get; } = new(@"--input")

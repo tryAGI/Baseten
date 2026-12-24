@@ -7,16 +7,22 @@ namespace Baseten.CLI.Commands;
 
 internal static partial class PutTrainingCheckpointTtlPolicyCommandApiCommand
 {
+    private static Option<global::Baseten.TrainingCheckpointTtlDefaultModeV1?> DefaultTtlMode { get; } = new(
+        name: @"--default-ttl-mode")
+    {
+        Description = @"What training job and Loops checkpoints saved without a TTL get: `PLATFORM_DEFAULT`, `CUSTOM` (`default_ttl_seconds`), or `NEVER`. Omitted means `CUSTOM` when `default_ttl_seconds` is set, otherwise `PLATFORM_DEFAULT`.",
+    };
+
     private static Option<int?> DefaultTtlSeconds { get; } = new(
         name: @"--default-ttl-seconds")
     {
-        Description = @"Seconds from when a training job or Loops checkpoint is saved without a TTL until it expires and is deleted, from 3600 (1 hour) to 315360000 (10 years). Null means such checkpoints get `max_ttl_seconds`, or never expire when that's null too.",
+        Description = @"Seconds from when a training job or Loops checkpoint is saved without a TTL until it expires and is deleted, from 3600 (1 hour) to 315360000 (10 years). Set only when `default_ttl_mode` is `CUSTOM`.",
     };
 
     private static Option<int?> MaxTtlSeconds { get; } = new(
         name: @"--max-ttl-seconds")
     {
-        Description = @"Longest TTL in seconds a training job or Loops checkpoint can be given, from 3600 (1 hour) to 315360000 (10 years), and no shorter than `default_ttl_seconds`. While set, a longer TTL or no TTL is refused. Null means no limit.",
+        Description = @"Longest TTL in seconds a training job or Loops checkpoint can be given, from 3600 (1 hour) to 315360000 (10 years), and no shorter than `default_ttl_seconds`. While set, a longer TTL or no TTL is refused, and `default_ttl_mode` can't be `NEVER`. Null means no limit.",
     };
       private static Option<string?> Input { get; } = new(@"--input")
       {
@@ -60,7 +66,8 @@ internal static partial class PutTrainingCheckpointTtlPolicyCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"put-training-checkpoint-ttl-policy", @"Sets the organization's checkpoint TTL policy
-Sets the TTL that new training job and Loops checkpoints get when they're saved without one, and the longest TTL they can be given. Existing checkpoints keep their expiry. Only organization admins can call it.");
+Sets what new training job and Loops checkpoints get when they're saved without a TTL (the platform default, a custom TTL, or no expiry) and the longest TTL they can be given. Existing checkpoints keep their expiry. Only organization admins can call it.");
+                        command.Options.Add(DefaultTtlMode);
                         command.Options.Add(DefaultTtlSeconds);
                         command.Options.Add(MaxTtlSeconds);
           command.Options.Add(Input);
@@ -88,12 +95,14 @@ Sets the TTL that new training job and Loops checkpoints get when they're saved 
                             RequestFile,
                             global::Baseten.SourceGenerationContext.Default,
                             cancellationToken).ConfigureAwait(false);
+                        var defaultTtlMode = CliRuntime.WasSpecified(parseResult, DefaultTtlMode) ? parseResult.GetValue(DefaultTtlMode) : (__requestBase is { } __DefaultTtlModeBaseValue ? __DefaultTtlModeBaseValue.DefaultTtlMode : default);
                         var defaultTtlSeconds = CliRuntime.WasSpecified(parseResult, DefaultTtlSeconds) ? parseResult.GetValue(DefaultTtlSeconds) : (__requestBase is { } __DefaultTtlSecondsBaseValue ? __DefaultTtlSecondsBaseValue.DefaultTtlSeconds : default);
                         var maxTtlSeconds = CliRuntime.WasSpecified(parseResult, MaxTtlSeconds) ? parseResult.GetValue(MaxTtlSeconds) : (__requestBase is { } __MaxTtlSecondsBaseValue ? __MaxTtlSecondsBaseValue.MaxTtlSeconds : default);
                 using var client = await CliRuntime.CreateClientAsync(parseResult, cancellationToken).ConfigureAwait(false);
 
 
                                 var response = await client.PutTrainingCheckpointTtlPolicyAsync(
+                                    defaultTtlMode: defaultTtlMode,
                                     defaultTtlSeconds: defaultTtlSeconds,
                                     maxTtlSeconds: maxTtlSeconds,
                                     cancellationToken: cancellationToken).ConfigureAwait(false);

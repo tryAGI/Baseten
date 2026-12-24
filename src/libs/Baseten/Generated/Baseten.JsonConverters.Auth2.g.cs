@@ -17,22 +17,22 @@ namespace Baseten.JsonConverters
 
 
             var readerCopy = reader;
-            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator> ??
-                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator)}");
+            var discriminatorTypeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator> ??
+                            throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator)}");
             var discriminator = global::System.Text.Json.JsonSerializer.Deserialize(ref readerCopy, discriminatorTypeInfo);
 
-            global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? apiKey = default;
-            if (discriminator?.Method == global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey)
+            global::Baseten.GridConnectionApiKeyAuthV1? apiKey = default;
+            if (discriminator?.Method == global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionApiKeyAuthV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionApiKeyAuthV1)}");
                 apiKey = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
-            global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? accessKeys = default;
-            if (discriminator?.Method == global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys)
+            global::Baseten.GridConnectionAccessKeysAuthV1? accessKeys = default;
+            if (discriminator?.Method == global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1)}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionAccessKeysAuthV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.GridConnectionAccessKeysAuthV1)}");
                 accessKeys = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
 
@@ -57,14 +57,14 @@ namespace Baseten.JsonConverters
 
             if (value.IsApiKey)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionApiKeyAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionApiKeyAuthV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionApiKeyAuthV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickApiKey(), typeInfo);
             }
             else if (value.IsAccessKeys)
             {
-                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1?> ??
-                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1).Name}");
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.GridConnectionAccessKeysAuthV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.GridConnectionAccessKeysAuthV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.GridConnectionAccessKeysAuthV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickAccessKeys(), typeInfo);
             }
         }

@@ -5,22 +5,22 @@
 namespace Baseten
 {
     /// <summary>
-    /// How the connection's secret authenticates with Amazon Bedrock.
+    /// How the connection authenticates with Amazon Bedrock.
     /// </summary>
     public readonly partial struct Auth2 : global::System.IEquatable<Auth2>
     {
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod? Method { get; }
+        public global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod? Method { get; }
 
         /// <summary>
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? ApiKey { get; init; }
+        public global::Baseten.GridConnectionApiKeyAuthV1? ApiKey { get; init; }
 #else
-        public global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? ApiKey { get; }
+        public global::Baseten.GridConnectionApiKeyAuthV1? ApiKey { get; }
 #endif
 
         /// <summary>
@@ -38,7 +38,7 @@ namespace Baseten
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? value)
+            out global::Baseten.GridConnectionApiKeyAuthV1? value)
         {
             value = ApiKey;
             return IsApiKey;
@@ -47,7 +47,7 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1 PickApiKey() => ApiKey is { } value
+        public global::Baseten.GridConnectionApiKeyAuthV1 PickApiKey() => ApiKey is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'ApiKey' but the value was {ToString()}.");
 
@@ -55,9 +55,9 @@ namespace Baseten
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? AccessKeys { get; init; }
+        public global::Baseten.GridConnectionAccessKeysAuthV1? AccessKeys { get; init; }
 #else
-        public global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? AccessKeys { get; }
+        public global::Baseten.GridConnectionAccessKeysAuthV1? AccessKeys { get; }
 #endif
 
         /// <summary>
@@ -75,7 +75,7 @@ namespace Baseten
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? value)
+            out global::Baseten.GridConnectionAccessKeysAuthV1? value)
         {
             value = AccessKeys;
             return IsAccessKeys;
@@ -84,23 +84,23 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1 PickAccessKeys() => AccessKeys is { } value
+        public global::Baseten.GridConnectionAccessKeysAuthV1 PickAccessKeys() => AccessKeys is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'AccessKeys' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator Auth2(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1 value) => new Auth2((global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1?)value);
+        public static implicit operator Auth2(global::Baseten.GridConnectionApiKeyAuthV1 value) => new Auth2((global::Baseten.GridConnectionApiKeyAuthV1?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1?(Auth2 @this) => @this.ApiKey;
+        public static implicit operator global::Baseten.GridConnectionApiKeyAuthV1?(Auth2 @this) => @this.ApiKey;
 
         /// <summary>
         ///
         /// </summary>
-        public Auth2(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? value)
+        public Auth2(global::Baseten.GridConnectionApiKeyAuthV1? value)
         {
             ApiKey = value;
         }
@@ -108,22 +108,22 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public static Auth2 FromApiKey(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? value) => new Auth2(value);
+        public static Auth2 FromApiKey(global::Baseten.GridConnectionApiKeyAuthV1? value) => new Auth2(value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator Auth2(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1 value) => new Auth2((global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1?)value);
+        public static implicit operator Auth2(global::Baseten.GridConnectionAccessKeysAuthV1 value) => new Auth2((global::Baseten.GridConnectionAccessKeysAuthV1?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1?(Auth2 @this) => @this.AccessKeys;
+        public static implicit operator global::Baseten.GridConnectionAccessKeysAuthV1?(Auth2 @this) => @this.AccessKeys;
 
         /// <summary>
         ///
         /// </summary>
-        public Auth2(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? value)
+        public Auth2(global::Baseten.GridConnectionAccessKeysAuthV1? value)
         {
             AccessKeys = value;
         }
@@ -131,15 +131,15 @@ namespace Baseten
         /// <summary>
         ///
         /// </summary>
-        public static Auth2 FromAccessKeys(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? value) => new Auth2(value);
+        public static Auth2 FromAccessKeys(global::Baseten.GridConnectionAccessKeysAuthV1? value) => new Auth2(value);
 
         /// <summary>
         ///
         /// </summary>
         public Auth2(
-            global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod? method,
-            global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1? apiKey,
-            global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1? accessKeys
+            global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod? method,
+            global::Baseten.GridConnectionApiKeyAuthV1? apiKey,
+            global::Baseten.GridConnectionAccessKeysAuthV1? accessKeys
             )
         {
             Method = method;
@@ -176,8 +176,8 @@ namespace Baseten
         ///
         /// </summary>
         public TResult? Match<TResult>(
-            global::System.Func<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1, TResult>? apiKey = null,
-            global::System.Func<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1, TResult>? accessKeys = null,
+            global::System.Func<global::Baseten.GridConnectionApiKeyAuthV1, TResult>? apiKey = null,
+            global::System.Func<global::Baseten.GridConnectionAccessKeysAuthV1, TResult>? accessKeys = null,
             bool validate = true)
         {
             if (validate)
@@ -201,9 +201,9 @@ namespace Baseten
         ///
         /// </summary>
         public void Match(
-            global::System.Action<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1>? apiKey = null,
+            global::System.Action<global::Baseten.GridConnectionApiKeyAuthV1>? apiKey = null,
 
-            global::System.Action<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1>? accessKeys = null,
+            global::System.Action<global::Baseten.GridConnectionAccessKeysAuthV1>? accessKeys = null,
             bool validate = true)
         {
             if (validate)
@@ -225,8 +225,8 @@ namespace Baseten
         ///
         /// </summary>
         public void Switch(
-            global::System.Action<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1>? apiKey = null,
-            global::System.Action<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1>? accessKeys = null,
+            global::System.Action<global::Baseten.GridConnectionApiKeyAuthV1>? apiKey = null,
+            global::System.Action<global::Baseten.GridConnectionAccessKeysAuthV1>? accessKeys = null,
             bool validate = true)
         {
             if (validate)
@@ -252,9 +252,9 @@ namespace Baseten
             var fields = new object?[]
             {
                 ApiKey,
-                typeof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1),
+                typeof(global::Baseten.GridConnectionApiKeyAuthV1),
                 AccessKeys,
-                typeof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1),
+                typeof(global::Baseten.GridConnectionAccessKeysAuthV1),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -271,8 +271,8 @@ namespace Baseten
         public bool Equals(Auth2 other)
         {
             return
-                global::System.Collections.Generic.EqualityComparer<global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1?>.Default.Equals(ApiKey, other.ApiKey) &&
-                global::System.Collections.Generic.EqualityComparer<global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1?>.Default.Equals(AccessKeys, other.AccessKeys)
+                global::System.Collections.Generic.EqualityComparer<global::Baseten.GridConnectionApiKeyAuthV1?>.Default.Equals(ApiKey, other.ApiKey) &&
+                global::System.Collections.Generic.EqualityComparer<global::Baseten.GridConnectionAccessKeysAuthV1?>.Default.Equals(AccessKeys, other.AccessKeys)
                 ;
         }
 

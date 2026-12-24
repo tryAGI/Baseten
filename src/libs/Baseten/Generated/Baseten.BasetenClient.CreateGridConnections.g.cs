@@ -56,8 +56,11 @@ namespace Baseten
         /// --data '{<br/>
         ///   "team_id": "abc1234",<br/>
         ///   "config": {<br/>
-        ///     "provider": "ANTHROPIC",<br/>
-        ///     "secret_name": "anthropic-key"<br/>
+        ///     "auth": {<br/>
+        ///       "method": "API_KEY",<br/>
+        ///       "secret_name": "anthropic-key"<br/>
+        ///     },<br/>
+        ///     "provider": "ANTHROPIC"<br/>
         ///   }<br/>
         /// }'
         /// </remarks>
@@ -91,8 +94,11 @@ namespace Baseten
         /// --data '{<br/>
         ///   "team_id": "abc1234",<br/>
         ///   "config": {<br/>
-        ///     "provider": "ANTHROPIC",<br/>
-        ///     "secret_name": "anthropic-key"<br/>
+        ///     "auth": {<br/>
+        ///       "method": "API_KEY",<br/>
+        ///       "secret_name": "anthropic-key"<br/>
+        ///     },<br/>
+        ///     "provider": "ANTHROPIC"<br/>
         ///   }<br/>
         /// }'
         /// </remarks>
@@ -466,7 +472,7 @@ namespace Baseten
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
         /// <param name="config">
-        /// Provider the connection authenticates with, and the team secret holding its API key.
+        /// Provider the connection authenticates with, and how it authenticates.
         /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

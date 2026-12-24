@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// Updates a connection<br/>
-        /// Updates the connection's fields. The provider and owning team are immutable; point the connection at a new team secret to change its API key, or rotate the key itself by updating the secret.
+        /// Replaces the connection's configuration. The provider and owning team are immutable. Pass a different `auth` to change the credential or switch auth methods; routes that use the connection keep working. A secret that Baseten created for the connection is deleted once the connection stops using it, and any other secret is left in place.
         /// </summary>
         /// <param name="connectionId"></param>
         /// <param name="request"></param>
@@ -19,8 +19,11 @@ namespace Baseten
         /// --header "Authorization: Bearer $BASETEN_API_KEY" \<br/>
         /// --data '{<br/>
         ///   "config": {<br/>
-        ///     "provider": "ANTHROPIC",<br/>
-        ///     "secret_name": "anthropic-key"<br/>
+        ///     "auth": {<br/>
+        ///       "method": "API_KEY",<br/>
+        ///       "secret_name": "anthropic-key"<br/>
+        ///     },<br/>
+        ///     "provider": "ANTHROPIC"<br/>
         ///   }<br/>
         /// }'
         /// </remarks>
@@ -32,7 +35,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Updates a connection<br/>
-        /// Updates the connection's fields. The provider and owning team are immutable; point the connection at a new team secret to change its API key, or rotate the key itself by updating the secret.
+        /// Replaces the connection's configuration. The provider and owning team are immutable. Pass a different `auth` to change the credential or switch auth methods; routes that use the connection keep working. A secret that Baseten created for the connection is deleted once the connection stops using it, and any other secret is left in place.
         /// </summary>
         /// <param name="connectionId"></param>
         /// <param name="request"></param>
@@ -45,8 +48,11 @@ namespace Baseten
         /// --header "Authorization: Bearer $BASETEN_API_KEY" \<br/>
         /// --data '{<br/>
         ///   "config": {<br/>
-        ///     "provider": "ANTHROPIC",<br/>
-        ///     "secret_name": "anthropic-key"<br/>
+        ///     "auth": {<br/>
+        ///       "method": "API_KEY",<br/>
+        ///       "secret_name": "anthropic-key"<br/>
+        ///     },<br/>
+        ///     "provider": "ANTHROPIC"<br/>
         ///   }<br/>
         /// }'
         /// </remarks>
@@ -58,7 +64,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Updates a connection<br/>
-        /// Updates the connection's fields. The provider and owning team are immutable; point the connection at a new team secret to change its API key, or rotate the key itself by updating the secret.
+        /// Replaces the connection's configuration. The provider and owning team are immutable. Pass a different `auth` to change the credential or switch auth methods; routes that use the connection keep working. A secret that Baseten created for the connection is deleted once the connection stops using it, and any other secret is left in place.
         /// </summary>
         /// <param name="connectionId"></param>
         /// <param name="config">

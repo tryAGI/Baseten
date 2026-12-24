@@ -80,7 +80,7 @@ internal static partial class ImagesListImageTagsCommandApiCommand
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"list-image-tags", @"List image tags
-Return one cursor-paginated page of image versions.");
+Return one cursor-paginated page of image versions. This list is eventually consistent: right after a build, it can be empty or incomplete for a few seconds even when GET /sandboxes/images/{image_name} already reports the image as BUILT. To wait for every tag, retry until the number of items matches tag_count from GET /sandboxes/images/{image_name}.");
                         command.Arguments.Add(ImageName);
                         command.Options.Add(TeamId);
                         command.Options.Add(XTeamId);

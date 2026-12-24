@@ -51,6 +51,13 @@ namespace Baseten
         public global::Baseten.AuditLogTrainingLifecycleReasonV1? Reason { get; set; }
 
         /// <summary>
+        /// How many checkpoints were deleted with the job. Empty on older entries.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("deleted_checkpoint_count")]
+        public int? DeletedCheckpointCount { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -76,6 +83,10 @@ namespace Baseten
         /// What caused it: the job or project was deleted, the team was deleted, or the organization was deactivated. Null when someone acted on it directly; the actor says who.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="deletedCheckpointCount">
+        /// How many checkpoints were deleted with the job. Empty on older entries.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="eventType"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -86,6 +97,7 @@ namespace Baseten
             string trainingJobId,
             string? trainingJobName,
             global::Baseten.AuditLogTrainingLifecycleReasonV1? reason,
+            int? deletedCheckpointCount,
             string eventType = "TRAINING_JOB_DELETED")
         {
             this.TrainingProjectId = trainingProjectId ?? throw new global::System.ArgumentNullException(nameof(trainingProjectId));
@@ -94,6 +106,7 @@ namespace Baseten
             this.TrainingJobName = trainingJobName;
             this.EventType = eventType;
             this.Reason = reason;
+            this.DeletedCheckpointCount = deletedCheckpointCount;
         }
 
         /// <summary>
