@@ -30,7 +30,7 @@ namespace Baseten
         public required string TeamName { get; set; }
 
         /// <summary>
-        /// Provider the connection authenticates with, and the team secret holding its API key.
+        /// Provider the connection authenticates with, and how it authenticates.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("config")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.ConfigJsonConverter))]
@@ -70,7 +70,7 @@ namespace Baseten
         /// Name of the team that owns the connection.
         /// </param>
         /// <param name="config">
-        /// Provider the connection authenticates with, and the team secret holding its API key.
+        /// Provider the connection authenticates with, and how it authenticates.
         /// </param>
         /// <param name="createdAt">
         /// Creation time, ISO 8601.

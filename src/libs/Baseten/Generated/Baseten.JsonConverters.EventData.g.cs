@@ -567,6 +567,27 @@ namespace Baseten.JsonConverters
                                throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobDeletedV1)}");
                 trainingJobDeleted = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
+            global::Baseten.AuditLogEventTrainingJobUpdatedV1? trainingJobUpdated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobUpdatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobUpdatedV1)}");
+                trainingJobUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1? trainingJobArtifactsDownloaded = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobArtifactsDownloaded)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1)}");
+                trainingJobArtifactsDownloaded = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1? trainingJobInteractiveSessionStarted = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobInteractiveSessionStarted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1)}");
+                trainingJobInteractiveSessionStarted = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
             global::Baseten.AuditLogEventTrainingJobCheckpointTtlUpdatedV1? trainingJobCheckpointTtlUpdated = default;
             if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCheckpointTtlUpdated)
             {
@@ -580,6 +601,83 @@ namespace Baseten.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1)}");
                 loopsCheckpointTtlUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1? trainingJobCheckpointDeleted = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCheckpointDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1)}");
+                trainingJobCheckpointDeleted = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsCheckpointDeletedV1? loopsCheckpointDeleted = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointDeletedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsCheckpointDeletedV1)}");
+                loopsCheckpointDeleted = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1? trainingJobCheckpointDeployed = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TrainingJobCheckpointDeployed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1)}");
+                trainingJobCheckpointDeployed = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsCheckpointDeployedV1? loopsCheckpointDeployed = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsCheckpointDeployed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeployedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointDeployedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsCheckpointDeployedV1)}");
+                loopsCheckpointDeployed = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsRunCreatedV1? loopsRunCreated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsRunCreated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunCreatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunCreatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsRunCreatedV1)}");
+                loopsRunCreated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsRunDeactivatedV1? loopsRunDeactivated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsRunDeactivated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunDeactivatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunDeactivatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsRunDeactivatedV1)}");
+                loopsRunDeactivated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsSamplerCreatedV1? loopsSamplerCreated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsSamplerCreated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsSamplerCreatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsSamplerCreatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsSamplerCreatedV1)}");
+                loopsSamplerCreated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1? loopsSamplerDeactivated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsSamplerDeactivated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1)}");
+                loopsSamplerDeactivated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsRunRenamedV1? loopsRunRenamed = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsRunRenamed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunRenamedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunRenamedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsRunRenamedV1)}");
+                loopsRunRenamed = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventLoopsRunDeletedV1? loopsRunDeleted = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.LoopsRunDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunDeletedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventLoopsRunDeletedV1)}");
+                loopsRunDeleted = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
+            }
+            global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1? teamTrainingGpuCapacityUpdated = default;
+            if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.TeamTrainingGpuCapacityUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {nameof(global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1)}");
+                teamTrainingGpuCapacityUpdated = global::System.Text.Json.JsonSerializer.Deserialize(ref reader, typeInfo);
             }
             global::Baseten.AuditLogEventOrganizationCheckpointTtlPolicyUpdatedV1? organizationCheckpointTtlPolicyUpdated = default;
             if (discriminator?.EventType == global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType.OrganizationCheckpointTtlPolicyUpdated)
@@ -880,9 +978,37 @@ namespace Baseten.JsonConverters
 
                 trainingJobDeleted,
 
+                trainingJobUpdated,
+
+                trainingJobArtifactsDownloaded,
+
+                trainingJobInteractiveSessionStarted,
+
                 trainingJobCheckpointTtlUpdated,
 
                 loopsCheckpointTtlUpdated,
+
+                trainingJobCheckpointDeleted,
+
+                loopsCheckpointDeleted,
+
+                trainingJobCheckpointDeployed,
+
+                loopsCheckpointDeployed,
+
+                loopsRunCreated,
+
+                loopsRunDeactivated,
+
+                loopsSamplerCreated,
+
+                loopsSamplerDeactivated,
+
+                loopsRunRenamed,
+
+                loopsRunDeleted,
+
+                teamTrainingGpuCapacityUpdated,
 
                 organizationCheckpointTtlPolicyUpdated,
 
@@ -1405,6 +1531,24 @@ namespace Baseten.JsonConverters
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobDeletedV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobDeleted(), typeInfo);
             }
+            else if (value.IsTrainingJobUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobUpdatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobUpdatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobUpdated(), typeInfo);
+            }
+            else if (value.IsTrainingJobArtifactsDownloaded)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobArtifactsDownloaded(), typeInfo);
+            }
+            else if (value.IsTrainingJobInteractiveSessionStarted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobInteractiveSessionStarted(), typeInfo);
+            }
             else if (value.IsTrainingJobCheckpointTtlUpdated)
             {
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointTtlUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobCheckpointTtlUpdatedV1?> ??
@@ -1416,6 +1560,72 @@ namespace Baseten.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsCheckpointTtlUpdated(), typeInfo);
+            }
+            else if (value.IsTrainingJobCheckpointDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobCheckpointDeleted(), typeInfo);
+            }
+            else if (value.IsLoopsCheckpointDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointDeletedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsCheckpointDeletedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsCheckpointDeleted(), typeInfo);
+            }
+            else if (value.IsTrainingJobCheckpointDeployed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTrainingJobCheckpointDeployed(), typeInfo);
+            }
+            else if (value.IsLoopsCheckpointDeployed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeployedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsCheckpointDeployedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsCheckpointDeployedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsCheckpointDeployed(), typeInfo);
+            }
+            else if (value.IsLoopsRunCreated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunCreatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunCreatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsRunCreatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsRunCreated(), typeInfo);
+            }
+            else if (value.IsLoopsRunDeactivated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunDeactivatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunDeactivatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsRunDeactivatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsRunDeactivated(), typeInfo);
+            }
+            else if (value.IsLoopsSamplerCreated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsSamplerCreatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsSamplerCreatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsSamplerCreatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsSamplerCreated(), typeInfo);
+            }
+            else if (value.IsLoopsSamplerDeactivated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsSamplerDeactivated(), typeInfo);
+            }
+            else if (value.IsLoopsRunRenamed)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunRenamedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunRenamedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsRunRenamedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsRunRenamed(), typeInfo);
+            }
+            else if (value.IsLoopsRunDeleted)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventLoopsRunDeletedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventLoopsRunDeletedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventLoopsRunDeletedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickLoopsRunDeleted(), typeInfo);
+            }
+            else if (value.IsTeamTrainingGpuCapacityUpdated)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickTeamTrainingGpuCapacityUpdated(), typeInfo);
             }
             else if (value.IsOrganizationCheckpointTtlPolicyUpdated)
             {

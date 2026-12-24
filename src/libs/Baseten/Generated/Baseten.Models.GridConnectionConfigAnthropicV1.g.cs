@@ -16,18 +16,12 @@ namespace Baseten
         public string Provider { get; set; } = "ANTHROPIC";
 
         /// <summary>
-        /// Identifier of the team secret holding the provider API key.
+        /// How the connection authenticates with Anthropic.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_id")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("auth")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Baseten.JsonConverters.Auth3JsonConverter))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretId { get; set; }
-
-        /// <summary>
-        /// Name of the team secret holding the provider API key.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_name")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretName { get; set; }
+        public required global::Baseten.Auth3 Auth { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -38,11 +32,8 @@ namespace Baseten
         /// <summary>
         /// Initializes a new instance of the <see cref="GridConnectionConfigAnthropicV1" /> class.
         /// </summary>
-        /// <param name="secretId">
-        /// Identifier of the team secret holding the provider API key.
-        /// </param>
-        /// <param name="secretName">
-        /// Name of the team secret holding the provider API key.
+        /// <param name="auth">
+        /// How the connection authenticates with Anthropic.
         /// </param>
         /// <param name="provider">
         /// Provider kind for Anthropic.
@@ -51,13 +42,11 @@ namespace Baseten
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GridConnectionConfigAnthropicV1(
-            string secretId,
-            string secretName,
+            global::Baseten.Auth3 auth,
             string provider = "ANTHROPIC")
         {
             this.Provider = provider;
-            this.SecretId = secretId ?? throw new global::System.ArgumentNullException(nameof(secretId));
-            this.SecretName = secretName ?? throw new global::System.ArgumentNullException(nameof(secretName));
+            this.Auth = auth;
         }
 
         /// <summary>

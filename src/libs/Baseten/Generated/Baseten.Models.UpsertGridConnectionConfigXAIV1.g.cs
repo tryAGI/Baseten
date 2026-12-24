@@ -16,11 +16,11 @@ namespace Baseten
         public string Provider { get; set; } = "XAI";
 
         /// <summary>
-        /// Name of an existing secret, owned by the same team, that holds the provider API key.
+        /// How the connection authenticates with xAI.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_name")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("auth")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretName { get; set; }
+        public required global::Baseten.UpsertGridConnectionApiKeyAuthV1 Auth { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -31,8 +31,8 @@ namespace Baseten
         /// <summary>
         /// Initializes a new instance of the <see cref="UpsertGridConnectionConfigXAIV1" /> class.
         /// </summary>
-        /// <param name="secretName">
-        /// Name of an existing secret, owned by the same team, that holds the provider API key.
+        /// <param name="auth">
+        /// How the connection authenticates with xAI.
         /// </param>
         /// <param name="provider">
         /// Provider kind for xAI.
@@ -41,11 +41,11 @@ namespace Baseten
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpsertGridConnectionConfigXAIV1(
-            string secretName,
+            global::Baseten.UpsertGridConnectionApiKeyAuthV1 auth,
             string provider = "XAI")
         {
             this.Provider = provider;
-            this.SecretName = secretName ?? throw new global::System.ArgumentNullException(nameof(secretName));
+            this.Auth = auth ?? throw new global::System.ArgumentNullException(nameof(auth));
         }
 
         /// <summary>
@@ -59,11 +59,11 @@ namespace Baseten
         /// Creates a new <see cref="UpsertGridConnectionConfigXAIV1"/> from its single non-const required field,
         /// hardcoding any const discriminator fields.
         /// </summary>
-        public static UpsertGridConnectionConfigXAIV1 FromSecretName(string secretName)
+        public static UpsertGridConnectionConfigXAIV1 FromAuth(global::Baseten.UpsertGridConnectionApiKeyAuthV1 auth)
         {
             return new UpsertGridConnectionConfigXAIV1
             {
-                SecretName = secretName,
+                Auth = auth,
             };
         }
 

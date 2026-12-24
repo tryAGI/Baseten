@@ -5,7 +5,7 @@
 namespace Baseten
 {
     /// <summary>
-    /// Provider the connection authenticates with, and the team secret holding its API key.
+    /// Provider the connection authenticates with, and how it authenticates.
     /// </summary>
     public readonly partial struct Config : global::System.IEquatable<Config>
     {

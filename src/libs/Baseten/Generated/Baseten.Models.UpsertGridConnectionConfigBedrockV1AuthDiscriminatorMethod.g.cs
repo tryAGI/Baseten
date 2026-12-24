@@ -30,8 +30,8 @@ namespace Baseten
         {
             return value switch
             {
-                UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys => "access_keys",
-                UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey => "api_key",
+                UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys => "ACCESS_KEYS",
+                UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey => "API_KEY",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -42,8 +42,8 @@ namespace Baseten
         {
             return value switch
             {
-                "access_keys" => UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys,
-                "api_key" => UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey,
+                "ACCESS_KEYS" => UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.AccessKeys,
+                "API_KEY" => UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod.ApiKey,
                 _ => null,
             };
         }

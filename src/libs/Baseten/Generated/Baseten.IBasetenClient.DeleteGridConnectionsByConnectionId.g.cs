@@ -6,7 +6,7 @@ namespace Baseten
     {
         /// <summary>
         /// Deletes a connection<br/>
-        /// Deletes the connection. The team secret it points at is left in place.
+        /// Deletes the connection, and its secret if Baseten created the secret for it. Any other team secret is left in place.
         /// </summary>
         /// <param name="connectionId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -23,7 +23,7 @@ namespace Baseten
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Deletes a connection<br/>
-        /// Deletes the connection. The team secret it points at is left in place.
+        /// Deletes the connection, and its secret if Baseten created the secret for it. Any other team secret is left in place.
         /// </summary>
         /// <param name="connectionId"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>

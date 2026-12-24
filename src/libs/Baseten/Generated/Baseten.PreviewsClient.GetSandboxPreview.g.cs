@@ -376,7 +376,7 @@ namespace Baseten
                                 retryReason: global::System.String.Empty,
                                 cancellationToken: __effectiveCancellationToken)).ConfigureAwait(false);
                 }
-                            // Missing or invalid authentication. Returns a JSON error with code, message, and optional details.
+                            // Missing or invalid sandbox access token. Returns a JSON error with code, message, and optional details. An API key gets the example below, with details.error_code SANDBOX_ACCESS_TOKEN_REQUIRED.
                             if ((int)__response.StatusCode == 401)
                             {
                                 string? __content_401 = null;

@@ -51,6 +51,20 @@ namespace Baseten
         public int? PreviousMaxTtlSeconds { get; set; }
 
         /// <summary>
+        /// What checkpoints saved without a TTL now get: the platform default, the custom `default_ttl_seconds`, or no expiry. Null when not recorded.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("default_ttl_mode")]
+        public global::Baseten.AuditLogCheckpointTtlDefaultModeV1? DefaultTtlMode { get; set; }
+
+        /// <summary>
+        /// Default mode before the change.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("previous_default_ttl_mode")]
+        public global::Baseten.AuditLogCheckpointTtlDefaultModeV1? PreviousDefaultTtlMode { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -78,6 +92,14 @@ namespace Baseten
         /// Maximum TTL before the change, in seconds.<br/>
         /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
         /// </param>
+        /// <param name="defaultTtlMode">
+        /// What checkpoints saved without a TTL now get: the platform default, the custom `default_ttl_seconds`, or no expiry. Null when not recorded.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
+        /// <param name="previousDefaultTtlMode">
+        /// Default mode before the change.<br/>
+        /// Default Value: openapi-json-null-sentinel-value-2BF93600-0FE4-4250-987A-E5DDB203E464
+        /// </param>
         /// <param name="eventType"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -88,6 +110,8 @@ namespace Baseten
             int? maxTtlSeconds,
             int? previousDefaultTtlSeconds,
             int? previousMaxTtlSeconds,
+            global::Baseten.AuditLogCheckpointTtlDefaultModeV1? defaultTtlMode,
+            global::Baseten.AuditLogCheckpointTtlDefaultModeV1? previousDefaultTtlMode,
             string eventType = "ORGANIZATION_CHECKPOINT_TTL_POLICY_UPDATED")
         {
             this.EventType = eventType;
@@ -96,6 +120,8 @@ namespace Baseten
             this.MaxTtlSeconds = maxTtlSeconds;
             this.PreviousDefaultTtlSeconds = previousDefaultTtlSeconds;
             this.PreviousMaxTtlSeconds = previousMaxTtlSeconds;
+            this.DefaultTtlMode = defaultTtlMode;
+            this.PreviousDefaultTtlMode = previousDefaultTtlMode;
         }
 
         /// <summary>

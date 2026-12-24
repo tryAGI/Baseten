@@ -16,13 +16,6 @@ namespace Baseten
         public string Provider { get; set; } = "VERTEX";
 
         /// <summary>
-        /// Name of an existing secret, owned by the same team, that holds the provider API key.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_name")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretName { get; set; }
-
-        /// <summary>
         /// Google Cloud project ID or number of a project with Vertex AI enabled.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("project_id")]
@@ -37,6 +30,13 @@ namespace Baseten
         public required string Location { get; set; }
 
         /// <summary>
+        /// How the connection authenticates with Google Vertex.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("auth")]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Baseten.UpsertGridConnectionServiceAccountAuthV1 Auth { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -45,14 +45,14 @@ namespace Baseten
         /// <summary>
         /// Initializes a new instance of the <see cref="UpsertGridConnectionConfigVertexV1" /> class.
         /// </summary>
-        /// <param name="secretName">
-        /// Name of an existing secret, owned by the same team, that holds the provider API key.
-        /// </param>
         /// <param name="projectId">
         /// Google Cloud project ID or number of a project with Vertex AI enabled.
         /// </param>
         /// <param name="location">
         /// Google Cloud region that serves the Vertex AI models, for example `us-central1`.
+        /// </param>
+        /// <param name="auth">
+        /// How the connection authenticates with Google Vertex.
         /// </param>
         /// <param name="provider">
         /// Provider kind for Google Vertex.
@@ -61,15 +61,15 @@ namespace Baseten
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public UpsertGridConnectionConfigVertexV1(
-            string secretName,
             string projectId,
             string location,
+            global::Baseten.UpsertGridConnectionServiceAccountAuthV1 auth,
             string provider = "VERTEX")
         {
             this.Provider = provider;
-            this.SecretName = secretName ?? throw new global::System.ArgumentNullException(nameof(secretName));
             this.ProjectId = projectId ?? throw new global::System.ArgumentNullException(nameof(projectId));
             this.Location = location ?? throw new global::System.ArgumentNullException(nameof(location));
+            this.Auth = auth ?? throw new global::System.ArgumentNullException(nameof(auth));
         }
 
         /// <summary>

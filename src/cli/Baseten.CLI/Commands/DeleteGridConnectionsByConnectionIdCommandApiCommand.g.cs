@@ -38,7 +38,7 @@ internal static partial class DeleteGridConnectionsByConnectionIdCommandApiComma
     public static Command Create(string? commandName = null)
     {
         var command = new Command(commandName ?? @"delete-grid-connections-by-connection-id", @"Deletes a connection
-Deletes the connection. The team secret it points at is left in place.");
+Deletes the connection, and its secret if Baseten created the secret for it. Any other team secret is left in place.");
                         command.Arguments.Add(ConnectionId);
 
 

@@ -57,7 +57,7 @@ namespace Baseten
 
         /// <summary>
         /// List image tags<br/>
-        /// Return one cursor-paginated page of image versions.
+        /// Return one cursor-paginated page of image versions. This list is eventually consistent: right after a build, it can be empty or incomplete for a few seconds even when GET /sandboxes/images/{image_name} already reports the image as BUILT. To wait for every tag, retry until the number of items matches tag_count from GET /sandboxes/images/{image_name}.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -106,7 +106,7 @@ namespace Baseten
         }
         /// <summary>
         /// List image tags<br/>
-        /// Return one cursor-paginated page of image versions.
+        /// Return one cursor-paginated page of image versions. This list is eventually consistent: right after a build, it can be empty or incomplete for a few seconds even when GET /sandboxes/images/{image_name} already reports the image as BUILT. To wait for every tag, retry until the number of items matches tag_count from GET /sandboxes/images/{image_name}.
         /// </summary>
         /// <param name="teamId"></param>
         /// <param name="xTeamId"></param>
@@ -449,7 +449,7 @@ namespace Baseten
                                         h => h.Key,
                                         h => h.Value));
                             }
-                            // Missing or invalid authentication. Returns a JSON error with code, message, and optional details.
+                            // Missing or invalid sandbox access token. Returns a JSON error with code, message, and optional details. An API key gets the example below, with details.error_code SANDBOX_ACCESS_TOKEN_REQUIRED.
                             if ((int)__response.StatusCode == 401)
                             {
                                 string? __content_401 = null;

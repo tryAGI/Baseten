@@ -16,18 +16,11 @@ namespace Baseten
         public string Provider { get; set; } = "XAI";
 
         /// <summary>
-        /// Identifier of the team secret holding the provider API key.
+        /// How the connection authenticates with xAI.
         /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_id")]
+        [global::System.Text.Json.Serialization.JsonPropertyName("auth")]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretId { get; set; }
-
-        /// <summary>
-        /// Name of the team secret holding the provider API key.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("secret_name")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required string SecretName { get; set; }
+        public required global::Baseten.GridConnectionApiKeyAuthV1 Auth { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -38,11 +31,8 @@ namespace Baseten
         /// <summary>
         /// Initializes a new instance of the <see cref="GridConnectionConfigXAIV1" /> class.
         /// </summary>
-        /// <param name="secretId">
-        /// Identifier of the team secret holding the provider API key.
-        /// </param>
-        /// <param name="secretName">
-        /// Name of the team secret holding the provider API key.
+        /// <param name="auth">
+        /// How the connection authenticates with xAI.
         /// </param>
         /// <param name="provider">
         /// Provider kind for xAI.
@@ -51,13 +41,11 @@ namespace Baseten
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public GridConnectionConfigXAIV1(
-            string secretId,
-            string secretName,
+            global::Baseten.GridConnectionApiKeyAuthV1 auth,
             string provider = "XAI")
         {
             this.Provider = provider;
-            this.SecretId = secretId ?? throw new global::System.ArgumentNullException(nameof(secretId));
-            this.SecretName = secretName ?? throw new global::System.ArgumentNullException(nameof(secretName));
+            this.Auth = auth ?? throw new global::System.ArgumentNullException(nameof(auth));
         }
 
         /// <summary>
@@ -65,6 +53,18 @@ namespace Baseten
         /// </summary>
         public GridConnectionConfigXAIV1()
         {
+        }
+
+        /// <summary>
+        /// Creates a new <see cref="GridConnectionConfigXAIV1"/> from its single non-const required field,
+        /// hardcoding any const discriminator fields.
+        /// </summary>
+        public static GridConnectionConfigXAIV1 FromAuth(global::Baseten.GridConnectionApiKeyAuthV1 auth)
+        {
+            return new GridConnectionConfigXAIV1
+            {
+                Auth = auth,
+            };
         }
 
     }

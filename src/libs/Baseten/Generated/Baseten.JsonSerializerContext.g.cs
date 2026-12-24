@@ -169,6 +169,8 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogActorV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogApiKeyRevocationReasonV1), TypeInfoPropertyName = "AuditLogApiKeyRevocationReasonV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogApiKeyTypeV1), TypeInfoPropertyName = "AuditLogApiKeyTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1), TypeInfoPropertyName = "AuditLogCheckpointDeletionReasonV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1), TypeInfoPropertyName = "AuditLogCheckpointTtlDefaultModeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEntryV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTypeV1), TypeInfoPropertyName = "AuditLogEventTypeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.EventData), TypeInfoPropertyName = "EventData2")]
@@ -250,8 +252,22 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobCreatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobStoppedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobDeletedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobUpdatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobArtifactsDownloadedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobInteractiveSessionStartedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointTtlUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsCheckpointTtlUpdatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeletedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeletedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTrainingJobCheckpointDeployedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsCheckpointDeployedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsRunCreatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsRunDeactivatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsSamplerCreatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsSamplerDeactivatedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsRunRenamedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventLoopsRunDeletedV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTeamTrainingGpuCapacityUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventOrganizationCheckpointTtlPolicyUpdatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportCreatedV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportUpdatedV1))]
@@ -291,6 +307,8 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventPredefinedIdentityProviderConfigV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.AuditLogEventDefaultRoleV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventInvitedUserTeamAssignmentV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogLoopsScopeV1), TypeInfoPropertyName = "AuditLogLoopsScopeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1), TypeInfoPropertyName = "AuditLogLoopsDeactivationReasonV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventPromotionSettingsOverrideV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventRequestBackpressureSettingsUpdateV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogPromotionControlActionV1), TypeInfoPropertyName = "AuditLogPromotionControlActionV12")]
@@ -303,6 +321,9 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportDeletedV1ExportType), TypeInfoPropertyName = "AuditLogEventTelemetryExportDeletedV1ExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportUpdatedV1ExportType), TypeInfoPropertyName = "AuditLogEventTelemetryExportUpdatedV1ExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogTrainingLifecycleReasonV1), TypeInfoPropertyName = "AuditLogTrainingLifecycleReasonV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionProvider), TypeInfoPropertyName = "V1InteractiveSessionProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionAuthProvider), TypeInfoPropertyName = "V1InteractiveSessionAuthProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AvailabilityModelV1), TypeInfoPropertyName = "AvailabilityModelV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.AuditLogEventInvitedUserTeamAssignmentV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListAuditLogsResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.AuditLogEntryV1>))]
@@ -485,10 +506,19 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateChainletEnvironmentInstanceTypeResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertTrainingProjectV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertTrainingProjectRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AvailabilityModelV1), TypeInfoPropertyName = "AvailabilityModelV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CheckpointSyncStatus), TypeInfoPropertyName = "CheckpointSyncStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingBDNConfigResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.TrainingBDNMountResponseV1>))]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingBDNMountResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingBDNMountResponseV1UpdatePolicy), TypeInfoPropertyName = "TrainingBDNMountResponseV1UpdatePolicy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingJobV1))]
@@ -509,16 +539,6 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AwsOidcDockerAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.BasetenLatestCheckpointConfig))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.BasetenNamedCheckpointConfig))]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateJobWeightConfigV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingWeightAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateTrainingJobAcceleratorV1))]
@@ -545,8 +565,6 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.RegistrySecretDockerAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GitInfo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionTrigger), TypeInfoPropertyName = "V1InteractiveSessionTrigger2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionProvider), TypeInfoPropertyName = "V1InteractiveSessionProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionAuthProvider), TypeInfoPropertyName = "V1InteractiveSessionAuthProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.CheckpointsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CheckpointsItem), TypeInfoPropertyName = "CheckpointsItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.LoopsCheckpointConfig))]
@@ -681,6 +699,7 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.TeamTrainingGpuCapacityItemV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PatchTeamTrainingGpuCapacityRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.PatchTeamTrainingGpuCapacityResponseV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1), TypeInfoPropertyName = "TrainingCheckpointTtlDefaultModeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingCheckpointTtlPolicyV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SetTrainingCheckpointTtlPolicyRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ActiveJobAtSubmitV1))]
@@ -994,31 +1013,12 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridTeamUserSettingsListRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateGridSpendLimitSettingV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateGridUserSettingsRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionBedrockAccessKeysAuthV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionBedrockApiKeyAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionAccessKeysAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionAnthropicOidcAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionOidcTrustV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionApiKeyAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAnthropicV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAzureV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth), TypeInfoPropertyName = "Auth2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod), TypeInfoPropertyName = "GridConnectionConfigBedrockV1AuthDiscriminatorMethod2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigOpenAIV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigVertexV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigXAIV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config), TypeInfoPropertyName = "Config2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1ConfigDiscriminator))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider), TypeInfoPropertyName = "GridConnectionV1ConfigDiscriminatorProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionsResponseV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.GridConnectionV1>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionsRequestV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionBedrockAccessKeysAuthV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionBedrockApiKeyAuthV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAzureV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth2), TypeInfoPropertyName = "Auth22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator))]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1029,9 +1029,48 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
         DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
     )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth3), TypeInfoPropertyName = "Auth32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod), TypeInfoPropertyName = "GridConnectionConfigAnthropicV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAzureV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth2), TypeInfoPropertyName = "Auth22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod), TypeInfoPropertyName = "GridConnectionConfigBedrockV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigOpenAIV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth), TypeInfoPropertyName = "Auth2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionOpenAIOidcAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod), TypeInfoPropertyName = "GridConnectionConfigOpenAIV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigVertexV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionServiceAccountAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigXAIV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config), TypeInfoPropertyName = "Config2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1ConfigDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider), TypeInfoPropertyName = "GridConnectionV1ConfigDiscriminatorProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionsResponseV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.GridConnectionV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionsRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionAccessKeysAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionAnthropicOidcAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionApiKeyAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth6), TypeInfoPropertyName = "Auth62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod), TypeInfoPropertyName = "UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAzureV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth5), TypeInfoPropertyName = "Auth52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod), TypeInfoPropertyName = "UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth4), TypeInfoPropertyName = "Auth42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionOpenAIOidcAuthV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod), TypeInfoPropertyName = "UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigVertexV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionServiceAccountAuthV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigXAIV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config2), TypeInfoPropertyName = "Config22")]
@@ -1140,10 +1179,28 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxVolumeAttachmentV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateSandboxRequestV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateSandboxRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ForkSandboxRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateSandboxSnapshotRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxSnapshotStatusV1), TypeInfoPropertyName = "SandboxSnapshotStatusV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxSnapshotV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListSandboxSnapshotsResponseV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxSnapshotV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxApiPaginationV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ForkSandboxSnapshotRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleTypeV1), TypeInfoPropertyName = "SandboxScheduleTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleInputV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateSandboxScheduleRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpdateSandboxScheduleRequestV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListSandboxSchedulesResponseV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxScheduleV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleExecutionStatusV1), TypeInfoPropertyName = "SandboxScheduleExecutionStatusV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleExecutionV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListSandboxScheduleExecutionsResponseV1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxScheduleExecutionV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxV1), TypeInfoPropertyName = "SandboxV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxV1Variant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxStatusV1), TypeInfoPropertyName = "SandboxStatusV12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxApiPaginationV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListSandboxesResponseV1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Baseten.SandboxV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.ListSandboxImagesResponseV1))]
@@ -1219,16 +1276,23 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogActorTypeV1?), TypeInfoPropertyName = "NullableAuditLogActorTypeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogApiKeyRevocationReasonV1?), TypeInfoPropertyName = "NullableAuditLogApiKeyRevocationReasonV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogApiKeyTypeV1?), TypeInfoPropertyName = "NullableAuditLogApiKeyTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1?), TypeInfoPropertyName = "NullableAuditLogCheckpointDeletionReasonV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1?), TypeInfoPropertyName = "NullableAuditLogCheckpointTtlDefaultModeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTypeV1?), TypeInfoPropertyName = "NullableAuditLogEventTypeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.EventData?), TypeInfoPropertyName = "NullableEventData2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType?), TypeInfoPropertyName = "NullableAuditLogEntryV1EventDataDiscriminatorEventType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogSourceV1?), TypeInfoPropertyName = "NullableAuditLogSourceV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventAutoscalingScheduleActionV1?), TypeInfoPropertyName = "NullableAuditLogEventAutoscalingScheduleActionV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogLoopsScopeV1?), TypeInfoPropertyName = "NullableAuditLogLoopsScopeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1?), TypeInfoPropertyName = "NullableAuditLogLoopsDeactivationReasonV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogPromotionControlActionV1?), TypeInfoPropertyName = "NullableAuditLogPromotionControlActionV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportCreatedV1ExportType?), TypeInfoPropertyName = "NullableAuditLogEventTelemetryExportCreatedV1ExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportDeletedV1ExportType?), TypeInfoPropertyName = "NullableAuditLogEventTelemetryExportDeletedV1ExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTelemetryExportUpdatedV1ExportType?), TypeInfoPropertyName = "NullableAuditLogEventTelemetryExportUpdatedV1ExportType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogTrainingLifecycleReasonV1?), TypeInfoPropertyName = "NullableAuditLogTrainingLifecycleReasonV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionProvider?), TypeInfoPropertyName = "NullableV1InteractiveSessionProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionAuthProvider?), TypeInfoPropertyName = "NullableV1InteractiveSessionAuthProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AvailabilityModelV1?), TypeInfoPropertyName = "NullableAvailabilityModelV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogEventTypeGroupV1?), TypeInfoPropertyName = "NullableAuditLogEventTypeGroupV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuditLogSortDirectionV1?), TypeInfoPropertyName = "NullableAuditLogSortDirectionV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Source2?), TypeInfoPropertyName = "NullableSource22")]
@@ -1257,15 +1321,12 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.InProgressPromotionStatusV1?), TypeInfoPropertyName = "NullableInProgressPromotionStatusV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrafficRoutingRuleShadowSamplingModeV1?), TypeInfoPropertyName = "NullableTrafficRoutingRuleShadowSamplingModeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CancelPromotionStatusV1?), TypeInfoPropertyName = "NullableCancelPromotionStatusV12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AvailabilityModelV1?), TypeInfoPropertyName = "NullableAvailabilityModelV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CheckpointSyncStatus?), TypeInfoPropertyName = "NullableCheckpointSyncStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingBDNMountResponseV1UpdatePolicy?), TypeInfoPropertyName = "NullableTrainingBDNMountResponseV1UpdatePolicy2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AuthMethod?), TypeInfoPropertyName = "NullableAuthMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AnyOf<string, global::Baseten.SecretReferenceV1>?), TypeInfoPropertyName = "NullableAnyOfStringSecretReferenceV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.DockerAuthType?), TypeInfoPropertyName = "NullableDockerAuthType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionTrigger?), TypeInfoPropertyName = "NullableV1InteractiveSessionTrigger2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionProvider?), TypeInfoPropertyName = "NullableV1InteractiveSessionProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.V1InteractiveSessionAuthProvider?), TypeInfoPropertyName = "NullableV1InteractiveSessionAuthProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CheckpointsItem?), TypeInfoPropertyName = "NullableCheckpointsItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.LoadCheckpointConfigCheckpointDiscriminatorTyp?), TypeInfoPropertyName = "NullableLoadCheckpointConfigCheckpointDiscriminatorTyp2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.LoopsCheckpointConfigTarget?), TypeInfoPropertyName = "NullableLoopsCheckpointConfigTarget2")]
@@ -1279,6 +1340,7 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Source4?), TypeInfoPropertyName = "NullableSource42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.LoopsCheckpointSourceResponseV1SourceDiscriminatorKind?), TypeInfoPropertyName = "NullableLoopsCheckpointSourceResponseV1SourceDiscriminatorKind2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Name?), TypeInfoPropertyName = "NullableName2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1?), TypeInfoPropertyName = "NullableTrainingCheckpointTtlDefaultModeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.APIKeyCategory?), TypeInfoPropertyName = "NullableAPIKeyCategory2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.LimitTypeV1?), TypeInfoPropertyName = "NullableLimitTypeV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.RateLimitUnitV1?), TypeInfoPropertyName = "NullableRateLimitUnitV12")]
@@ -1321,12 +1383,21 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridRouteUsageDimensionV1?), TypeInfoPropertyName = "NullableGridRouteUsageDimensionV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridSettingSourceV1?), TypeInfoPropertyName = "NullableGridSettingSourceV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridSpendBlockedByV1?), TypeInfoPropertyName = "NullableGridSpendBlockedByV12")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth?), TypeInfoPropertyName = "NullableAuth2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth3?), TypeInfoPropertyName = "NullableAuth32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableGridConnectionConfigAnthropicV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth2?), TypeInfoPropertyName = "NullableAuth22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableGridConnectionConfigBedrockV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth?), TypeInfoPropertyName = "NullableAuth2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableGridConnectionConfigOpenAIV1AuthDiscriminatorMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config?), TypeInfoPropertyName = "NullableConfig2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider?), TypeInfoPropertyName = "NullableGridConnectionV1ConfigDiscriminatorProvider2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth2?), TypeInfoPropertyName = "NullableAuth22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth6?), TypeInfoPropertyName = "NullableAuth62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableUpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth5?), TypeInfoPropertyName = "NullableAuth52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableUpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Auth4?), TypeInfoPropertyName = "NullableAuth42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod?), TypeInfoPropertyName = "NullableUpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config2?), TypeInfoPropertyName = "NullableConfig22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider?), TypeInfoPropertyName = "NullableCreateGridConnectionRequestV1ConfigDiscriminatorProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.Config3?), TypeInfoPropertyName = "NullableConfig32")]
@@ -1351,6 +1422,9 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxPortV1Protocol?), TypeInfoPropertyName = "NullableSandboxPortV1Protocol2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.OneOf<string, int?>?), TypeInfoPropertyName = "NullableOneOfStringInt322")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxFirewallConfigV1Ruleset?), TypeInfoPropertyName = "NullableSandboxFirewallConfigV1Ruleset2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxSnapshotStatusV1?), TypeInfoPropertyName = "NullableSandboxSnapshotStatusV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleTypeV1?), TypeInfoPropertyName = "NullableSandboxScheduleTypeV12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxScheduleExecutionStatusV1?), TypeInfoPropertyName = "NullableSandboxScheduleExecutionStatusV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxV1?), TypeInfoPropertyName = "NullableSandboxV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxStatusV1?), TypeInfoPropertyName = "NullableSandboxStatusV12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.SandboxImageStatusV1?), TypeInfoPropertyName = "NullableSandboxImageStatusV12")]
@@ -1455,6 +1529,16 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.UsageDimensionV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Baseten.AnyOf<object, global::System.Collections.Generic.List<string>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.LibraryListingModality>))]
+    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.LibraryListingV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.LibraryListingVersionV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.ModelApisCostResultV1>))]
@@ -1529,20 +1613,13 @@ namespace Baseten
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxImageBuildLogV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxExpirationPolicyV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxPortV1>))]
-    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxFirewallConfigV1Ruleset>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxProxyTargetV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxEnvV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxVolumeAttachmentV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxSnapshotV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxScheduleV1>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxScheduleExecutionV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxImageV1>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Baseten.SandboxImageTagV1>))]
@@ -1607,9 +1684,13 @@ namespace Baseten
             options.Converters.Add(new global::Baseten.JsonConverters.TargetsItem2JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.ConditionsItem2JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.Target2JsonConverter());
+            options.Converters.Add(new global::Baseten.JsonConverters.Auth3JsonConverter());
+            options.Converters.Add(new global::Baseten.JsonConverters.Auth2JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.AuthJsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.ConfigJsonConverter());
-            options.Converters.Add(new global::Baseten.JsonConverters.Auth2JsonConverter());
+            options.Converters.Add(new global::Baseten.JsonConverters.Auth6JsonConverter());
+            options.Converters.Add(new global::Baseten.JsonConverters.Auth5JsonConverter());
+            options.Converters.Add(new global::Baseten.JsonConverters.Auth4JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.Config2JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.Config3JsonConverter());
             options.Converters.Add(new global::Baseten.JsonConverters.SandboxExpirationPolicyV1JsonConverter());
@@ -1761,6 +1842,14 @@ namespace Baseten
 
                     || typeToConvert == typeof(global::Baseten.AuditLogApiKeyTypeV1?)
 
+                    || typeToConvert == typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1?)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1?)
+
                     || typeToConvert == typeof(global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType)
 
                     || typeToConvert == typeof(global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType?)
@@ -1785,6 +1874,14 @@ namespace Baseten
 
                     || typeToConvert == typeof(global::Baseten.AuditLogEventTypeV1?)
 
+                    || typeToConvert == typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1?)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogLoopsScopeV1)
+
+                    || typeToConvert == typeof(global::Baseten.AuditLogLoopsScopeV1?)
+
                     || typeToConvert == typeof(global::Baseten.AuditLogPromotionControlActionV1)
 
                     || typeToConvert == typeof(global::Baseten.AuditLogPromotionControlActionV1?)
@@ -1796,6 +1893,18 @@ namespace Baseten
                     || typeToConvert == typeof(global::Baseten.AuditLogTrainingLifecycleReasonV1)
 
                     || typeToConvert == typeof(global::Baseten.AuditLogTrainingLifecycleReasonV1?)
+
+                    || typeToConvert == typeof(global::Baseten.AvailabilityModelV1)
+
+                    || typeToConvert == typeof(global::Baseten.AvailabilityModelV1?)
+
+                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider)
+
+                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider?)
+
+                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider)
+
+                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider?)
 
                     || typeToConvert == typeof(global::Baseten.AuditLogEventTypeGroupV1)
 
@@ -1897,10 +2006,6 @@ namespace Baseten
 
                     || typeToConvert == typeof(global::Baseten.CancelPromotionStatusV1?)
 
-                    || typeToConvert == typeof(global::Baseten.AvailabilityModelV1)
-
-                    || typeToConvert == typeof(global::Baseten.AvailabilityModelV1?)
-
                     || typeToConvert == typeof(global::Baseten.CheckpointSyncStatus)
 
                     || typeToConvert == typeof(global::Baseten.CheckpointSyncStatus?)
@@ -1928,14 +2033,6 @@ namespace Baseten
                     || typeToConvert == typeof(global::Baseten.TrainingBDNMountV1UpdatePolicy)
 
                     || typeToConvert == typeof(global::Baseten.TrainingBDNMountV1UpdatePolicy?)
-
-                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider)
-
-                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider?)
-
-                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider)
-
-                    || typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider?)
 
                     || typeToConvert == typeof(global::Baseten.V1InteractiveSessionTrigger)
 
@@ -1968,6 +2065,10 @@ namespace Baseten
                     || typeToConvert == typeof(global::Baseten.Name)
 
                     || typeToConvert == typeof(global::Baseten.Name?)
+
+                    || typeToConvert == typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1)
+
+                    || typeToConvert == typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1?)
 
                     || typeToConvert == typeof(global::Baseten.APIKeyCategory)
 
@@ -2109,17 +2210,33 @@ namespace Baseten
 
                     || typeToConvert == typeof(global::Baseten.GridSpendBlockedByV1?)
 
+                    || typeToConvert == typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod)
+
+                    || typeToConvert == typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod?)
+
                     || typeToConvert == typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod)
 
                     || typeToConvert == typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod?)
+
+                    || typeToConvert == typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod)
+
+                    || typeToConvert == typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod?)
 
                     || typeToConvert == typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider)
 
                     || typeToConvert == typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider?)
 
+                    || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod)
+
+                    || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod?)
+
                     || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod)
 
                     || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod?)
+
+                    || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod)
+
+                    || typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod?)
 
                     || typeToConvert == typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider)
 
@@ -2200,6 +2317,18 @@ namespace Baseten
                     || typeToConvert == typeof(global::Baseten.SandboxFirewallConfigV1Ruleset)
 
                     || typeToConvert == typeof(global::Baseten.SandboxFirewallConfigV1Ruleset?)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxSnapshotStatusV1)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxSnapshotStatusV1?)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxScheduleTypeV1)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxScheduleTypeV1?)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxScheduleExecutionStatusV1)
+
+                    || typeToConvert == typeof(global::Baseten.SandboxScheduleExecutionStatusV1?)
 
                     || typeToConvert == typeof(global::Baseten.SandboxStatusV1)
 
@@ -2426,6 +2555,26 @@ namespace Baseten
                     return new global::Baseten.JsonConverters.AuditLogApiKeyTypeV1NullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogCheckpointDeletionReasonV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogCheckpointDeletionReasonV1?))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogCheckpointDeletionReasonV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogCheckpointTtlDefaultModeV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogCheckpointTtlDefaultModeV1?))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogCheckpointTtlDefaultModeV1NullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Baseten.AuditLogEntryV1EventDataDiscriminatorEventType))
                 {
                     return new global::Baseten.JsonConverters.AuditLogEntryV1EventDataDiscriminatorEventTypeJsonConverter();
@@ -2486,6 +2635,26 @@ namespace Baseten
                     return new global::Baseten.JsonConverters.AuditLogEventTypeV1NullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogLoopsDeactivationReasonV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogLoopsDeactivationReasonV1?))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogLoopsDeactivationReasonV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogLoopsScopeV1))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogLoopsScopeV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AuditLogLoopsScopeV1?))
+                {
+                    return new global::Baseten.JsonConverters.AuditLogLoopsScopeV1NullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Baseten.AuditLogPromotionControlActionV1))
                 {
                     return new global::Baseten.JsonConverters.AuditLogPromotionControlActionV1JsonConverter();
@@ -2514,6 +2683,36 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.AuditLogTrainingLifecycleReasonV1?))
                 {
                     return new global::Baseten.JsonConverters.AuditLogTrainingLifecycleReasonV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AvailabilityModelV1))
+                {
+                    return new global::Baseten.JsonConverters.AvailabilityModelV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.AvailabilityModelV1?))
+                {
+                    return new global::Baseten.JsonConverters.AvailabilityModelV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider))
+                {
+                    return new global::Baseten.JsonConverters.V1InteractiveSessionAuthProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider?))
+                {
+                    return new global::Baseten.JsonConverters.V1InteractiveSessionAuthProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider))
+                {
+                    return new global::Baseten.JsonConverters.V1InteractiveSessionProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider?))
+                {
+                    return new global::Baseten.JsonConverters.V1InteractiveSessionProviderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.AuditLogEventTypeGroupV1))
@@ -2766,16 +2965,6 @@ namespace Baseten
                     return new global::Baseten.JsonConverters.CancelPromotionStatusV1NullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Baseten.AvailabilityModelV1))
-                {
-                    return new global::Baseten.JsonConverters.AvailabilityModelV1JsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.AvailabilityModelV1?))
-                {
-                    return new global::Baseten.JsonConverters.AvailabilityModelV1NullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Baseten.CheckpointSyncStatus))
                 {
                     return new global::Baseten.JsonConverters.CheckpointSyncStatusJsonConverter();
@@ -2844,26 +3033,6 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.TrainingBDNMountV1UpdatePolicy?))
                 {
                     return new global::Baseten.JsonConverters.TrainingBDNMountV1UpdatePolicyNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider))
-                {
-                    return new global::Baseten.JsonConverters.V1InteractiveSessionAuthProviderJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionAuthProvider?))
-                {
-                    return new global::Baseten.JsonConverters.V1InteractiveSessionAuthProviderNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider))
-                {
-                    return new global::Baseten.JsonConverters.V1InteractiveSessionProviderJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionProvider?))
-                {
-                    return new global::Baseten.JsonConverters.V1InteractiveSessionProviderNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.V1InteractiveSessionTrigger))
@@ -2944,6 +3113,16 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.Name?))
                 {
                     return new global::Baseten.JsonConverters.NameNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1))
+                {
+                    return new global::Baseten.JsonConverters.TrainingCheckpointTtlDefaultModeV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.TrainingCheckpointTtlDefaultModeV1?))
+                {
+                    return new global::Baseten.JsonConverters.TrainingCheckpointTtlDefaultModeV1NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.APIKeyCategory))
@@ -3296,6 +3475,16 @@ namespace Baseten
                     return new global::Baseten.JsonConverters.GridSpendBlockedByV1NullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod))
+                {
+                    return new global::Baseten.JsonConverters.GridConnectionConfigAnthropicV1AuthDiscriminatorMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.GridConnectionConfigAnthropicV1AuthDiscriminatorMethod?))
+                {
+                    return new global::Baseten.JsonConverters.GridConnectionConfigAnthropicV1AuthDiscriminatorMethodNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod))
                 {
                     return new global::Baseten.JsonConverters.GridConnectionConfigBedrockV1AuthDiscriminatorMethodJsonConverter();
@@ -3304,6 +3493,16 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.GridConnectionConfigBedrockV1AuthDiscriminatorMethod?))
                 {
                     return new global::Baseten.JsonConverters.GridConnectionConfigBedrockV1AuthDiscriminatorMethodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod))
+                {
+                    return new global::Baseten.JsonConverters.GridConnectionConfigOpenAIV1AuthDiscriminatorMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.GridConnectionConfigOpenAIV1AuthDiscriminatorMethod?))
+                {
+                    return new global::Baseten.JsonConverters.GridConnectionConfigOpenAIV1AuthDiscriminatorMethodNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.GridConnectionV1ConfigDiscriminatorProvider))
@@ -3316,6 +3515,16 @@ namespace Baseten
                     return new global::Baseten.JsonConverters.GridConnectionV1ConfigDiscriminatorProviderNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod))
+                {
+                    return new global::Baseten.JsonConverters.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethod?))
+                {
+                    return new global::Baseten.JsonConverters.UpsertGridConnectionConfigAnthropicV1AuthDiscriminatorMethodNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod))
                 {
                     return new global::Baseten.JsonConverters.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethodJsonConverter();
@@ -3324,6 +3533,16 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethod?))
                 {
                     return new global::Baseten.JsonConverters.UpsertGridConnectionConfigBedrockV1AuthDiscriminatorMethodNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod))
+                {
+                    return new global::Baseten.JsonConverters.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethodJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethod?))
+                {
+                    return new global::Baseten.JsonConverters.UpsertGridConnectionConfigOpenAIV1AuthDiscriminatorMethodNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.CreateGridConnectionRequestV1ConfigDiscriminatorProvider))
@@ -3524,6 +3743,36 @@ namespace Baseten
                 if (typeToConvert == typeof(global::Baseten.SandboxFirewallConfigV1Ruleset?))
                 {
                     return new global::Baseten.JsonConverters.SandboxFirewallConfigV1RulesetNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxSnapshotStatusV1))
+                {
+                    return new global::Baseten.JsonConverters.SandboxSnapshotStatusV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxSnapshotStatusV1?))
+                {
+                    return new global::Baseten.JsonConverters.SandboxSnapshotStatusV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxScheduleTypeV1))
+                {
+                    return new global::Baseten.JsonConverters.SandboxScheduleTypeV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxScheduleTypeV1?))
+                {
+                    return new global::Baseten.JsonConverters.SandboxScheduleTypeV1NullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxScheduleExecutionStatusV1))
+                {
+                    return new global::Baseten.JsonConverters.SandboxScheduleExecutionStatusV1JsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Baseten.SandboxScheduleExecutionStatusV1?))
+                {
+                    return new global::Baseten.JsonConverters.SandboxScheduleExecutionStatusV1NullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Baseten.SandboxStatusV1))
